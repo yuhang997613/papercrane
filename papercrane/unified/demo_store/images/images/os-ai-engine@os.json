@@ -1,0 +1,23 @@
+{
+ "image_id": "6dd9e855f1929c4528e0b60a14485d9f0e3a6ab2fb37920d372174480af4114a",
+ "name": "os-ai-engine",
+ "tag": "os",
+ "spec": {
+  "name": "os-ai-engine",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "os_app_deploy/checks/ai_probe.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 60,
+  "expect": [
+   "AI-PROBE-DONE"
+  ],
+  "note": "需本地模型 (ollama/LM Studio) [optional]",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

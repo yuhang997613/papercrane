@@ -1,0 +1,10 @@
+PCU Mesh Manifest (16x16)
+==================================================
+Modules: pcu_tile, pcu_dispatcher, pcu_collector, pcu_mesh_top
+PCU count:   256
+Total LUT:   71680
+Total FF:    87040
+Total BRAM:  16384 KB
+Total DSP:   2048
+Peak power:  0.128 W @ 1000 MHz
+PDK:         GF_22FDX

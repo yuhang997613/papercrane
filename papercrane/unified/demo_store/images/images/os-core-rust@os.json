@@ -1,0 +1,23 @@
+{
+ "image_id": "d962bd2ccd680709dd4a8806b903432ab8c6bf82f63a9ed4a62b0d65ca990e8c",
+ "name": "os-core-rust",
+ "tag": "os",
+ "spec": {
+  "name": "os-core-rust",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "target\\debug\\scenario.exe"
+  ],
+  "cwd": ".",
+  "timeout_s": 30,
+  "expect": [
+   "meta decisions=200",
+   "registered syscalls=37"
+  ],
+  "note": "线3: 内核核心双端对照场景",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

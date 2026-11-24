@@ -1,0 +1,18 @@
+{
+ "otype": "file",
+ "name": "secret.txt",
+ "owner": "ADMIN",
+ "aces": [
+  {
+   "effect": "allow",
+   "who": "user:ADMIN",
+   "rights": 31
+  },
+  {
+   "effect": "allow",
+   "who": "group:Administrators",
+   "rights": 31
+  }
+ ],
+ "min_integrity": 2
+}

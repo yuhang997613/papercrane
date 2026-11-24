@@ -1,0 +1,93 @@
+{
+ "users": {
+  "SYSTEM": {
+   "sid": "S-1-5-18",
+   "pw": null,
+   "salt": "",
+   "groups": [],
+   "integrity": 4,
+   "created": "2026-09-09T20:29:53",
+   "fails": 0,
+   "locked_until": 0
+  },
+  "ADMIN": {
+   "sid": "S-1-5-21-PC-0-ADMIN",
+   "pw": "5ca81eb4071e86cd1e74c6e62127fe8a9f04f9e6ca9830be80e9d7511eb47b7e",
+   "salt": "13ecdd73c6ebef02",
+   "groups": [
+    "Administrators",
+    "Users"
+   ],
+   "integrity": 2,
+   "created": "2026-09-09T20:29:53",
+   "fails": 0,
+   "locked_until": 0
+  },
+  "USER": {
+   "sid": "S-1-5-21-PC-0-USER",
+   "pw": "0d56cda163c6a0d21387bf7a97eed6967b93e405cb80273b6c5029f891a8460b",
+   "salt": "29a2abff123dd995",
+   "groups": [
+    "Users"
+   ],
+   "integrity": 2,
+   "created": "2026-09-09T20:29:53",
+   "fails": 0,
+   "locked_until": 0
+  },
+  "GUEST": {
+   "sid": "S-1-5-21-PC-0-GUEST",
+   "pw": "06333988196c8da017fe384a218fba57318f4274ff40f2b263ba5a470712de24",
+   "salt": "d57b172f116365f0",
+   "groups": [
+    "Guests"
+   ],
+   "integrity": 2,
+   "created": "2026-09-09T20:29:53",
+   "fails": 0,
+   "locked_until": 0
+  }
+ },
+ "groups": {
+  "Administrators": {
+   "sid": "S-1-5-32-PC-Administrators",
+   "privileges": [
+    "SeManage",
+    "SeSecurity",
+    "SeAudit",
+    "SeBackup",
+    "SeRestore",
+    "SeShutdown",
+    "SeAssignPrimaryToken",
+    "SeTcb"
+   ],
+   "members": [
+    "ADMIN"
+   ]
+  },
+  "Users": {
+   "sid": "S-1-5-32-PC-Users",
+   "privileges": [
+    "SeChangeNotify"
+   ],
+   "members": [
+    "ADMIN",
+    "USER"
+   ]
+  },
+  "Agents": {
+   "sid": "S-1-5-32-PC-Agents",
+   "privileges": [
+    "SeChangeNotify"
+   ],
+   "members": []
+  },
+  "Guests": {
+   "sid": "S-1-5-32-PC-Guests",
+   "privileges": [],
+   "members": [
+    "GUEST"
+   ]
+  }
+ }
+}

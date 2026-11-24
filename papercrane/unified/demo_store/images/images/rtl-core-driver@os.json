@@ -1,0 +1,23 @@
+{
+ "image_id": "a49d0da631a2b756967ceaa4487d022de9968d49f8673f31b2a31bff223152fb",
+ "name": "rtl-core-driver",
+ "tag": "os",
+ "spec": {
+  "name": "rtl-core-driver",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "os_app_deploy/checks/rtl_core_check.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 120,
+  "expect": [
+   "RTL-CORE-OK"
+  ],
+  "note": "线2: CORE18+qis2+mini 真核执行",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

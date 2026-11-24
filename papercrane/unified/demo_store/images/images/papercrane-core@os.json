@@ -1,0 +1,23 @@
+{
+ "image_id": "a99b6d112019594c0fb2cd0b34e6e762f34d1d382870b8012d8e89e6dcddb746",
+ "name": "papercrane-core",
+ "tag": "os",
+ "spec": {
+  "name": "papercrane-core",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "os_app_deploy/checks/papercrane_check.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 60,
+  "expect": [
+   "PAPERCRANE-OK"
+  ],
+  "note": "部署范式宿主自检 (EdgeDeployer)",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

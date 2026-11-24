@@ -1,0 +1,14 @@
+# ═══════════════════════════════════════════════════════
+# Yosys 综合脚本 - WeaveSummer 量子子系统
+# 目标: 通用 FPGA 资源估算
+# ═══════════════════════════════════════════════════════
+
+# 读取 RTL
+read_verilog -sv -DSYNTHESIS emram_v2_ctrl.v
+hierarchy -check -top emram_v2_ctrl
+proc; opt; fsm; opt
+techmap; opt
+
+# 资源统计
+synth -top emram_v2_ctrl
+stat

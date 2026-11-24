@@ -1,0 +1,23 @@
+{
+ "image_id": "0a16ec54f045da13a75975fb001f441e68470e36b802211eadb46633e9a9f07d",
+ "name": "os-repl-import",
+ "tag": "os",
+ "spec": {
+  "name": "os-repl-import",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "os_app_deploy/checks/repl_check.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 90,
+  "expect": [
+   "REPL-IMPORT-OK"
+  ],
+  "note": "run_os 依赖链烟测 (交互需 TTY, 用 burst/终端另行体验)",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

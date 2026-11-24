@@ -1,0 +1,22 @@
+{
+ "image_id": "09fe64e5429d1404dacce2ed0f6380f465731f5dc68cf20a796ede14cb6b9514",
+ "name": "wavefield-bridge",
+ "tag": "os",
+ "spec": {
+  "name": "wavefield-bridge",
+  "tag": "os",
+  "kind": "watch",
+  "cmd": [
+   "python",
+   "weave_summer_os/dashboard/serial_bridge_file.py",
+   "weave-os-kernel/evidence_serial.log"
+  ],
+  "cwd": ".",
+  "timeout_s": 30,
+  "expect": [],
+  "note": "裸机内核串口 -> 桌面波面 (真实联动)",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

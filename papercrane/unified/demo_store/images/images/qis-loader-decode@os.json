@@ -1,0 +1,24 @@
+{
+ "image_id": "deefff12d8c31e89719b9cd07250b3d2e2819a79d094bde6165b9bc29d06b093",
+ "name": "qis-loader-decode",
+ "tag": "os",
+ "spec": {
+  "name": "qis-loader-decode",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "os_app_deploy/checks/decode_qis2.py",
+   "os_kernel_b.qis2"
+  ],
+  "cwd": ".",
+  "timeout_s": 60,
+  "expect": [
+   "DECODE-QIS2-OK"
+  ],
+  "note": "线2: Rust qslc 产物三端之一 (loader)",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

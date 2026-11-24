@@ -1,0 +1,23 @@
+{
+ "image_id": "63854c05222bc3ca74b3bc8a666120d720f9dd0e3c4aa52dec476351fc09e7a7",
+ "name": "brain-phase3",
+ "tag": "os",
+ "spec": {
+  "name": "brain-phase3",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "weave_summer_os/apps/brain_app.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 300,
+  "expect": [
+   "BRAIN-OS-OK"
+  ],
+  "note": "CentralNeuralHub + 三层认知 x QSQL/QTX/QVC/QPROTO 融合 (CPU)",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

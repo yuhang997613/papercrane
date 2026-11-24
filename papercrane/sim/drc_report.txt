@@ -1,0 +1,13 @@
+// ═══ DRC 报告: GlobalFoundries 22FDX ═══
+// 检查规则: min_width / min_spacing / antenna / voltage_margin
+// 最小 poly 宽度: 20 nm
+// 最小 poly 间距: 50 nm
+// 最大天线比: 400
+//  M0: W≥24nm, S≥24nm, R=7.5Ω/□
+//  M1: W≥32nm, S≥32nm, R=1.85Ω/□
+//  M2: W≥32nm, S≥36nm, R=1.85Ω/□
+//  M3: W≥40nm, S≥44nm, R=0.85Ω/□
+//  M4: W≥40nm, S≥44nm, R=0.85Ω/□
+//  M5: W≥64nm, S≥64nm, R=0.16Ω/□
+//  MX: W≥80nm, S≥80nm, R=0.05Ω/□
+//  RX: W≥1000nm, S≥1000nm, R=0.01Ω/□

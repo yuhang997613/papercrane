@@ -1,0 +1,23 @@
+{
+ "image_id": "910829bde52e139f81d11a68dd250ae2daab7e7bbdffd4ead10402b7d52eec93",
+ "name": "qsllab-os",
+ "tag": "os",
+ "spec": {
+  "name": "qsllab-os",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "weave_summer_os/apps/qsllab_app.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 120,
+  "expect": [
+   "QSLLAB-OS-OK"
+  ],
+  "note": "QSL→qslc→loader→真核 全链",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

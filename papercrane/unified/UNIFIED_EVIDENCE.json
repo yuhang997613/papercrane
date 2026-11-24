@@ -1,0 +1,2531 @@
+{
+ "tool": "papercrane.unified",
+ "checks_total": 594,
+ "checks_executed": 594,
+ "checks_passed": 594,
+ "checks_failed": 0,
+ "checks_unsupported": 0,
+ "checks_enumerated": 594,
+ "checks": [
+  {
+   "verdict": "PASS",
+   "text": "repo init+commit 9529714080"
+  },
+  {
+   "verdict": "PASS",
+   "text": "repo second commit "
+  },
+  {
+   "verdict": "PASS",
+   "text": "repo status clean "
+  },
+  {
+   "verdict": "PASS",
+   "text": "repo checkout rollback "
+  },
+  {
+   "verdict": "PASS",
+   "text": "repo checkout forward "
+  },
+  {
+   "verdict": "PASS",
+   "text": "repo branch work "
+  },
+  {
+   "verdict": "PASS",
+   "text": "fs ls "
+  },
+  {
+   "verdict": "PASS",
+   "text": "fs find "
+  },
+  {
+   "verdict": "PASS",
+   "text": "fs mv "
+  },
+  {
+   "verdict": "PASS",
+   "text": "fs cp "
+  },
+  {
+   "verdict": "PASS",
+   "text": "fs rm "
+  },
+  {
+   "verdict": "PASS",
+   "text": "image build "
+  },
+  {
+   "verdict": "PASS",
+   "text": "image run deployed exit=0"
+  },
+  {
+   "verdict": "PASS",
+   "text": "image base compose run "
+  },
+  {
+   "verdict": "PASS",
+   "text": "image ps/logs "
+  },
+  {
+   "verdict": "PASS",
+   "text": "image from os manifest apps=21"
+  },
+  {
+   "verdict": "PASS",
+   "text": "mirror push "
+  },
+  {
+   "verdict": "PASS",
+   "text": "mirror pull head equal "
+  },
+  {
+   "verdict": "PASS",
+   "text": "mirror pull files equal "
+  },
+  {
+   "verdict": "PASS",
+   "text": "queue fifo order "
+  },
+  {
+   "verdict": "PASS",
+   "text": "queue stats depth0 "
+  },
+  {
+   "verdict": "PASS",
+   "text": "quantum channel crc roundtrip "
+  },
+  {
+   "verdict": "PASS",
+   "text": "quantum channel corrupt detected "
+  },
+  {
+   "verdict": "PASS",
+   "text": "quantum channel quantum_log "
+  },
+  {
+   "verdict": "PASS",
+   "text": "merge3 clean union base=9354c37f"
+  },
+  {
+   "verdict": "PASS",
+   "text": "merge3 conflict markers conf=1"
+  },
+  {
+   "verdict": "PASS",
+   "text": "merge3 fast-forward "
+  },
+  {
+   "verdict": "PASS",
+   "text": "queue cross-process "
+  },
+  {
+   "verdict": "PASS",
+   "text": "channel hmac tamper detected "
+  },
+  {
+   "verdict": "PASS",
+   "text": "channel key persisted hmac-sha256 "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cli store after group "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cli store before group "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cli invalid no side effects "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec boot accounts "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec logon ok "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec bad password rejected "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec account lockout "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec password policy "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec acl grant "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec dacl deny overrides "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec guard raises "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec integrity gate "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec audit trail "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec manager enforcement "
+  },
+  {
+   "verdict": "PASS",
+   "text": "agentsched backend "
+  },
+  {
+   "verdict": "PASS",
+   "text": "agentsched job deployed policy=WAVE_MOE agent=agent-3ac0f176"
+  },
+  {
+   "verdict": "PASS",
+   "text": "agentsched manifest plan n=21"
+  },
+  {
+   "verdict": "PASS",
+   "text": "agentsched pool stats "
+  },
+  {
+   "verdict": "PASS",
+   "text": "habits anomaly detected nov=0.543 base=0.000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "habits gradual re-adapt 0.543 -> 0.000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "habits fingerprint similarity same=0.854 diff=0.562"
+  },
+  {
+   "verdict": "PASS",
+   "text": "habits persistence engine=elnn(neurocognitive)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "ns mounts+ls "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ns cat/stat/tail "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ns tree+home "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ns rejects escapes "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cli ns group "
+  },
+  {
+   "verdict": "PASS",
+   "text": "resolve lists conflicts ['text', 'delete-modify']"
+  },
+  {
+   "verdict": "PASS",
+   "text": "resolve picks sides "
+  },
+  {
+   "verdict": "PASS",
+   "text": "resolve finish commit 7b0b697912"
+  },
+  {
+   "verdict": "PASS",
+   "text": "daemon watch supervised state=running"
+  },
+  {
+   "verdict": "PASS",
+   "text": "daemon crash restart cap restarts=2"
+  },
+  {
+   "verdict": "PASS",
+   "text": "daemon burst once state=idle"
+  },
+  {
+   "verdict": "PASS",
+   "text": "daemon no leaks "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec account expiry enforced "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec set_expiry clear "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec password max age "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec passwd resets age "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec accounts report "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec key rotation grace "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec key rotation prune "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec rotated key tamper reject "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec 2fa required on risk "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec 2fa wrong code denied "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec 2fa totp ok "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec 2fa audited "
+  },
+  {
+   "verdict": "PASS",
+   "text": "habits risk_class "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec 2fa off after disable "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec seal boot ok "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec tamper detected ['accounts.json']"
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec reseal after legit write "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec lockdown rotates builtins "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec lockdown old demo pw dead "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec demo password denied "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec must_change enforced "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec passwd clears must_change "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec force_change blocks "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec report must_change "
+  },
+  {
+   "verdict": "PASS",
+   "text": "sec lockdown audited "
+  },
+  {
+   "verdict": "PASS",
+   "text": "merge rename clean "
+  },
+  {
+   "verdict": "PASS",
+   "text": "merge rename-vs-modify conflict "
+  },
+  {
+   "verdict": "PASS",
+   "text": "merge ws auto-resolve "
+  },
+  {
+   "verdict": "PASS",
+   "text": "merge real conflict kept "
+  },
+  {
+   "verdict": "PASS",
+   "text": "keys fernet at rest "
+  },
+  {
+   "verdict": "PASS",
+   "text": "keys legacy migration "
+  },
+  {
+   "verdict": "PASS",
+   "text": "keys rotate+info "
+  },
+  {
+   "verdict": "PASS",
+   "text": "queue crash recovery recovered=1"
+  },
+  {
+   "verdict": "PASS",
+   "text": "queue no double delivery got=2,None want=2"
+  },
+  {
+   "verdict": "PASS",
+   "text": "queue concurrency unique got=6"
+  },
+  {
+   "verdict": "PASS",
+   "text": "enc payload not on wire "
+  },
+  {
+   "verdict": "PASS",
+   "text": "enc roundtrip "
+  },
+  {
+   "verdict": "PASS",
+   "text": "enc aead tamper reject "
+  },
+  {
+   "verdict": "PASS",
+   "text": "enc auto rotate "
+  },
+  {
+   "verdict": "PASS",
+   "text": "anchor written out-of-band anchor=.pc-anchor-802f83fa8e5d"
+  },
+  {
+   "verdict": "PASS",
+   "text": "anchor tamper detected "
+  },
+  {
+   "verdict": "PASS",
+   "text": "anchor forge detected "
+  },
+  {
+   "verdict": "PASS",
+   "text": "anchor enforced deny "
+  },
+  {
+   "verdict": "PASS",
+   "text": "anchor enforced allows clean "
+  },
+  {
+   "verdict": "PASS",
+   "text": "anchor missing fail-closed "
+  },
+  {
+   "verdict": "PASS",
+   "text": "anchor self-heal "
+  },
+  {
+   "verdict": "PASS",
+   "text": "anchor enforce off default "
+  },
+  {
+   "verdict": "PASS",
+   "text": "tx2pc atomic commit "
+  },
+  {
+   "verdict": "PASS",
+   "text": "tx2pc abort invisible "
+  },
+  {
+   "verdict": "PASS",
+   "text": "tx2pc crash redo "
+  },
+  {
+   "verdict": "PASS",
+   "text": "tx2pc undecided rollback "
+  },
+  {
+   "verdict": "PASS",
+   "text": "tx2pc validation "
+  },
+  {
+   "verdict": "PASS",
+   "text": "master rotation reencrypts escrows=1"
+  },
+  {
+   "verdict": "PASS",
+   "text": "master undo "
+  },
+  {
+   "verdict": "PASS",
+   "text": "escrow export/import imported=3"
+  },
+  {
+   "verdict": "PASS",
+   "text": "escrow wrong passphrase "
+  },
+  {
+   "verdict": "PASS",
+   "text": "master escrow prune escrows=2"
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard one-to-one agents "
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard baseline stable "
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard file drift "
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard repo head move "
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard detach "
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard drift grading [PROTECTED] 949d8e8e->cf311a8f level=minor"
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard protected marker "
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard alert bus [PROTECTED] 949d8e8e->cf311a8f level=minor"
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard causal cause 7057a0c1b1->06ddaaa1e2 cause=msg=causal-test-commit"
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard counters "
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard neural chain note used=loto-pool-slot rule=9 loto=44"
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard autopoll watch polls=7"
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard rebind agent "
+  },
+  {
+   "verdict": "PASS",
+   "text": "guard in ns /proc "
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov snapshot action [PROTECTED] 555516d7->57267f34 level=major snap=gb-7a1bd62e52-179153348369"
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov telemetry queue "
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov protected audit "
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov slo breach "
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov kpi p=5 d=4"
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov corpus "
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov predict prob=0.254"
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov export bundle "
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov ns deep views "
+  },
+  {
+   "verdict": "PASS",
+   "text": "gov cli surface "
+  },
+  {
+   "verdict": "PASS",
+   "text": "train expert metrics d=1.000 l=1.000 cuda"
+  },
+  {
+   "verdict": "PASS",
+   "text": "train checkpoint "
+  },
+  {
+   "verdict": "PASS",
+   "text": "train registered "
+  },
+  {
+   "verdict": "PASS",
+   "text": "train routing first loto-expert-trained"
+  },
+  {
+   "verdict": "PASS",
+   "text": "train inference hi=1.00 lo=0.00"
+  },
+  {
+   "verdict": "PASS",
+   "text": "train fused in poll used=loto-expert-trained"
+  },
+  {
+   "verdict": "PASS",
+   "text": "quantum ledger engine quantum_comm.QuantumSQL"
+  },
+  {
+   "verdict": "PASS",
+   "text": "quantum ledger rows rows=2"
+  },
+  {
+   "verdict": "PASS",
+   "text": "quantum ledger verify "
+  },
+  {
+   "verdict": "PASS",
+   "text": "rules DSL fires "
+  },
+  {
+   "verdict": "PASS",
+   "text": "rules DSL cleared "
+  },
+  {
+   "verdict": "PASS",
+   "text": "real-history training d=1.000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "quantum in ns "
+  },
+  {
+   "verdict": "PASS",
+   "text": "fix demo risk report n=3"
+  },
+  {
+   "verdict": "PASS",
+   "text": "fix demo_risk in report "
+  },
+  {
+   "verdict": "PASS",
+   "text": "fix demo boot WARN "
+  },
+  {
+   "verdict": "PASS",
+   "text": "fix demo leaves after passwd "
+  },
+  {
+   "verdict": "PASS",
+   "text": "hypernet real assets "
+  },
+  {
+   "verdict": "PASS",
+   "text": "manifold gru training d=0.800"
+  },
+  {
+   "verdict": "PASS",
+   "text": "manifold predict fused "
+  },
+  {
+   "verdict": "PASS",
+   "text": "neural scheduling "
+  },
+  {
+   "verdict": "PASS",
+   "text": "quantum ledger stats real ent=0.290"
+  },
+  {
+   "verdict": "PASS",
+   "text": "quantum manifold training "
+  },
+  {
+   "verdict": "PASS",
+   "text": "hypernet real probe "
+  },
+  {
+   "verdict": "PASS",
+   "text": "route decode default off "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ext risk three-source "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ext session risk "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ext quantum entropy source "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ext federation "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ext teams view "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ext queue subscribe "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ext ns write rules "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ext ns write policy "
+  },
+  {
+   "verdict": "PASS",
+   "text": "land E1 target profile "
+  },
+  {
+   "verdict": "PASS",
+   "text": "land C3 hourly quota "
+  },
+  {
+   "verdict": "PASS",
+   "text": "land D2 kpi ledger "
+  },
+  {
+   "verdict": "PASS",
+   "text": "land C4 steward "
+  },
+  {
+   "verdict": "PASS",
+   "text": "land A3 adapter slot "
+  },
+  {
+   "verdict": "PASS",
+   "text": "land B2 leader epoch "
+  },
+  {
+   "verdict": "PASS",
+   "text": "land B3 remote submit "
+  },
+  {
+   "verdict": "PASS",
+   "text": "land A4 rule-neural "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 participant discovery "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 epoch clock "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 log replay view "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 standby foreign leader "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 standby adopt replay "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 journal epoch stamp "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 stale standby epoch guard "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 redis crash replay "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 redis atomic delivery "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 redis redo idempotent "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 file manager skips redis journals "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 node health "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 remote executor v1 "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 result ack roundtrip "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 remote service registered "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 daemon cross-machine watch "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 failover notice + handoff "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 failover execution ack "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C3 object rate quota "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C3 time-window quota "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C3 strict block recorded "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 rotation plan due alarm "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 night window detection "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 window gated run "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 night re-encrypt run "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 explicit-key persist block "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 imported key vault custody "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 policy off allows bypass "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 RPC node health over http "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 RPC submit executes on node "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 RPC shared-envelope factory "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B3 RPC protocol gate "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 redis store probe explicit "
+  },
+  {
+   "verdict": "PASS",
+   "text": "B2 redis shared-store injection 2PC "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C3 cold-start strict weights suspect "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C3 cold-start audit row "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 UTC window evaluation "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 fixed-offset clock "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 re-encrypt honours clock source "
+  },
+  {
+   "verdict": "PASS",
+   "text": "self-redis 2PC real tcp "
+  },
+  {
+   "verdict": "PASS",
+   "text": "self-redis client parity "
+  },
+  {
+   "verdict": "PASS",
+   "text": "self-redis unreachable explicit "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cross-process node drill up "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cross-process envelope executed "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cross-process node terminated "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 IANA dst modeled "
+  },
+  {
+   "verdict": "PASS",
+   "text": "C4 unknown tz rejected "
+  },
+  {
+   "verdict": "PASS",
+   "text": "neuro hyper decode evidence "
+  },
+  {
+   "verdict": "PASS",
+   "text": "neuro ledger hyper row "
+  },
+  {
+   "verdict": "PASS",
+   "text": "redis full official client "
+  },
+  {
+   "verdict": "PASS",
+   "text": "redis full keyspace ops "
+  },
+  {
+   "verdict": "PASS",
+   "text": "redis full multi-db + self client "
+  },
+  {
+   "verdict": "PASS",
+   "text": "redis full multi/exec "
+  },
+  {
+   "verdict": "PASS",
+   "text": "redis full pub/sub "
+  },
+  {
+   "verdict": "PASS",
+   "text": "redis full expiry "
+  },
+  {
+   "verdict": "PASS",
+   "text": "redis full aof persistence "
+  },
+  {
+   "verdict": "PASS",
+   "text": "vector hnsw recall recall=1.000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "vector collection stats "
+  },
+  {
+   "verdict": "PASS",
+   "text": "vector persistence roundtrip "
+  },
+  {
+   "verdict": "PASS",
+   "text": "vector delete honoured "
+  },
+  {
+   "verdict": "PASS",
+   "text": "vector ledger indexing "
+  },
+  {
+   "verdict": "PASS",
+   "text": "seed lan registry discovery "
+  },
+  {
+   "verdict": "PASS",
+   "text": "seed lan peer url advertised "
+  },
+  {
+   "verdict": "PASS",
+   "text": "seed lan remote execution "
+  },
+  {
+   "verdict": "PASS",
+   "text": "seed lan node drop "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pipeline fail-fast report "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pipeline durable record "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pipeline all-green run "
+  },
+  {
+   "verdict": "PASS",
+   "text": "devops health probe "
+  },
+  {
+   "verdict": "PASS",
+   "text": "devops prometheus metrics "
+  },
+  {
+   "verdict": "PASS",
+   "text": "devops release + rollback "
+  },
+  {
+   "verdict": "PASS",
+   "text": "devops ci export "
+  },
+  {
+   "verdict": "PASS",
+   "text": "submodule selfcheck matrix ran=12 caps=89"
+  },
+  {
+   "verdict": "PASS",
+   "text": "submodule evolve snapshot "
+  },
+  {
+   "verdict": "PASS",
+   "text": "submodule evolution delta "
+  },
+  {
+   "verdict": "PASS",
+   "text": "submodule regression detected "
+  },
+  {
+   "verdict": "PASS",
+   "text": "submodule recovery tracked "
+  },
+  {
+   "verdict": "PASS",
+   "text": "relations graph built "
+  },
+  {
+   "verdict": "PASS",
+   "text": "relations agent lineage "
+  },
+  {
+   "verdict": "PASS",
+   "text": "relations blast radius "
+  },
+  {
+   "verdict": "PASS",
+   "text": "relations path query "
+  },
+  {
+   "verdict": "PASS",
+   "text": "relations graph persistence "
+  },
+  {
+   "verdict": "PASS",
+   "text": "global redis namespaced "
+  },
+  {
+   "verdict": "PASS",
+   "text": "global redis queue isolation "
+  },
+  {
+   "verdict": "PASS",
+   "text": "global redis 2pc "
+  },
+  {
+   "verdict": "PASS",
+   "text": "global redis census keys=7"
+  },
+  {
+   "verdict": "PASS",
+   "text": "global redis flush scope "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ops agent collaboration handoff "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ops agent second worker picks up "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ops agent results published "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ops agent authorization "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ops agent audit trail "
+  },
+  {
+   "verdict": "PASS",
+   "text": "hnsw build throughput 1137 vec/s"
+  },
+  {
+   "verdict": "PASS",
+   "text": "hnsw recall under load recall=1.000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "hnsw query latency p50=0.59ms p95=0.76ms"
+  },
+  {
+   "verdict": "PASS",
+   "text": "hnsw benchmark report complete "
+  },
+  {
+   "verdict": "PASS",
+   "text": "heavy module matrix ran=21 caps=189 4.5s"
+  },
+  {
+   "verdict": "PASS",
+   "text": "heavy image build+run "
+  },
+  {
+   "verdict": "PASS",
+   "text": "heavy neuro real training "
+  },
+  {
+   "verdict": "PASS",
+   "text": "heavy scheduler + daemon "
+  },
+  {
+   "verdict": "PASS",
+   "text": "heavy evolution snapshot "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pool four-domain wiring units=18 sched=PCUScheduler"
+  },
+  {
+   "verdict": "PASS",
+   "text": "pool qis rtl inventory present=5 ch=19"
+  },
+  {
+   "verdict": "PASS",
+   "text": "pool fabric links "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pool telemetry + sleeping barriers "
+  },
+  {
+   "verdict": "PASS",
+   "text": "moe sparse activation awake=2 asleep=14 saved=1.06W"
+  },
+  {
+   "verdict": "PASS",
+   "text": "moe gate deterministic "
+  },
+  {
+   "verdict": "PASS",
+   "text": "dual-domain allocate "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pool capacity denial "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pool release "
+  },
+  {
+   "verdict": "PASS",
+   "text": "tunnel rebalance moves load moves=1 moved=2.40 before=1 after=0"
+  },
+  {
+   "verdict": "PASS",
+   "text": "rebalance honours caps + wakes cold expert "
+  },
+  {
+   "verdict": "PASS",
+   "text": "no-central gossip converges peers A=['node-B'] B=['node-A']"
+  },
+  {
+   "verdict": "PASS",
+   "text": "consensus metrics agreements=[0.7333, 0.82]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "decentralised dispatch plan "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pool audit trail rows=10"
+  },
+  {
+   "verdict": "PASS",
+   "text": "pool metrics export "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ha lease election + fencing fence 1 -> 2"
+  },
+  {
+   "verdict": "PASS",
+   "text": "deploy manifests generated files=6"
+  },
+  {
+   "verdict": "PASS",
+   "text": "audit hash chain + signature "
+  },
+  {
+   "verdict": "PASS",
+   "text": "rbac permission points "
+  },
+  {
+   "verdict": "PASS",
+   "text": "namespace quota guard "
+  },
+  {
+   "verdict": "PASS",
+   "text": "versioned key envelope "
+  },
+  {
+   "verdict": "PASS",
+   "text": "kms back ends (local/http/hsm) "
+  },
+  {
+   "verdict": "PASS",
+   "text": "redis scan/pipeline/ttl/sampling "
+  },
+  {
+   "verdict": "PASS",
+   "text": "redis ACL enforcement "
+  },
+  {
+   "verdict": "PASS",
+   "text": "vector metadata filter + sq8 sq8 ratio=0.129 quant recall=1.00"
+  },
+  {
+   "verdict": "PASS",
+   "text": "vector mmap storage "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pq compression "
+  },
+  {
+   "verdict": "PASS",
+   "text": "optional accelerators probed "
+  },
+  {
+   "verdict": "PASS",
+   "text": "scale target: build < 10s build=0.014s (285714 vec/s)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "scale target: query p95 < 20ms p50=0.044ms p95=0.069ms recall=1.000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "ci performance gate "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ci artifact signing "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ci matrix workflow "
+  },
+  {
+   "verdict": "PASS",
+   "text": "observability export + metrics "
+  },
+  {
+   "verdict": "PASS",
+   "text": "tracing spans "
+  },
+  {
+   "verdict": "PASS",
+   "text": "evidence hash chain "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cluster drill: nodes up ready=['node-0', 'node-1'] in 3.0s"
+  },
+  {
+   "verdict": "PASS",
+   "text": "cluster drill: leader elected leader=node-1 fence=1"
+  },
+  {
+   "verdict": "PASS",
+   "text": "cluster drill: live leader state "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cluster drill: envelope over network job-5feffa8f07"
+  },
+  {
+   "verdict": "PASS",
+   "text": "cluster drill: leader killed "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cluster drill: automatic failover node-1 -> node-0 fence 1->2"
+  },
+  {
+   "verdict": "PASS",
+   "text": "cluster drill: dead node not leader "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cluster drill: 2PC takeover + adopt recovered=['redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit', 'redo-commit']"
+  },
+  {
+   "verdict": "PASS",
+   "text": "cluster drill: evidence chain "
+  },
+  {
+   "verdict": "PASS",
+   "text": "neuro sampling distillation status=distilled labels=6"
+  },
+  {
+   "verdict": "PASS",
+   "text": "model registry + active pointer "
+  },
+  {
+   "verdict": "PASS",
+   "text": "model registry rollback "
+  },
+  {
+   "verdict": "PASS",
+   "text": "neural quota modulation (closed loop) hi=2 lo=4 action=tighten"
+  },
+  {
+   "verdict": "PASS",
+   "text": "vector context retrieval "
+  },
+  {
+   "verdict": "PASS",
+   "text": "tui dashboard renders "
+  },
+  {
+   "verdict": "PASS",
+   "text": "cli group coverage groups=26"
+  },
+  {
+   "verdict": "PASS",
+   "text": "extended metrics (redis/vector/guard) "
+  },
+  {
+   "verdict": "PASS",
+   "text": "pq adc + rerank quality adc=0.467 rerank=1.000 compress=32x"
+  },
+  {
+   "verdict": "PASS",
+   "text": "pq adc table + encode "
+  },
+  {
+   "verdict": "PASS",
+   "text": "ivf pq rerank lifts recall partial plain=0.500 rerank=1.000 | full rerank=1.000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "dynamic coverage discovers files at runtime "
+  },
+  {
+   "verdict": "PASS",
+   "text": "dynamic coverage gate semantics pct=18.41% files=6"
+  },
+  {
+   "verdict": "PASS",
+   "text": "dynamic coverage report detail "
+  },
+  {
+   "verdict": "PASS",
+   "text": "hsm available without hardware "
+  },
+  {
+   "verdict": "PASS",
+   "text": "hsm wrap/unwrap/sign round trip "
+  },
+  {
+   "verdict": "PASS",
+   "text": "hsm tamper + unknown key refused "
+  },
+  {
+   "verdict": "PASS",
+   "text": "hsm pin enrolment enforced "
+  },
+  {
+   "verdict": "PASS",
+   "text": "D0 no missing module imports []"
+  },
+  {
+   "verdict": "PASS",
+   "text": "D1 cli devops subs implemented []"
+  },
+  {
+   "verdict": "PASS",
+   "text": "D1b cli devops commands run "
+  },
+  {
+   "verdict": "PASS",
+   "text": "D2 redis runtime scan-based keys=12"
+  },
+  {
+   "verdict": "PASS",
+   "text": "D2b globals + flush scope "
+  },
+  {
+   "verdict": "PASS",
+   "text": "D3a acl persisted across restart "
+  },
+  {
+   "verdict": "PASS",
+   "text": "D3b acl key patterns enforced widely []"
+  },
+  {
+   "verdict": "PASS",
+   "text": "D4 hnsw mmap persistence keys match=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "D5 soft hsm encrypted at rest "
+  },
+  {
+   "verdict": "PASS",
+   "text": "D6 hardware provider injection "
+  },
+  {
+   "verdict": "PASS",
+   "text": "D6b provider detach falls back "
+  },
+  {
+   "verdict": "PASS",
+   "text": "D6c kms-backed chain signature alg=HMAC-SHA256 backend=software-hsm"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 pq backends reported honestly ml_kem=papercrane.mlkem(ML-KEM-512,self-implemented,NIST-ACVP-70/70-byte-exact) quantum_base=0.1.0"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 lms post-quantum signature alg=LMS-SHA256 sigs=8"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 hybrid kem (x25519 + bb84) qber=0.000 gap=0.230 (floor 0.076 = 4 SE over 512 sifted) chsh=2.828 ent=0.693"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 quantum neural injection "
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 hopping multicast global reach b=1 c=1 refused=1"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 continuous kuramoto control r 0.284->0.995 steady=0.0000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 staged guard pipeline decision=alert stages=7"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 pipeline short circuit + timing "
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 dynamic import guards constructs=23"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 soft hsm hardening kdf=scrypt-n32768 second_factor=True locked=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 hsm provider conformance "
+  },
+  {
+   "verdict": "PASS",
+   "text": "v16 writable mmap index hits=['appended', 'w19', 'w4']"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ml-kem round trip + implicit rejection ek=800 dk=1632 ct=768"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ml-kem ring/sampling/compression verified chi2=3170 cbd_var=1.456 err10=2.0"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ml-kem provider labelled honestly papercrane.mlkem(ML-KEM-512,self-implemented,NIST-ACVP-70/70-byte-exact)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 hybrid kem really mixes ml-kem alg=ML-KEM-512 ct=768B"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 hybrid kem refuses silent downgrade "
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 lms production profile h=10 keygen=0.66s sig=2464B idx=1"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 qkd multi-level internally verified clean=0.0000 eaves=0.2505 rate=1.000 gap_ok=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 pkcs11 token conformance 35/35 checks, 5/5 levels, hardware=False"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 multicast survives loss + partition + replay coverage=1.00 blocked=8"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 replay guard window is strict dup=1 stale=1"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 kuramoto weights drive the real allocator base=4 w3=12 w0.5=2 source=kuramoto"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 kuramoto governor closed loop on allocations r 0.868->0.977 allocs=12 K=1.79"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ntt round trip + product == schoolbook ring product zeta^128=3328 zeta^256=1 keygen_match=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ntt-domain kem still round trips + rejects ek=800 dk=1632 ct=768"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ml-kem internal vector is deterministic ct=ed5755c78ed45a26"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ml-kem vector stable across runs ct=ed5755c78ed45a26"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 nist acvp ml-kem-512 vectors byte-exact keyGen 25/25 encap 25/25 decap 20/20"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 interop with an independent ml-kem implementation keygen 4/4 encaps 4/4 their-decaps 4/4 our-decaps 4/4"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 polar code sc decoding verified noiseless=True BSC0.06 40/40 vs uncoded 1.0000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 crc-aided sc-flip strengthens the list decoder BSC0.09 sc 11/40 sc_flip 29/40"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 polar erasure decoding repairs dropped symbols recovery eps0.2=1.00 eps0.3=1.00 eps0.4=0.92"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 polar fec + arq repairs heavy packet loss delivery 0.50 -> fec 1.00 -> fec+arq 1.00 (overhead 1.09)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 loss repair honest past the fec capacity 50% loss: fec alone recovers 0.00, fec+arq 1.00"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 all three ml-kem sets byte-exact vs nist acvp 512 70/70 768 70/70 1024 70/70"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 acvp key-check groups agree where fips 203 defines them agreed 45/45 supported; noisy-linear-system class reported unsupported"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ml-kem 512/768/1024 all round trip + reject {'ML-KEM-512': True, 'ML-KEM-768': True, 'ML-KEM-1024': True}"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 state-level bb84: intercept-resend shows qber 0.25 clean 0.0000 eve 0.2488 (threshold 0.11) sifted 129.5"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 cascade reconciliation + toeplitz amplification errors 3->0 leaked 43 key 57 bits"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 rust constant-time ml-kem byte-exact vs acvp sha3_kat=True 210/210 none"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ml-dsa keygen byte-exact vs acvp (44/65/87) ML-DSA-44 25/25 ML-DSA-65 25/25 ML-DSA-87 25/25"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ml-dsa signing byte-exact vs acvp (sampled groups) 48/48 over pure/preHash, internal/external, externalMu, hedged"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 ml-dsa verification matches acvp verdicts (sampled groups) 24/24"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 mldsa signer is stateless and persistent ML-DSA-44 pk=1312B sk=2560B"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 mldsa sign/verify without any one-time state 12/12 verified, deterministic=True, tamper rejected=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 dual signature: lms + mldsa over one record parts={'mldsa': True, 'lms': True} tampered=False"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 audit record carries a lattice signature sig=2420B verify=True tamper=False"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 backends report ml-dsa honestly papercrane.mldsa(ML-DSA-44,self-implemented,NIST-ACVP-615/615-byte-exact)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 dual record verifies under both policies parts={'mldsa': True, 'lms': True}"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 corrupt lms state does not destroy the audit chain strict=False relaxed=True anchor=ML-DSA-44"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 broken lattice signature fails under every policy strict=False relaxed=False lms_required=False"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 stateless-only record is accepted without lms parts={'mldsa': True}"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 rust constant-time ml-dsa byte-exact vs acvp sha3_kat=True 147/147 none"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 pkcs11 token is a real kms back end backend=pkcs11-virtual-token hardware=False"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 wrap/unwrap go through the token and round trip blob=63B round_trip=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 token signing works through the kms contract sig=32B"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 provider conformance passes for the token {'provider': 'VirtualTokenProvider', 'checks': {'generate': True, 'error': \"int() argument must be a string, a"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 wrong keystore cannot unwrap another token blob round_trip=True cross_token_rejected=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 coded transport plans shards N=1024 K=304 rate=0.297 shards=128"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 coded transport survives 30%% shard loss arrived 736/1024 bits, payload 34/34 bytes"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 arq retransmits only the missing shards missing=36 resent=36"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 audit signing uses the constant-time back end when built ct=True (Rust constant-time crates are built and used)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 constant-time signature verifies with the python verifier alg=ML-DSA-44 sig=2420B"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 rust signer agrees with the python verifier sig=2420B"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 neural link emits per-domain routing weights weights={'quantum': 1.101, 'pcu': 1.049, 'emram': 1.017, 'qis': 0.832}"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 neural link weights scale the real allocation base=5 (scheduler granularity: reported, not asserted; pool.py contains no headroom constant) weighted=12 effective=12.0 - the contract is that the mode weight scales the demand reaching the scheduler: 4 x 3.0 = 12"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 neural link learns online from the outcome loss 0.2637 -> 0.0000"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 neural link really fuses the quantum modality ablation delta=0.0553 quantum_available=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 neural link degrades honestly without its quantum input reason=simulated outage"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 process governor sizes the pool from measured load live 2..4 started=4 retired=2"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 amortisation gate suppresses growth it cannot pay for desired=1 with service=1ms spawn=400ms"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 controller grows the pool when the backlog pays for it desired=4 (was 1) with service=30ms spawn=100ms depth=400"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 durable queue consumer drains the real queue fed=20 completed=20 wall=2.2s p95=0ms"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17 process pressure is a live modality of the routing link pressure=[0.9989, 0.0, 0.0164, 1.0] weights={'quantum': 0.983, 'pcu': 1.15, 'emram': 1.051, 'qis': 0.816}"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17o native vector store is reachable over the C ABI pc_kernel vstore loaded from the built crate (file-backed, header-prefixed)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17o native store commits rows at stable indices chunk starts [0, 300, 600], rows 800 of capacity 1200"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17o native growth remaps zero times and never moves the data pointer map events 1 across 800 appended rows, data pointer stable = True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17o the replaced mechanism is measured, not assumed python _grow_mmap 134.94 / 127.23 / 135.90 ms per event at 800 rows; native map events for the same 800 rows = 1"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17o committed rows survive reopen and both implementations hash the same bytes reopened rows 800 of capacity 1200 (the count comes from the file header, not the file size), native 0x5933b86510b8ffc5 == python 0x5933b86510b8ffc5"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17o search results are identical over native and Python storage 20 queries x k=10 = 200 result slots, 0 queries differed in ids or scores"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17o recall against brute force is unchanged by the storage swap recall@10 vs brute force: python storage 0.995, native storage 0.995"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17o the native store refuses past its reservation instead of migrating oversized append raised BufferError, rows still 800, map events 1"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17p the native backend is the default and is honoured unset -> 'native', explicitly set -> 'native' (the earlier regression was the missing read-only mode in the native store, now a real read-only mapping)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17p an mmap index is persisted as a native store vectors.bin present, vectors.npy absent, storage='native', reserved 656 rows for 400 rows"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17p loading a native store reattaches the native block native block rows 400, writable=True, vectors=400"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17p appends inside the reservation never remap and never copy 200 appends inside a 656-row reservation: migrations 0, map events 1, data pointer stable=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17p crossing the reservation is one explicit migration that preserves every byte rows 700 after crossing, migrations 1 (the numpy path remapped silently and uncounted here), every row byte-identical = True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17p the storage descriptor survives appends graph.json after 300 appends: storage='native' capacity_rows=986 (the numpy path rewrote it as array here)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17p reload reopens the store from disk with every row reloaded 700 rows from vectors.bin, bytes identical"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17p recall survives the backend switch recall@10 vs brute force 1.000 over 700 rows on the native backend"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17p the Python store remains a working rollback PC_VECTOR_STORE=python -> 'python', storage 'mmap' -> 'mmap', vectors.npy present, 700 rows after 300 appends on the numpy memmap path"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17q native distance kernels are reachable pc_kernel kernels over the C ABI (l2, cosine, top-k)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17q batch L2 kernel matches the numpy reference max absolute difference 8.527e-14 over 400 rows"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17q batch cosine kernel matches the numpy reference max absolute difference 1.421e-14 over 400 rows"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17q native top-k returns the same rows as the numpy ordering top-10 ids [222, 90, 275, 239, 136] vs reference [222, 90, 275, 239, 136]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17q the kernel agrees with the per-candidate path it replaces max absolute difference 5.684e-14 over 4 candidates"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17q both build paths complete and the kernels match numpy native 2.250 s (1.88 ms/vector) vs numpy 1.789 s (1.49 ms/vector) -> 0.79x reported, not asserted (host load can invert a wall-clock ratio)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17q recall against metric-consistent ground truth is preserved recall@10 vs L2 brute force: native kernels 1.000, numpy path 1.000 (delta 0.000)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17r native builder is reachable pc_kernel hnsw over the C ABI"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17r the native graph comes back complete nodes 1200, entry 0, top level 7, level-0 degree 16..32 over nodes 1..N-1 (empty neighbour sets exist only on the top layers, as in HNSW)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17r search over the native graph returns distinct neighbours k=10 distinct ids, first three [111, 39, 1110]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17r the native build completes and is measured against the incremental one native 0.0729 s (60.7 us/vector) vs python 2.195 s (1.83 ms/vector) -> 30.1x reported, not asserted; 1048508 native distance evaluations"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17r the native graph matches the incremental graph in quality recall@10 vs L2 brute force: native 1.000, incremental 1.000 (delta 0.000)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17s the collection API builds in bulk by default route 'native', 1200 vectors, 0.078 s, keys mapped True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17s the bulk route is faster than the incremental route bulk 0.078 s (native) vs incremental 2.111 s (incremental) -> 27.0x"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17s the two routes agree in quality recall@10 vs L2 brute force: bulk 1.000, incremental 1.000 (delta 0.000)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17s a reloaded collection returns identical neighbours reloaded 1200 vectors from disk; 5 queries returned identical id lists = True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17s the route can be pinned back to incremental PC_VECTOR_BUILD=incremental -> route 'incremental' with 1200 vectors and keys mapped"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17t native queue log is reachable pc_kernel qlog over the C ABI (CRC-checked records, replay on open)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17t FIFO order survives push and pop 1000 pushed, 400 popped in order = True, 600 left"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17t reopening replays the exact queue state 1400 records replayed (file 22664 bytes), len 600, head b'item-00400', truncated 0, corrupt False"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17t replaying twice is idempotent second replay left len 600 and head b'item-00400' unchanged"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17t a torn tail is dropped and reported, not guessed 2 trailing bytes dropped, 1399 records replayed, len 601, head b'item-00399'"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17t a corrupted record stops replay instead of returning wrong data corrupt flagged True after 0 records, len 0 (a silent full replay would be the bug)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17t push and pop sustain a measurable rate 40000 operations in 0.251 s = 159350 ops/s (file 680064 bytes)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17u policy sandbox is reachable pc_kernel policy: 20 context fields, 512 step budget, no host calls"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17u a legal policy changes real allocation policy 'w_quantum = 1.0; w_pcu = 3.0; w_emram = 1.0; w_qis = 1.0' -> weights [1.0, 3.0, 1.0, 1.0] applied to the native pool; request 4 granted [4, 12, 4, 4]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17u every illegal policy is refused and none of them touch the kernel 6 illegal policies refused; pool granted [4, 4, 4, 4] before and [4, 4, 4, 4] after"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17u refusals are specific, not a blanket failure distinct refusal kinds: ['division by zero', 'output never assigned', 'syntax', 'unknown function', 'unknown identifier or target', 'weight out of range']"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17u the step budget actually binds a 615-byte program was refused with 'step budget exceeded: step budget 512 exceeded' (budget 512; a larger budget would be decorative"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17u policies read the context instead of returning constants free_pcu 64 -> w_pcu 4.0, free_pcu 16 -> w_pcu 1.0"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17u evaluation is deterministic same program and context replayed to identical weights [1.0, 4.0, 1.0, 1.0] in 24 steps"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17v the protocol layer matches an independent implementation byte for byte 307 commands, 0 differing replies, 100 items left (reference expects 100)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17v the server accepts a TCP connection pckernel --serve on 127.0.0.1:63692, one queue log behind a wire"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17v the wire replies match the reference over real TCP 307 round trips in 0.013 s (24522 ops/s), 0 differing replies"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17v unknown commands and foreign keys are refused explicitly SET -> b\"-ERR unknown command 'SET'\\r\\n\", LLEN other -> b\"-ERR this server owns the queue 'wsq'\\r\\n\""
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17v the log replays to the reference state after the server is killed 100 items survived the kill, identical to the reference = True (300 records replayed)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17w an allocation with no policy is recorded as having none decision 0 carries policy_eval 0 and granted [4, 4, 4, 4]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17w an allocation names the policy evaluation that produced it decision 1 -> policy_eval 101, granted [4, 12, 4, 4] (weight 3.0 on pcu)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17w the evaluation record matches the policy that was installed record: eval 101, hash 10695132800344175874 (program hash 10695132800344175874), weights [1.0, 3.0, 1.0, 1.0]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17w two policies produce two distinct evaluations and decisions map to the right one program hashes 10695132800344175874/9838395473406510711 differ; decisions [0, 101, 202]; last grant [8, 4, 4, 4]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17w a refused policy adds no evaluation and leaves the binding intact refusal 'weight out of range: w_pcu = 99 is outside [0.1, 10]'; decision 3 still names eval 202; no new record (was 3)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17w every allocation traces back to exactly one evaluation record evaluations reachable from the decision log: [101, 202]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17x a read-only decision returns a distribution without training weights [0.25, 0.25, 0.25, 0.25] sum to 1.000000000000; digest unchanged by a non-learning tick = True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17x the same telemetry stream reproduces the same model two runs from a fresh model ended with digest 4970621692020889610 == 4970621692020889610"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17x learning actually reduces the loss on the stream mean loss 1.1672 over the first 20 ticks -> 1.1291 over the last 20"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17x every decision is logged with its inputs identity 200 entries; last entry seq 200, features hash 7030675527663472091, weights [0.2894, 0.2671, 0.2475, 0.196]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17x the learner does not sit in the allocation hot path allocate p50 500 ns / p99 1100 ns without ticks vs p50 500 ns / p99 700 ns with a tick every 50 allocations (p99 ratio 0.64)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17y the model is the real weight source for allocation grant without the model [4, 4, 4, 4]; with model weights [0.1, 1.3333, 1.3333, 1.3333] -> [0, 5, 5, 5]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17y different telemetry produces different real grants pcu-heavy telemetry [0, 5, 5, 5] vs quiet telemetry [11, 2, 2, 2] (same pool, same request)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17y learning changes what the allocator actually grants same telemetry: untrained model granted [4, 4, 4, 4], after 200 ticks [0, 5, 5, 5]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17y the model recomputes on a cadence and the allocation reads a cache recomputes 133, cache hits 8367 over 8500 ticks; p50 900 ns at cadence 64 vs 1000 ns at cadence 1 vs 500 ns without the model - the two model figures match, which is why the delta is attributed to the call shape (+100%), not to the model [machine: cores=32 affinity=0xffffffff of 0xffffffff]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17y the model cost is measured in the kernel, not across the ABI in-process: plain 31.6, cadence1 62.1 (+30.5), cadence64 37.6 (+6.0) ns/op against a harness floor of 0.5 ns; Python-side p50 500 -> 1000 ns is the FFI call shape and is reported only [machine: cores=32 affinity=0xffffffff of 0xffffffff]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17z a product redis client connects to the native server redis client Redis (real-redis) against a server owning the key 'pc:queue:q'"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17z the same command set produces the same product behaviour native [(0, 'm0'), (1, 'm1'), (2, 'm2'), (3, 'm3'), (4, 'm4')] vs fakeredis [(0, 'm0'), (1, 'm1'), (2, 'm2'), (3, 'm3'), (4, 'm4')]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17z the queue state after the same operations agrees native stats {'queue': 'q', 'kind': 'redis', 'depth': 0, 'inproc': 0, 'recovered': 0, 'audited_total': 10} vs reference {'queue': 'q', 'kind': 'redis', 'depth': 0, 'inproc': 0, 'recovered': 0, 'audited_total': 10}"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v17z everything the product wrote is in the log after the server dies 13 records replayed, 3 items still queued, tail present = True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v182 the boot entry declares ownership instead of implying it owners 'native'/'native', distinct pids 60808/60220, ports 63696/63697"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v182 a client attaching to the same root sees the same state state.json says queue_items=0 and an independent client reads 0"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v182 a write through the wire lands in the state a client reads back wire DBSIZE b':2\\r\\n'; an independent read finds 2 items headed by b'beta'"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v182 two instances have disjoint queues instance A holds 2 items; instance B reports DBSIZE b':0\\r\\n' LLEN b':0\\r\\n'"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v182 killing one instance leaves the other serving after killing A, B answered b'$10\\r\\nstill-here\\r\\n'"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v182 a restarted instance replays what it had restarted instance serves on port 63701 and its log still holds ['beta', 'alpha']"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v182 two instances side by side each answer every request given to them alone: 100001 replies / 100000 carrying an integer out of 100001; side by side: 100001/100000 and 100001/100000 - every request was answered, none was dropped, and instance A was still serving afterwards"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v182 the aggregate scaling is reported, not asserted REPORTED ONLY: one instance 1.228 s (81420 ops/s); two in parallel 1.394 s and 1.377 s (143482 ops/s aggregate) -> 1.76x on 32 logical processors. Aggregate scaling needs core exclusivity, which this host does not provide, so it is not claimed."
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 the kernel reports the cores it may run on system mask 0xffffffff, so masks are expressible"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 a requested core mask is applied and declared requested 0x3/0xc, declared 0x3/0xc"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 two instances hold disjoint core masks instance A on 0x3, instance B on 0xc, intersection 0x0"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 an impossible mask is reported, not silently claimed requested 68719476720 -> cores 0xffffffff, affinity note 'requested 0xffffffff0 REFUSED, staying on 0xffffffff'"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 throughput on partitioned cores is measured and reported A on 0x3: 20000 pushes in 0.286 s (70031 ops/s); B on 0xc: 0.275 s (72634 ops/s) - not asserted: Windows does not isolate these cores"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 the kernel builds and holds a queryable graph dim 64, 1200 rows, built in 64.6 ms, queried through the kernel handle"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 the kernel query path agrees with the Python one on the same graph 20/20 queries returned identical id lists; worst distance difference 4.96e-07 (the Python path rounds its score to six decimals)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 recall against metric-consistent ground truth matches the Python path recall@10 vs L2 brute force: kernel path 1.000, Python path 1.000 (delta 0.000)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 the kernel query latency is measured and reported p50 0.035 ms in the kernel vs 0.857 ms through the Python control loop (24.6x) - reported, not asserted: the comparison is not like for like"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v183 asking for more neighbours than exist returns what exists a 3-row graph answered a k=10 query with 3 results"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v185 the kernel starts a service and keeps it up while it answers probes service queue: state running, restarts 0, probe failures 0 (probe is the native client asking the native server for PING)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v185 a crashing service is restarted and its exit code is recorded restarts 2, last exit 3"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v185 an exhausted restart policy stops restarting instead of looping after 2 restarts the service is failed; further ticks leave it there"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v185 a failed service is not restarted again restarts stayed at 2 across four more supervision rounds"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v185 a failing probe is treated as unhealthy and triggers a restart probe failures 1, restarts 1, state running"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v185 every supervision decision is logged with a sequence number 8 decisions, strictly increasing sequence numbers, kinds ['failed', 'restart', 'start', 'unhealthy']"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v185 stopping a service is also a logged decision queue is stopped and the last decision is (9, 'stopped', 0)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v186 the four product scenarios produce a digest that is reproducible retrieval 7848728101767877936, queue 12219206962352406001, policy 1048189671771188734, wire 7149289470494759736 - two consecutive runs agree"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v186 a single changed result changes the digest one swapped neighbour id moved the retrieval digest from 7848728101767877936 to 8448647396774118139"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v186 the baseline is recorded as an artifact a future entry must match wrote OS_ENTRY_EQUIVALENCE_BASELINE.json with combined digest 6675966062553302192 over 4 scenarios"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v186 the baseline records what each scenario depends on facts: {'retrieval': {'queries': 8, 'k': 10, 'ef': 64}, 'queue': {'backend': 'fakeredis', 'messages': 5}, 'policy': {'granted': [4, 12, 4, 4], 'steps': 15}, 'wire': {'replies': 6}}"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v187 the kernel owns the entry and says what it supervises entry banner declares 'PC-KERNEL-ENTRY owner=native supervised=D:\\\\soft\\\\anaconda3\\\\python.exe C:\\\\Users\\\\le' and the state file names the supervised worker"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v187 the native service answers while the host worker runs LPUSH 'CLIENT-REPLY :1\\\\r\\\\n', DBSIZE 'CLIENT-REPLY :1\\\\r\\\\n' with the worker alive"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v187 a dying worker is restarted at least once restarts 5, watch parse error None"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v187 the supervisor reaches the failed state at the cap the watch reported state 2 at restarts=5 (None means it never did)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v187 a failed service is not restarted again frozen at 5 after the failure was seen at 5"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v187 the native service survives the worker restarts the native service answers 'CLIENT-REPLY :1\\\\r\\\\n' while its supervised worker keeps dying"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v187 the kernel-owned entry reproduces the recorded wire baseline wire digest 7149289470494759736 vs recorded 7149289470494759736 (the other three scenarios are in-process and cannot be affected by who owns the entry)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v188 rows enter the hot tier and the reservation is mapped once 2048 rows at id 0, hot map events 1 / cold map events 1 for the whole session"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v188 a full hot tier refuses instead of migrating unasked one row past the reservation returned -1 with 0 migrations and 1 refusals (an append must never move a row on its own)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v188 a demoted row reads back byte-identical from the cold file demoted 512 rows, all now in the cold tier, and all 512 read back value-for-value equal to what was written"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v188 demote then promote round-trips the whole set byte for byte all 2048 rows read equal from the cold file and again after being promoted back (promoted 2048)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v188 the policy demotes the coldest rows and keeps the hot ones after 1024 rows were touched 3x each, enforce_target(0.5) moved 1024 rows and the whole touched set stayed hot while the untouched set went cold"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v188 repeated enforcement lands the hot ratio in the target band hot 1024 of 2048 = 0.5000 (band 0.5 +- 0.1) and a second enforce_target(0.5) moved 0 rows: converged, not oscillating"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v188 migration cost is measured, not estimated 23264 migrations (12144 down, 11120 up), 11911168 bytes moved = exactly 23264 rows x 512 bytes, 1718900 ns total, 73.9 ns/row"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v188 the migration cost is proportional to the bytes moved fit over 4 in-cache sizes: 0.0420 ns/byte (21.5 ns per 512-byte row), intercept 9 ns, worst residual 11.7%, per-byte spread 1.23x (limits 0.35 and 2.00x); full curve 16 rows/8192 B -> 400 ns (0.0488 ns/B), 32 rows/16384 B -> 700 ns (0.0427 ns/B), 64 rows/32768 B -> 1300 ns (0.0397 ns/B), 128 rows/65536 B -> 2800 ns (0.0427 ns/B), 256 rows/131072 B -> 9200 ns (0.0702 ns/B), 512 rows/262144 B -> 20800 ns (0.0793 ns/B)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v188 the whole cost curve is recorded, including where it bends every size produced a positive measurement: 16 rows/8192 B -> 400 ns (0.0488 ns/B), 32 rows/16384 B -> 700 ns (0.0427 ns/B), 64 rows/32768 B -> 1300 ns (0.0397 ns/B), 128 rows/65536 B -> 2800 ns (0.0427 ns/B), 256 rows/131072 B -> 9200 ns (0.0702 ns/B), 512 rows/262144 B -> 20800 ns (0.0793 ns/B) - the rate rising past the cache-resident sizes is a hardware fact about this machine and is recorded rather than asserted"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the real entry starts on its own and its dependencies are named python -u -m weave_summer_os --boot -> rc=0 in 4.1s, banner=True, kernel-init stages complete=True (this is the discriminator: when it fails the entry did not come up, and supervision was never given a chance to fail)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the supervised spec survives the kernel argument split interpreter path 'D:\\\\soft\\\\anaconda3\\\\python.exe' has no space, so the kernel word-split of the entry spec yields an executable and 4 arguments"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the kernel owns the real entry and says what it supervises owner=native in the banner and in state.json, supervised spec recorded verbatim, child output directed to supervised.log"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the supervised product entry really came up the kernel reports child pid 62868 and the child own log shows the product REPL prompt (12 bytes captured from supervised.log)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the native service answers while the product entry runs LPUSH 'CLIENT-REPLY :1\\\\r\\\\n', DBSIZE 'CLIENT-REPLY :1\\\\r\\\\n' with the real entry resident"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 an interpreter this kernel does not supervise is spared 非内核子进程的解释器(pid 58744,本进程直接起但不在内核名下):创建成功=True,消除时在场=True,消除后仍存活=True,在豁免名单里=True,未被杀=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the elimination takes exactly what this check owns terminated 1 of 5 interpreters, every one of them a descendant of the kernel this check started = True; 4 were spared and labelled ['not owned by this check', 'observer chain'] (of those, 3 were already running before the check and 2 appeared during it); survivors after the elimination: [36508, 45004, 46824, 58744, 74164]"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the elimination included the product entry itself the killed set contains the supervised product entry: ['\"D:\\\\soft\\\\anaconda3\\\\python.exe\" -u -m weave_summer_os.run_os --no-tick']"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the native queue still answers with no Python alive DEL :1\\r\\n, LPUSH :1\\r\\n, DBSIZE :1\\r\\n, BRPOP *2\\r\\n$3\\r\\nwsq\\r\\n$12\\r\\nafter-python\\r\\n, DBSIZE :0\\r\\n - every reply came from the Rust service to the Rust client"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 with no Python alive, native retrieval answers what Python answered the interpreter-free run returned the same 8 neighbour lists and the same FNV-1a digest 7848728101767877936 (8 queries, k=10, ef=64 over the same rows and queries written to disk before the kill)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the supervisor brings the product entry back after the kill after the machine-wide kill the supervisor recorded 1 restart(s) and the entry own output shows 2 start-ups in 4.0s - the restart is visible in the product output, not only in the supervisor counters"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the supervisor reaches the cap and stops restarting state 2 at restarts=5, still 5 1.6s later, after 5 further kills of the supervised entry (cap is 5)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the native service survives every restart of the entry the native service answers 'CLIENT-REPLY :0\\\\r\\\\n' while its supervised entry sits failed and frozen"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the four recorded product digests still reproduce recorded vs reproduced: {'retrieval': (7848728101767877936, 7848728101767877936), 'queue': (12219206962352406001, 12219206962352406001), 'policy': (1048189671771188734, 1048189671771188734), 'wire': (7149289470494759736, 7149289470494759736)} (the entry moved, the answers did not)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the kernel-owned entry reproduces the recorded wire baseline wire digest 7149289470494759736 vs recorded 7149289470494759736 over the reading of the product entry by the kernel"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v189 the artifact records what moved and what may not be claimed wrote OS_ENTRY_PRODUCT_MIGRATION.json: entry spec, its arguments and dependencies, the probe result, the protected foreign interpreters, and the explicit statement that the product start-up path is still Python"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v190 a clean close resumes the same rows, tiers, counters and ids wrote 1024 rows, touched 512, demoted 256; flush cleared dirty (0); reopened: rows equal=True, 1024 tier placements equal=True, access counts equal=True, counters differing in nothing (migrations 256, bytes 65536)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v190 the allocator resumes, so a reopened container keeps growing the append after recovery landed at id 1024, exactly where the closed session had stopped (1024 rows)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v190 a torn ledger is refused, and the refusal names the check truncated to half (16624 bytes): the ledger is torn or corrupt: checksum 0000000000000002 but the bytes hash to 1f0878501bb86740 | truncated to 60 bytes: the ledger is 60 bytes, shorter than the 160 byte header: it was truncated"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v190 a death after a move is refused because the ledger no longer matches the helper moved 128 rows and exited without a flush (rc=0); a move grows the cold watermark, so the ledger is caught by the watermark check rather than by the dirty word: the ledger describes containers with committed rows (hot 1024 / cold 256) but these containers hold (hot 1024 / cold 384): it belongs to another sessi"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v190 a death after a touch is refused by the dirty word alone the helper touched 128 rows - no move, so both watermarks still match - and exited without a flush; only the dirty word reveals that the access counts in the ledger are stale: the container was mutated after the last ledger write (dirty=1): the ledger does not describe it, and a later move may have reused an already-committe"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v190 a refusal leaves the containers exactly as they were between the snapshots the only events were two refused opens; every file of the refused container hashes as before ({'hot.bin': True, 'cold.bin': True, 'hot.bin.ledger': True}), the other container ledger is untouched (True), and the container still reads through a read-only map: 256 committed rows, row 0 intact=True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v190 a container pair can be moved and still resumes the pair was copied to another directory and reopened there (True); the ledger describes the pair by the session id in both headers, so the path it sits on is not part of its identity"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v190 containers from two different pairs cannot be joined one pair hot container against another pair cold container: the ledger describes session 1791378176280837449 but the containers carry 1791378176280837449 and 179137817631 | the same pair opened with twice the cold capacity: the ledger describes dim 32 hot 1024 cold 2048, but this open asks for dim 32 hot 1024 cold 4096"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v191 the published figure still agrees with the artifacts it came from snapshot vs sources: suite、基线四摘要、入口规格、内核模块数全部一致;图不是靠手改数字维持的"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v191 every figure on the diagram came from a source collected: kernel 16 源文件/14 模块/selftest (39, 39), tier 15 项实测, suite PC-UNIFIED-FAIL, deploy PC-UNIFIED-OK, baseline 4 摘要, entry 探针 rc=0, product 163 模块"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v191 no label escapes its box and no two boxes overlap 69 个文本块, 0 处越界/重叠;渲染 926872 字节 (布局是自查出来的,不是靠人眼看出来的)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v191 the deliverable is one self-contained page png True(931246 字节);html True(1243332 字节,内嵌图 + 来源表,无外部依赖)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v192 the inventory covers exactly the apps the registry declares 注册表 20 个(14 面板 + 6 命令);清单 20 个,集合一致 = True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v192 every command-backed app was run and reached its own marker 6 条命令型入口:未测 无,退出码非零 无,marker 未命中 无;实测耗时 qcviz=0.6s qsleng=0.9s unca=2.3s brain=2.0s rtlchk=1.6s oscore=0.0s"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v192 the desktop calls no backend path that does not exist 前端调用 52 条路径,后端声明 81 条;缺口 = 无(一个缺口就是一个点了没反应的按钮)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v192 the seven file endpoints work end to end 沙箱根 C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer;往返 建目录→写→读→改名→删 共 8 步全 200,读回内容与写入一致 = True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v192 the sandbox refuses every path that leaves it 沙箱外尝试 6 条全部被拒 = True,逃逸成功的 无;读仓库外文件返回 403"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v192 endpoints that exist but are not wired up are reported as such 后端 7 个端点,前端接上 2 个(/api/fs/list /api/fs/read),未接 5 个(/api/fs/delete /api/fs/mkdir /api/fs/rename /api/fs/sandbox_root /api/fs/write);清单与现场重算一致 = True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v193 a reader never sees a half-written document 400 次写、7018 次并发读:半截或抛异常 0 次(无);读到\"暂时不在\" 0 次(报告项:改名替换在 Windows 上有这个窗口,宽度取决于宿主,不是我们能断言的量)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v193 the writer replaces the file instead of truncating it write_json 走临时文件 + os.replace = True;不再有 open(path, w) 的截断写 = True"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v193 an empty state file reads as not-yet-written instead of raising 空文件返回默认值 'DEFAULT'(旧行为是 json.loads(\"\") 抛 JSONDecodeError,而它会把整场自检带停)"
+  },
+  {
+   "verdict": "PASS",
+   "text": "v193 a corrupt non-empty file still raises loudly 损坏的非空文件仍然抛出 JSONDecodeError——修复没有把响亮失败变成静默降级"
+  }
+ ],
+ "failures": [],
+ "marker": "PC-UNIFIED-OK",
+ "selftest_exit": 0,
+ "version": "1.7.0",
+ "notes_ascii": [
+  "v1.6.0 pq: hash-based post-quantum signatures (LMS/Winternitz",
+  "+Merkle, RFC 8554 family) with one-time-key reuse refusal",
+  "v1.6.0 pq: hybrid KEM X25519 + real BB84 QKD from quantum_base",
+  "(ML-KEM honestly reported unavailable in this environment)",
+  "v1.6.0 pq: quantum observables (QBER/intrusion gap/CHSH 2.828/",
+  "entanglement entropy) injected into the neural routing path",
+  "v1.6.0 mcast: global hopping multicast (TTL, dedupe, HMAC",
+  "per hop, tamper refusal, no central broadcaster)",
+  "v1.6.0 kuramoto: continuous RK4 oscillator bank driving a",
+  "smooth scheduling control signal (steady-state jump ~0)",
+  "v1.6.0 guard: staged pipeline collect/features/neural/policy/",
+  "decision/enforce/audit with timings, short-circuit, PQ-signed",
+  "v1.6.0 boundaries: dynamic-import guards, SoftHsm PIN policy +",
+  "scrypt + key-file second factor + lockout, PKCS#11-style",
+  "provider conformance, writable mmap index with append/reload",
+  "v1.5.0 defects: json was never imported in redis_full, so ACL",
+  "persistence silently wrote empty files (now imported, errors",
+  "surfaced via acl_error, and a static missing-import guard",
+  "scans the whole package)",
+  "v1.5.0 defects: length-prefixed KMS envelopes - a random",
+  "nonce containing the delimiter broke ~5% of key blobs",
+  "v1.5.0 defects: RedisRuntime now iterates with SCAN instead",
+  "of blocking KEYS; ACL key patterns cover every key-taking",
+  "command (multi-key included); HNSW save(mmap=True)",
+  "v1.5.0 defects: CLI devops perf-gate/coverage/matrix/",
+  "observability implemented; hardware HSM provider injectable",
+  "and the audit chain can be signed by the key back end",
+  "v1.4.0 pq: kmeans++ codebooks + ADC tables + float rerank",
+  "(m16 adc 0.42 -> rerank 0.993, m32 -> 1.000, 16-32x smaller)",
+  "v1.4.0 pq: metric-aware standardisation - cosine data must not",
+  "be mean-centred (that broke ranking: recall 0.007 vs 0.42)",
+  "v1.4.0 coverage: dynamic stdlib-trace gate, files discovered",
+  "from the run, per-file report, least-covered/hottest lists",
+  "v1.4.0 hsm: SoftHsm software back end (AES-GCM wrap with the",
+  "key id as AAD, PIN enrolment) so HSM paths run without",
+  "hardware; the PKCS#11 path stays and is labelled honestly",
+  "v1.3.0 scale: IVF/IVF-PQ index - 10k build 0.16s, 100k p95",
+  "3.8ms, numba/numexpr kernels, mmap storage, PQ codes",
+  "v1.3.0 perf: redis SCAN cursor/pipeline/TTL policy/sampling",
+  "v1.3.0 sec: redis ACL subset, per-tenant instances, KMS/HSM",
+  "back ends, audit hash chain + HMAC, RBAC points, quota",
+  "v1.3.0 ha: leader leases + auto election + fencing tokens,",
+  "cluster-scoped locks, multi-process failover drill",
+  "v1.3.0 cicd: perf regression gate, artifact signing, stdlib",
+  "coverage gate, multi-OS matrix, tracing spans, grafana+alerts",
+  "v1.3.0 neuro: sampling distillation, model registry+rollback,",
+  "confidence->quota closed loop, vector context retrieval",
+  "v1.3.0 product: TUI dashboard, deploy manifests (docker/",
+  "compose/systemd/k8s), runbook + chaos drills + compatibility",
+  "v1.2.0 pool: quantum+PCU+eMRAM+QIS in one resource pool",
+  "v1.2.0 pool: no-central gossip (roster fan-out, LWW merge)",
+  "v1.2.0 pool: tunnel balancing w/ crosstalk+temperature caps",
+  "v1.2.0 pool: Wave-MoE sparse activation (barrier off sleep)",
+  "v1.2.0 pool: QIS RTL inventory + real PCUScheduler/Kuramoto",
+  "v1.1.0 global redis: per-store namespaces on one server,",
+  "global queue/2PC/ops, scoped flush, runtime census",
+  "v1.1.0 ops agent: agents drive pipeline/devops with audit",
+  "v1.1.0 hnsw perf: cached matrix + heap beam search + bench",
+  "v1.1.0 heavy gate: image/neuro/agentsched real selfcheck",
+  "v1.0.0 redis: full self-built redis (strings/lists/hashes/",
+  "sets/zsets/keys+expiry/pubsub/multi-exec/16 dbs/AOF)",
+  "v1.0.0 vector: local HNSW ann db (recall-measured, persisted)",
+  "v1.0.0 seed: LAN seed registry + dual-address discovery",
+  "v1.0.0 cicd: one-stop pipeline + devops health/metrics/rollback",
+  "v1.0.0 submodule: per-module selfcheck + evolution tracking",
+  "v1.0.0 relations: global relation graph (agent lineage/radius)",
+  "v0.16 redis: self-built RESP2 server+client real TCP",
+  "v0.16 redis: probe tiers real-redis/self-redis/unreachable",
+  "v0.16 B3: cross-process node drill (independent process)",
+  "v0.16 C4: IANA timezones with real DST (zoneinfo)",
+  "v0.16 neuro: hyper decode evidence landed in ledger",
+  "v0.15 B3: HTTP RPC transport (remote.py NodeRpcServer/Client)",
+  "v0.15 B3: envelope factory + execute shared file/RPC paths",
+  "v0.15 B2: redis store probe real/fakeredis explicit + inject",
+  "v0.15 C3: cold-start policy audit/strict + ledger rows",
+  "v0.15 C4: night window clock source local/utc/offset",
+  "v0.14 B2: cluster 2PC participants/epoch/promote/replay",
+  "v0.14 B2: RedisTxCoordinator redis queue 2PC adapter",
+  "v0.14 B3: remote-executor v1 envelope + result ack + nodes",
+  "v0.14 B3: AgentDaemon cross-machine failover handoff",
+  "v0.14 C3: object quota (rate x window) x habits cross-check",
+  "v0.14 C4: rotation plan + night re-encrypt window",
+  "v0.14 C4: explicit-key persist policy (block bypass)",
+  "v0.13 landing: E1 target profiles, C3 hourly quota",
+  "v0.13 landing: A4 rule-vs-neural conflict flag",
+  "v0.13 landing: B2 tx leader epoch filter, B3 remote submit",
+  "v0.13 landing: C4 master steward, D2 kpi ledger, A3 adapter",
+  "v0.13 landing: D1 console watch cmd (js), desktop probe 200",
+  "v0.12 P1: three-source risk (level x expert x novelty/session)",
+  "v0.12 P2: guard federation fed_push/import + queue subscribe",
+  "v0.12 P3: ns write channel (policy/guard-rules) + teams view",
+  "v0.12 E3: session_risk continuous + triple-high protected audit",
+  "v0.12 F1/F2: ledger entropy source + alert quantum_anchor",
+  "v0.12 C1/C2: integrity cache + multi-anchor (enforce all)",
+  "v0.12 F3: tx content anchor (idempotency probe) + corpus ledger",
+  "v0.11 hyper decode: real HYPER_V3R decode 4.2s fields op/rd/rs",
+  "v0.11 quantum: real ledger entropy/phase/amp into manifold feats",
+  "v0.10 hypernet: HYPER_V3R/V4 real assets inventory + route slot",
+  "v0.10 manifold: GRU sequence expert (quantum features opt-in)",
+  "v0.10 neural sched: job rec neural annotation (agentsched)",
+  "v0.10 worker: guard resident subprocess autopoll worker",
+  "v0.9.0 quantum: QuantumLedger real QuantumSQL rows (量子台账)",
+  "v0.9.0 ext: guard rules DSL + real-history expert training",
+  "v0.9.0 fix: merge strategy(binary/ws/rename)+rename-rename",
+  "v0.9.0 fix: ExactlyOnceConsumer dedupe ack (effectively-once)",
+  "v0.9.0 fix: KeyVault import/remove explicit keys vault-managed",
+  "v0.9.0 fix: demo-password risk report + boot WARN (sec)",
+  "v0.8.0 training: formal LOTO_GUARD experts (MLP torch cuda,",
+  "train/val, checkpoint guard_expert_<FAM>.pt + meta json)",
+  "v0.8.0 training: routing first + expert inference fused in polls",
+  "v0.7.0 governance: snapshot/telemetry/sec-audit/slo/kpi/corpus",
+  "v0.7.0 governance: drift predictor + export bundle + ns deep views",
+  "v0.6.0 guard enrich: drift grading/cause/alert bus/autopoll/rebind",
+  "v0.6.0 neuro: Padmakali chain + LOTO pool deep fusion (route note)",
+  "v0.5.1 guard: smart-pool agent one-to-one fixed-point tracking",
+  "v0.5.1 guard: repo/image/library management + habit feed unified",
+  "v0.5.0 tx: cross-queue two-phase commit (atomic publish)",
+  "v0.5.0 sec: out-of-band seal anchor + enforced blocking",
+  "v0.5.0 keys: master-key rotation/undo + passphrase escrow",
+  "v0.4.1 merge: rename detection (exact+fuzzy) + ws auto-resolve",
+  "v0.4.1 queue: transactional file backend (fsync+inproc claim/recover)",
+  "v0.4.1 keys: KeyVault Fernet at-rest, policy auto-rotation, AESGCM enc",
+  "v0.4.1 sec: integrity sealing + tamper detect + lockdown demo pws",
+  "v0.4.1 habits: prototype memory + robust median/MAD threshold",
+  "v0.4 sec: account expiry + password max age policies enforced at logon",
+  "v0.4 sec: risk-based TOTP second factor (ELNN novelty, RFC6238 no-dep)",
+  "v0.4 qc: channel key rotation with old-key grace (keep 3) + key stats",
+  "v0.4 agentsched: AgentDaemon watch/burst supervision (backoff+cap)",
+  "v0.4 resolve: interactive merge-conflict resolver (ours/theirs/base)",
+  "v0.4 ns: linux-style namespace /etc /var /srv /dev /run /proc /home",
+  "v0.4 desktop: papercrane console window (os.js + pc_console.js)",
+  "Repo: git-like commit/checkout/branch snapshots (no git binary)",
+  "Mirror: three-way diff3 merge (clean union / conflict markers / ff)",
+  "MessageBus: durable file queue (cross-process) | memory | redis",
+  "QuantumChannel: HMAC-SHA256 authenticated frames (channel key file)",
+  "sec: NT-like kernel - accounts/groups/privileges/tokens/DACL/SRM/audit",
+  "agentsched: jobs scheduled via weave_summer_os PCUScheduler + AgentPool",
+  "habits: ELNN (neurocognitive) user-habit fingerprint, gradual re-adaptation"
+ ]
+}

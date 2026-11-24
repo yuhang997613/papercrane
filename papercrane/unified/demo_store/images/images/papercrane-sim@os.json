@@ -1,0 +1,23 @@
+{
+ "image_id": "72cd36b53d0127a1499561444bb10a74bde9838b017e72f5a2c926b7ba6c2b71",
+ "name": "papercrane-sim",
+ "tag": "os",
+ "spec": {
+  "name": "papercrane-sim",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "weave_summer_os/apps/papercrane_app.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 120,
+  "expect": [
+   "PAPERCRANE-OS-OK"
+  ],
+  "note": "波域嵌入 (模拟量子) + EdgeDeployer 量化折叠",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

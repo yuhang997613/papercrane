@@ -1,0 +1,23 @@
+{
+ "image_id": "bf739b19d8d1833a4c8283a77ceb946c65566025317fb65c97a5cce8172dd5f8",
+ "name": "qcomm-sim",
+ "tag": "os",
+ "spec": {
+  "name": "qcomm-sim",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "weave_summer_os/apps/qcomm_app.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 120,
+  "expect": [
+   "QCOMM-OS-OK"
+  ],
+  "note": "最新迭代: quantum_base 态矢/通道 + P0-19 honest 模拟器 + quantum_comm QSQL/sqlite 一体",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

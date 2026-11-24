@@ -1,0 +1,26 @@
+{
+ "image_id": "86084144cd28549f2baee4800b1ba969a8941fde4c5e0d5edcfcd776e30a8226",
+ "name": "os-kernel-rust",
+ "tag": "os",
+ "spec": {
+  "name": "os-kernel-rust",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "wsl",
+   "-e",
+   "bash",
+   "-lc",
+   "cd /mnt/c/Users/lenovo/WorkBuddy/Claw/brain/WeaveSummer/weave-os-kernel && rm -f /tmp/osd_k.log && (timeout 12 qemu-system-x86_64 -kernel kernel32.elf -serial file:/tmp/osd_k.log -display none -no-reboot -m 64) 2>/dev/null; grep -c \"microkernel boot\" /tmp/osd_k.log"
+  ],
+  "cwd": ".",
+  "timeout_s": 60,
+  "expect": [
+   "1"
+  ],
+  "note": "线1: qemu 真机引导烟测 (12s) [heavy]",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

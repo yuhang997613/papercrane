@@ -1,0 +1,27 @@
+{
+ "image_id": "290658b182dae77c375981614f57157a59dfa5ad21ebbc5aacf4cb1139cc6cf3",
+ "name": "os-core-rust-tests",
+ "tag": "os",
+ "spec": {
+  "name": "os-core-rust-tests",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "cargo",
+   "test",
+   "-p",
+   "weave-os-core",
+   "--quiet"
+  ],
+  "cwd": ".",
+  "timeout_s": 240,
+  "expect": [
+   "10 passed",
+   "2 passed"
+  ],
+  "note": "线3: 12 项测试 (含 MT19937 向量)",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

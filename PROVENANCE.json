@@ -1,0 +1,2222 @@
+{
+ "repo": "papercrane",
+ "source": "WeaveSummer monorepo",
+ "source_commit": "a68ec4a0ce57ee1e455592095faafa563aa9da41",
+ "extracted": "2026-11-25T00:48:16+0800",
+ "file_count": 316,
+ "total_bytes": 7951356,
+ "files": [
+  {
+   "path": "papercrane/adamw.py",
+   "source_path": "papercrane/adamw.py",
+   "size": 1382,
+   "source_sha256": "afd57bf5f1e6f51fd86ce883fba7f053173fde31141571e86921dd55edf5a738",
+   "sha256": "afd57bf5f1e6f51fd86ce883fba7f053173fde31141571e86921dd55edf5a738"
+  },
+  {
+   "path": "papercrane/config.py",
+   "source_path": "papercrane/config.py",
+   "size": 3749,
+   "source_sha256": "aa20c3c20fe2744093b1502695bf9f2438e27d038e5df703fda371aa399d3ecb",
+   "sha256": "aa20c3c20fe2744093b1502695bf9f2438e27d038e5df703fda371aa399d3ecb"
+  },
+  {
+   "path": "papercrane/cpbl_scheduler.py",
+   "source_path": "papercrane/cpbl_scheduler.py",
+   "size": 12485,
+   "source_sha256": "2f8cfcc39d702f71a58ab72f5aa915041db236146d264c171f8883ff3db67916",
+   "sha256": "2f8cfcc39d702f71a58ab72f5aa915041db236146d264c171f8883ff3db67916"
+  },
+  {
+   "path": "papercrane/deploy.py",
+   "source_path": "papercrane/deploy.py",
+   "size": 3129,
+   "source_sha256": "2ffbe1c5841d244909f3590d5f866862790d7dd75feb7485f28ddf14b1c1ff4b",
+   "sha256": "2ffbe1c5841d244909f3590d5f866862790d7dd75feb7485f28ddf14b1c1ff4b"
+  },
+  {
+   "path": "papercrane/distill.py",
+   "source_path": "papercrane/distill.py",
+   "size": 2149,
+   "source_sha256": "8fdd1547a39c03703096cdecbaf14958e96bb4ba186aa06d47f7317c326967cf",
+   "sha256": "8fdd1547a39c03703096cdecbaf14958e96bb4ba186aa06d47f7317c326967cf"
+  },
+  {
+   "path": "papercrane/elnn_watt_bridge.py",
+   "source_path": "papercrane/elnn_watt_bridge.py",
+   "size": 2226,
+   "source_sha256": "5f9865deb05488811ebfcfd2a5627118f2c09f8980d24084e8f39ec6ba076fda",
+   "sha256": "5f9865deb05488811ebfcfd2a5627118f2c09f8980d24084e8f39ec6ba076fda"
+  },
+  {
+   "path": "papercrane/ensemble.py",
+   "source_path": "papercrane/ensemble.py",
+   "size": 1978,
+   "source_sha256": "0a07e53c3e57349db8e9920e4ab0974628b9abaa192581fb0e91bbd1012dbb92",
+   "sha256": "0a07e53c3e57349db8e9920e4ab0974628b9abaa192581fb0e91bbd1012dbb92"
+  },
+  {
+   "path": "papercrane/evolve.py",
+   "source_path": "papercrane/evolve.py",
+   "size": 2423,
+   "source_sha256": "96ff91fccdd792c79d4f9fb5d9fdd863569c5e8045b481b99d28fb47f5ab0a78",
+   "sha256": "96ff91fccdd792c79d4f9fb5d9fdd863569c5e8045b481b99d28fb47f5ab0a78"
+  },
+  {
+   "path": "papercrane/layers.py",
+   "source_path": "papercrane/layers.py",
+   "size": 8178,
+   "source_sha256": "3b18affc6207d2548a2c2f9045786ddd695bfe5ca3ea3d5bb809b57c56f2be17",
+   "sha256": "3b18affc6207d2548a2c2f9045786ddd695bfe5ca3ea3d5bb809b57c56f2be17"
+  },
+  {
+   "path": "papercrane/lifecycle.py",
+   "source_path": "papercrane/lifecycle.py",
+   "size": 4797,
+   "source_sha256": "e35bb3a8873ce338706b6a4bc0a38288a9ce5dfd993a5797e6180b9f752c2b9a",
+   "sha256": "e35bb3a8873ce338706b6a4bc0a38288a9ce5dfd993a5797e6180b9f752c2b9a"
+  },
+  {
+   "path": "papercrane/loss.py",
+   "source_path": "papercrane/loss.py",
+   "size": 4241,
+   "source_sha256": "ee1e4c5a698f465be8d3cd938f8a4951f46f3742eaae7e7b4f84bf8bca2dfdf5",
+   "sha256": "ee1e4c5a698f465be8d3cd938f8a4951f46f3742eaae7e7b4f84bf8bca2dfdf5"
+  },
+  {
+   "path": "papercrane/memory_pool.py",
+   "source_path": "papercrane/memory_pool.py",
+   "size": 1709,
+   "source_sha256": "1e4d919cd63cbeab077de21c7bf200413f00ae98b904543592d58b9b31bde47d",
+   "sha256": "1e4d919cd63cbeab077de21c7bf200413f00ae98b904543592d58b9b31bde47d"
+  },
+  {
+   "path": "papercrane/meta_crane.py",
+   "source_path": "papercrane/meta_crane.py",
+   "size": 49291,
+   "source_sha256": "f8aa2ea04d72d7bd125d6bcb5c4ac31ddb8d4bc9f03b37fee2afc271574a8ca6",
+   "sha256": "f8aa2ea04d72d7bd125d6bcb5c4ac31ddb8d4bc9f03b37fee2afc271574a8ca6"
+  },
+  {
+   "path": "papercrane/moe_cognitive_router.py",
+   "source_path": "papercrane/moe_cognitive_router.py",
+   "size": 2691,
+   "source_sha256": "afb156680e9fae526a241c2144e683822435ff68913e5d1b70bcc8be7f5ea39a",
+   "sha256": "afb156680e9fae526a241c2144e683822435ff68913e5d1b70bcc8be7f5ea39a"
+  },
+  {
+   "path": "papercrane/moe_router.py",
+   "source_path": "papercrane/moe_router.py",
+   "size": 2598,
+   "source_sha256": "72e1bbc6442fb95357e5012cb9cacc9fc16fd530c524a913f1c26374de1d9928",
+   "sha256": "72e1bbc6442fb95357e5012cb9cacc9fc16fd530c524a913f1c26374de1d9928"
+  },
+  {
+   "path": "papercrane/morph.py",
+   "source_path": "papercrane/morph.py",
+   "size": 3033,
+   "source_sha256": "50dc991e6ca1580c2eccfc11abdb7e5a243e9a0f6904890d24f3e5568486ac35",
+   "sha256": "50dc991e6ca1580c2eccfc11abdb7e5a243e9a0f6904890d24f3e5568486ac35"
+  },
+  {
+   "path": "papercrane/orchestrator.py",
+   "source_path": "papercrane/orchestrator.py",
+   "size": 4225,
+   "source_sha256": "edb9f2dfc1056bb8735144752dbfd50b5e4269024dd62e31253bbad47092b986",
+   "sha256": "edb9f2dfc1056bb8735144752dbfd50b5e4269024dd62e31253bbad47092b986"
+  },
+  {
+   "path": "papercrane/orchestrator_v2.py",
+   "source_path": "papercrane/orchestrator_v2.py",
+   "size": 4042,
+   "source_sha256": "3102950c7769c452084c2ac83b09ea15ed5239b57e3e09b3992baafaa10927c7",
+   "sha256": "3102950c7769c452084c2ac83b09ea15ed5239b57e3e09b3992baafaa10927c7"
+  },
+  {
+   "path": "papercrane/papercrane.py",
+   "source_path": "papercrane/papercrane.py",
+   "size": 10174,
+   "source_sha256": "1bb87ad32bab64a3161faf1d990b158b9e1fd1e6d7ddeb16bff0a35ab69b6c31",
+   "sha256": "1bb87ad32bab64a3161faf1d990b158b9e1fd1e6d7ddeb16bff0a35ab69b6c31"
+  },
+  {
+   "path": "papercrane/pcu_bind.py",
+   "source_path": "papercrane/pcu_bind.py",
+   "size": 2264,
+   "source_sha256": "18d575be2dcba8966cb8c0b484cda66f3c2b309da84ffd800ca670b4b51f2407",
+   "sha256": "18d575be2dcba8966cb8c0b484cda66f3c2b309da84ffd800ca670b4b51f2407"
+  },
+  {
+   "path": "papercrane/pcu_estimate.py",
+   "source_path": "papercrane/pcu_estimate.py",
+   "size": 9167,
+   "source_sha256": "e3862b72d4c4fb4a3b4d71c3f8f710d4db0f3aed31329a5f25d065b402560e22",
+   "sha256": "e3862b72d4c4fb4a3b4d71c3f8f710d4db0f3aed31329a5f25d065b402560e22"
+  },
+  {
+   "path": "papercrane/physics_domain_moe.py",
+   "source_path": "papercrane/physics_domain_moe.py",
+   "size": 10853,
+   "source_sha256": "637dc26fffb8e3009eeef183b8d43f28081c479c277be11fe30245b87d9d9b7b",
+   "sha256": "637dc26fffb8e3009eeef183b8d43f28081c479c277be11fe30245b87d9d9b7b"
+  },
+  {
+   "path": "papercrane/profile.py",
+   "source_path": "papercrane/profile.py",
+   "size": 2483,
+   "source_sha256": "50d401c989d8653f70ef55d374e642a1c1357df39cac42a223c7f963aa2e9516",
+   "sha256": "50d401c989d8653f70ef55d374e642a1c1357df39cac42a223c7f963aa2e9516"
+  },
+  {
+   "path": "papercrane/qis_compiler.py",
+   "source_path": "papercrane/qis_compiler.py",
+   "size": 15401,
+   "source_sha256": "21b1a75cd84c662e9b106724fd8c8e1e4f9abb1144ee4eaeacafdc949c22aa87",
+   "sha256": "21b1a75cd84c662e9b106724fd8c8e1e4f9abb1144ee4eaeacafdc949c22aa87"
+  },
+  {
+   "path": "papercrane/quantize.py",
+   "source_path": "papercrane/quantize.py",
+   "size": 1452,
+   "source_sha256": "b51773b74777edc3c35809b919b136898f43b6cff55de3f7d2813d0bbaa478bc",
+   "sha256": "b51773b74777edc3c35809b919b136898f43b6cff55de3f7d2813d0bbaa478bc"
+  },
+  {
+   "path": "papercrane/registry.py",
+   "source_path": "papercrane/registry.py",
+   "size": 4489,
+   "source_sha256": "8153efbde9ac59b8d129e3dc09913422ecc734abbbfd565767f27614184a49d9",
+   "sha256": "8153efbde9ac59b8d129e3dc09913422ecc734abbbfd565767f27614184a49d9"
+  },
+  {
+   "path": "papercrane/scheduler.py",
+   "source_path": "papercrane/scheduler.py",
+   "size": 2792,
+   "source_sha256": "d98ff7f5fdf9a6502bdeefca1cd2569e4260b8601971400a37b749ec595033fe",
+   "sha256": "d98ff7f5fdf9a6502bdeefca1cd2569e4260b8601971400a37b749ec595033fe"
+  },
+  {
+   "path": "papercrane/serialize.py",
+   "source_path": "papercrane/serialize.py",
+   "size": 6716,
+   "source_sha256": "8cf4be94e6419df821922aa037f76863d881c67c81f846699b57ff1c7f1b9139",
+   "sha256": "8cf4be94e6419df821922aa037f76863d881c67c81f846699b57ff1c7f1b9139"
+  },
+  {
+   "path": "papercrane/string_modes.py",
+   "source_path": "papercrane/string_modes.py",
+   "size": 6999,
+   "source_sha256": "f0c8c65251b4bec4cf9e449db8db2e498c47d10cb22472cd86c37d822ea24de0",
+   "sha256": "f0c8c65251b4bec4cf9e449db8db2e498c47d10cb22472cd86c37d822ea24de0"
+  },
+  {
+   "path": "papercrane/sync_domain_moe.py",
+   "source_path": "papercrane/sync_domain_moe.py",
+   "size": 925,
+   "source_sha256": "03c98222d75d40ddbd15eec91c0628cc921ee81ca91ecdbbf66990da29206ec6",
+   "sha256": "03c98222d75d40ddbd15eec91c0628cc921ee81ca91ecdbbf66990da29206ec6"
+  },
+  {
+   "path": "papercrane/tda_quantum_bridge.py",
+   "source_path": "papercrane/tda_quantum_bridge.py",
+   "size": 10053,
+   "source_sha256": "59d189e6b8a43083cf425570cc008425834c0b0763de5b44968d488376ec7c38",
+   "sha256": "59d189e6b8a43083cf425570cc008425834c0b0763de5b44968d488376ec7c38"
+  },
+  {
+   "path": "papercrane/test_e2e_benchmark.py",
+   "source_path": "papercrane/test_e2e_benchmark.py",
+   "size": 13019,
+   "source_sha256": "d902511f7c77f23de60448ac30a15190479a2e8bc0bd627bb04c70b32e140985",
+   "sha256": "d902511f7c77f23de60448ac30a15190479a2e8bc0bd627bb04c70b32e140985"
+  },
+  {
+   "path": "papercrane/test_pdk_integration.py",
+   "source_path": "papercrane/test_pdk_integration.py",
+   "size": 11337,
+   "source_sha256": "ac1b28c835172431471d2a1b724afe1feba9abfd03c4fb76263aad167911235c",
+   "sha256": "ac1b28c835172431471d2a1b724afe1feba9abfd03c4fb76263aad167911235c"
+  },
+  {
+   "path": "papercrane/test_phase3_phase4_integration.py",
+   "source_path": "papercrane/test_phase3_phase4_integration.py",
+   "size": 13877,
+   "source_sha256": "74cc21db61a5f421c9bdb4a8dfef730dd282ce32025d1f47f0f67c853f5ee943",
+   "sha256": "74cc21db61a5f421c9bdb4a8dfef730dd282ce32025d1f47f0f67c853f5ee943"
+  },
+  {
+   "path": "papercrane/test_quantum_v2_integration.py",
+   "source_path": "papercrane/test_quantum_v2_integration.py",
+   "size": 12760,
+   "source_sha256": "ef567042becbc02dff39578ada5eed661f9cc84271b18da8f40fc0a87bc62505",
+   "sha256": "ef567042becbc02dff39578ada5eed661f9cc84271b18da8f40fc0a87bc62505"
+  },
+  {
+   "path": "papercrane/test_rtl_gen.py",
+   "source_path": "papercrane/test_rtl_gen.py",
+   "size": 6532,
+   "source_sha256": "78d532191535a755df8963e032f50646adebb5ca3025058740a4226f51da09c3",
+   "sha256": "78d532191535a755df8963e032f50646adebb5ca3025058740a4226f51da09c3"
+  },
+  {
+   "path": "papercrane/test_watt_elnn.py",
+   "source_path": "papercrane/test_watt_elnn.py",
+   "size": 5871,
+   "source_sha256": "f8c36908c51b0f64c3519d63b433d5cd5573cafcfebc888f5703cf1809821df0",
+   "sha256": "f8c36908c51b0f64c3519d63b433d5cd5573cafcfebc888f5703cf1809821df0"
+  },
+  {
+   "path": "papercrane/thousand_crane.py",
+   "source_path": "papercrane/thousand_crane.py",
+   "size": 15059,
+   "source_sha256": "a02cb9f974067b42a03b8b90c8cfc001768c6894ce5d764f33b133d1af5f0512",
+   "sha256": "a02cb9f974067b42a03b8b90c8cfc001768c6894ce5d764f33b133d1af5f0512"
+  },
+  {
+   "path": "papercrane/three_layer_cognitive_router.py",
+   "source_path": "papercrane/three_layer_cognitive_router.py",
+   "size": 13559,
+   "source_sha256": "298416080588bab42604db4c304996ade026169998bda84f066b0569fbbee454",
+   "sha256": "298416080588bab42604db4c304996ade026169998bda84f066b0569fbbee454"
+  },
+  {
+   "path": "papercrane/tools.py",
+   "source_path": "papercrane/tools.py",
+   "size": 3228,
+   "source_sha256": "257c59d887102420e1a799a65f99541cc3ff636215971241335eecde837e42ae",
+   "sha256": "257c59d887102420e1a799a65f99541cc3ff636215971241335eecde837e42ae"
+  },
+  {
+   "path": "papercrane/topology.py",
+   "source_path": "papercrane/topology.py",
+   "size": 1847,
+   "source_sha256": "ffb68ccd5ea2d30af78268b07015dd2679eb33441ce57b162d9009ede93e969f",
+   "sha256": "ffb68ccd5ea2d30af78268b07015dd2679eb33441ce57b162d9009ede93e969f"
+  },
+  {
+   "path": "papercrane/unified_gru.py",
+   "source_path": "papercrane/unified_gru.py",
+   "size": 15916,
+   "source_sha256": "a3302ef2537e1d7214bca50f4def236a56e0868381cd5ca0be089464fb041a46",
+   "sha256": "a3302ef2537e1d7214bca50f4def236a56e0868381cd5ca0be089464fb041a46"
+  },
+  {
+   "path": "papercrane/variants.py",
+   "source_path": "papercrane/variants.py",
+   "size": 3606,
+   "source_sha256": "4f0437dc4e177a49a55e8739bb6f3ef63aa15d80e198969e9e70f0d4cec5d561",
+   "sha256": "4f0437dc4e177a49a55e8739bb6f3ef63aa15d80e198969e9e70f0d4cec5d561"
+  },
+  {
+   "path": "papercrane/watt_elnn_quantum_bridge.py",
+   "source_path": "papercrane/watt_elnn_quantum_bridge.py",
+   "size": 12024,
+   "source_sha256": "7005d9738eb74432e07b67f19a999f0b8a3214020b67c810af1b46fb8fcabfe9",
+   "sha256": "7005d9738eb74432e07b67f19a999f0b8a3214020b67c810af1b46fb8fcabfe9"
+  },
+  {
+   "path": "papercrane/wave_embedding.py",
+   "source_path": "papercrane/wave_embedding.py",
+   "size": 13365,
+   "source_sha256": "8b4c3f9ec1c19c05b23acf0777f6d16060b28216094ce70abf1888cef9811f28",
+   "sha256": "8b4c3f9ec1c19c05b23acf0777f6d16060b28216094ce70abf1888cef9811f28"
+  },
+  {
+   "path": "papercrane/wave_gru.py",
+   "source_path": "papercrane/wave_gru.py",
+   "size": 30202,
+   "source_sha256": "e81b2cb37bfa2f6f969a4d65a0b85effd3dfd8004f0807ba2b18b8029ee6a4ee",
+   "sha256": "e81b2cb37bfa2f6f969a4d65a0b85effd3dfd8004f0807ba2b18b8029ee6a4ee"
+  },
+  {
+   "path": "papercrane/wave_optimizer.py",
+   "source_path": "papercrane/wave_optimizer.py",
+   "size": 13581,
+   "source_sha256": "53ce3820c29de04c036fb42ed234dce34bba40bed93406956e72545aba80e0bf",
+   "sha256": "53ce3820c29de04c036fb42ed234dce34bba40bed93406956e72545aba80e0bf"
+  },
+  {
+   "path": "papercrane/wide_area_lily.py",
+   "source_path": "papercrane/wide_area_lily.py",
+   "size": 17898,
+   "source_sha256": "ac617f78dd2c7eebca2c7125c0de54d9737f37b1d63b2e900f9cc24df055d83e",
+   "sha256": "ac617f78dd2c7eebca2c7125c0de54d9737f37b1d63b2e900f9cc24df055d83e"
+  },
+  {
+   "path": "papercrane/__init__.py",
+   "source_path": "papercrane/__init__.py",
+   "size": 7936,
+   "source_sha256": "6034ce495ac3520a6163eadeba885f6e67a0be4c4ce1dd5a1e4ef161dff4ee75",
+   "sha256": "6034ce495ac3520a6163eadeba885f6e67a0be4c4ce1dd5a1e4ef161dff4ee75"
+  },
+  {
+   "path": "papercrane/intelligence/agent.py",
+   "source_path": "papercrane/intelligence/agent.py",
+   "size": 11989,
+   "source_sha256": "83c728383e6c2214041b3845c02121616cecadc45adcb17be1496e84a1b26f17",
+   "sha256": "83c728383e6c2214041b3845c02121616cecadc45adcb17be1496e84a1b26f17"
+  },
+  {
+   "path": "papercrane/intelligence/cot.py",
+   "source_path": "papercrane/intelligence/cot.py",
+   "size": 7179,
+   "source_sha256": "59953ddd2d6519c03e262a5b028e9d80b5db8207980a9bd8108d929e6ddcaa55",
+   "sha256": "59953ddd2d6519c03e262a5b028e9d80b5db8207980a9bd8108d929e6ddcaa55"
+  },
+  {
+   "path": "papercrane/intelligence/cross_modal_retrieval.py",
+   "source_path": "papercrane/intelligence/cross_modal_retrieval.py",
+   "size": 7293,
+   "source_sha256": "0e2c0f7b8b4829f50e5a0f08a097116fd0971db56a0e17a59e4f899a19826ea5",
+   "sha256": "0e2c0f7b8b4829f50e5a0f08a097116fd0971db56a0e17a59e4f899a19826ea5"
+  },
+  {
+   "path": "papercrane/intelligence/flock_manager.py",
+   "source_path": "papercrane/intelligence/flock_manager.py",
+   "size": 8784,
+   "source_sha256": "2a0686517741e4d89388023854f9d053414d8ddf5ce3c599c9fab01bb36a28ed",
+   "sha256": "2a0686517741e4d89388023854f9d053414d8ddf5ce3c599c9fab01bb36a28ed"
+  },
+  {
+   "path": "papercrane/intelligence/group_memory.py",
+   "source_path": "papercrane/intelligence/group_memory.py",
+   "size": 4738,
+   "source_sha256": "c5b19d466d7ec05d35ec88457c7e60d4c89e429ad1b54fdb03e0126079922fa3",
+   "sha256": "c5b19d466d7ec05d35ec88457c7e60d4c89e429ad1b54fdb03e0126079922fa3"
+  },
+  {
+   "path": "papercrane/intelligence/hw_bridge.py",
+   "source_path": "papercrane/intelligence/hw_bridge.py",
+   "size": 9825,
+   "source_sha256": "b4108fe05250d50966125694f3cc77aafdc8ebc3668b198852ece56a9e441ba3",
+   "sha256": "b4108fe05250d50966125694f3cc77aafdc8ebc3668b198852ece56a9e441ba3"
+  },
+  {
+   "path": "papercrane/intelligence/memory.py",
+   "source_path": "papercrane/intelligence/memory.py",
+   "size": 6935,
+   "source_sha256": "884a6d658bbca21eb349a63ff90cc3bbf090084a67e1ca7a54f6fe968a92bb19",
+   "sha256": "884a6d658bbca21eb349a63ff90cc3bbf090084a67e1ca7a54f6fe968a92bb19"
+  },
+  {
+   "path": "papercrane/intelligence/migration_controller.py",
+   "source_path": "papercrane/intelligence/migration_controller.py",
+   "size": 5813,
+   "source_sha256": "d19bb8c115927f84f4b3cdb33be87c37c4f389f16c3178f9c0d5e04b995e6228",
+   "sha256": "d19bb8c115927f84f4b3cdb33be87c37c4f389f16c3178f9c0d5e04b995e6228"
+  },
+  {
+   "path": "papercrane/intelligence/multimodal_agent.py",
+   "source_path": "papercrane/intelligence/multimodal_agent.py",
+   "size": 6632,
+   "source_sha256": "8a8832f87796b0db9e35773838d21ce9ce845a69a4f7fc0010819a3a1578f417",
+   "sha256": "8a8832f87796b0db9e35773838d21ce9ce845a69a4f7fc0010819a3a1578f417"
+  },
+  {
+   "path": "papercrane/intelligence/perf_optimizer.py",
+   "source_path": "papercrane/intelligence/perf_optimizer.py",
+   "size": 8160,
+   "source_sha256": "8847fc299f459627049dcbc540f31b8bc9efad03c25908ebefd053295196a6b7",
+   "sha256": "8847fc299f459627049dcbc540f31b8bc9efad03c25908ebefd053295196a6b7"
+  },
+  {
+   "path": "papercrane/intelligence/policy.py",
+   "source_path": "papercrane/intelligence/policy.py",
+   "size": 7468,
+   "source_sha256": "7d1f24a33773bd6b74b31debef66a268767f440e35cdd204e880953c601fe742",
+   "sha256": "7d1f24a33773bd6b74b31debef66a268767f440e35cdd204e880953c601fe742"
+  },
+  {
+   "path": "papercrane/intelligence/reflexion.py",
+   "source_path": "papercrane/intelligence/reflexion.py",
+   "size": 5052,
+   "source_sha256": "1821799818d17ccd491e413bc80881e059746d96cbbc94585cc2842cb857a61c",
+   "sha256": "1821799818d17ccd491e413bc80881e059746d96cbbc94585cc2842cb857a61c"
+  },
+  {
+   "path": "papercrane/intelligence/swarm.py",
+   "source_path": "papercrane/intelligence/swarm.py",
+   "size": 10132,
+   "source_sha256": "bdef4872d53eb36f9f1aef153b5d61ac4256591d1176bf6d26a01286d4d1d87d",
+   "sha256": "bdef4872d53eb36f9f1aef153b5d61ac4256591d1176bf6d26a01286d4d1d87d"
+  },
+  {
+   "path": "papercrane/intelligence/task_assignment.py",
+   "source_path": "papercrane/intelligence/task_assignment.py",
+   "size": 11485,
+   "source_sha256": "a5bd4d81444a4cf650fb0502970968c355bdb198bdcab6b20276334e82104607",
+   "sha256": "a5bd4d81444a4cf650fb0502970968c355bdb198bdcab6b20276334e82104607"
+  },
+  {
+   "path": "papercrane/intelligence/__init__.py",
+   "source_path": "papercrane/intelligence/__init__.py",
+   "size": 5386,
+   "source_sha256": "514dd44d1eb38a878c995d75d7312a5962fbf350b0bc92cad4231678f5d4cce1",
+   "sha256": "514dd44d1eb38a878c995d75d7312a5962fbf350b0bc92cad4231678f5d4cce1"
+  },
+  {
+   "path": "papercrane/quantum_bridge/config.py",
+   "source_path": "papercrane/quantum_bridge/config.py",
+   "size": 1020,
+   "source_sha256": "f118a431191731a479a8e0e055de939cb80f23e79cf616adcc034df5a9917c22",
+   "sha256": "f118a431191731a479a8e0e055de939cb80f23e79cf616adcc034df5a9917c22"
+  },
+  {
+   "path": "papercrane/quantum_bridge/container_bridge.py",
+   "source_path": "papercrane/quantum_bridge/container_bridge.py",
+   "size": 19834,
+   "source_sha256": "da2986a0efc9e5834f24c5c0b8d8f60f751c59a4d09115bc4f47597373c3b1f0",
+   "sha256": "41f2f235a4c7e36600ecb17930c26e013f96c87ba6d09971cce67bc7ff795047"
+  },
+  {
+   "path": "papercrane/quantum_bridge/protocol_bridge.py",
+   "source_path": "papercrane/quantum_bridge/protocol_bridge.py",
+   "size": 2806,
+   "source_sha256": "65f3940e51b3b0505777d5169f2358c300bfe6bd7437545545e5015b54627760",
+   "sha256": "da3a4023ec4b699b58f9dc91d1eb6e03f0d596116ff3bed2ad3981a235efea5e"
+  },
+  {
+   "path": "papercrane/quantum_bridge/sql_bridge.py",
+   "source_path": "papercrane/quantum_bridge/sql_bridge.py",
+   "size": 5085,
+   "source_sha256": "41b30a6a3e85f1f0982a59d9262535a0dff648bc0533f65536c5b8d4a9cf8eb6",
+   "sha256": "6ba88055513299209b7a4d41ec956093894f65d06b162ee9336042c85e7e6edc"
+  },
+  {
+   "path": "papercrane/quantum_bridge/test_quantum_bridge.py",
+   "source_path": "papercrane/quantum_bridge/test_quantum_bridge.py",
+   "size": 8915,
+   "source_sha256": "defd31f3bcbc2f14754bb6c6bf735ae317fa8b4fa0a1d0044cf56e20677cdfdc",
+   "sha256": "defd31f3bcbc2f14754bb6c6bf735ae317fa8b4fa0a1d0044cf56e20677cdfdc"
+  },
+  {
+   "path": "papercrane/quantum_bridge/tx_bridge.py",
+   "source_path": "papercrane/quantum_bridge/tx_bridge.py",
+   "size": 4419,
+   "source_sha256": "86f9f93542dd068a3d3de140320e581304a34f6104cf8aa30465463d6bb84f7e",
+   "sha256": "689044b2c028d731875232108ee3724aeb2261efab300a5e89c117874852998d"
+  },
+  {
+   "path": "papercrane/quantum_bridge/vc_bridge.py",
+   "source_path": "papercrane/quantum_bridge/vc_bridge.py",
+   "size": 4134,
+   "source_sha256": "8c261503fa9b797376bcf5b80f76706c0dd7eda9a2fefa26875d809c9b562384",
+   "sha256": "1b8fe5e963c5fee9729c01eabfc7f3017c38dba7387ab24de513df8e97b1b03c"
+  },
+  {
+   "path": "papercrane/quantum_bridge/__init__.py",
+   "source_path": "papercrane/quantum_bridge/__init__.py",
+   "size": 930,
+   "source_sha256": "c65315bcac8f5cd1d0801572e5fd913bd1a178fda5ff68f125aebbe1b8c15d8b",
+   "sha256": "c65315bcac8f5cd1d0801572e5fd913bd1a178fda5ff68f125aebbe1b8c15d8b"
+  },
+  {
+   "path": "papercrane/sim/cross_validate.py",
+   "source_path": "papercrane/sim/cross_validate.py",
+   "size": 7578,
+   "source_sha256": "df6eece08024e2efc722b1d164435f924b9859f01c87952b19029939c3ba593a",
+   "sha256": "df6eece08024e2efc722b1d164435f924b9859f01c87952b19029939c3ba593a"
+  },
+  {
+   "path": "papercrane/sim/drc_report.txt",
+   "source_path": "papercrane/sim/drc_report.txt",
+   "size": 537,
+   "source_sha256": "3f65c7be6d6eb2764ee9b014d766a74f03218f26631599766396888305b80561",
+   "sha256": "942dbf09bec00da52844a8c3518e6bf2dfa32647ea43b509ed0102f6b8963f57"
+  },
+  {
+   "path": "papercrane/sim/emram_v2_ctrl.v",
+   "source_path": "papercrane/sim/emram_v2_ctrl.v",
+   "size": 3279,
+   "source_sha256": "2770a7ef74b50f14180e4245b8287a0ad71f593b4bebf80f105bde949c30d689",
+   "sha256": "2d35b4ea73a765cc14787b9a53781bf517b951c22ae42a1903c17077791f7cd1"
+  },
+  {
+   "path": "papercrane/sim/emram_v2_ctrl_synth.v",
+   "source_path": "papercrane/sim/emram_v2_ctrl_synth.v",
+   "size": 2193,
+   "source_sha256": "4dcc5fb98fa56dbf522d09750a49565e4b5a07627f5a5003c7a34b00f3e1acac",
+   "sha256": "4dcc5fb98fa56dbf522d09750a49565e4b5a07627f5a5003c7a34b00f3e1acac"
+  },
+  {
+   "path": "papercrane/sim/F5_XILINX_RESOURCE.md",
+   "source_path": "papercrane/sim/F5_XILINX_RESOURCE.md",
+   "size": 5463,
+   "source_sha256": "b723ff7a152feec47d4f41d966945876c7360a132d92efb65bac5516e1cea555",
+   "sha256": "b723ff7a152feec47d4f41d966945876c7360a132d92efb65bac5516e1cea555"
+  },
+  {
+   "path": "papercrane/sim/fpga_build.bat",
+   "source_path": "papercrane/sim/fpga_build.bat",
+   "size": 2991,
+   "source_sha256": "c1d5d6278c43b5bc18ce340c3250655a772c2d747a59566f36ac6c3186f351ad",
+   "sha256": "c1d5d6278c43b5bc18ce340c3250655a772c2d747a59566f36ac6c3186f351ad"
+  },
+  {
+   "path": "papercrane/sim/FPGA_RESOURCE_REPORT.txt",
+   "source_path": "papercrane/sim/FPGA_RESOURCE_REPORT.txt",
+   "size": 11547,
+   "source_sha256": "fcadd96074a12fa8b185b6b1ff0ff0c21cb22f350d019a29be55889b4080f734",
+   "sha256": "fcadd96074a12fa8b185b6b1ff0ff0c21cb22f350d019a29be55889b4080f734"
+  },
+  {
+   "path": "papercrane/sim/gen_pcu_mesh_rtl.py",
+   "source_path": "papercrane/sim/gen_pcu_mesh_rtl.py",
+   "size": 4854,
+   "source_sha256": "a00062ae94d71bb9d7db13b96c0644b835f69427904f5b413a80842e00bf3776",
+   "sha256": "a00062ae94d71bb9d7db13b96c0644b835f69427904f5b413a80842e00bf3776"
+  },
+  {
+   "path": "papercrane/sim/gen_rtl.py",
+   "source_path": "papercrane/sim/gen_rtl.py",
+   "size": 1451,
+   "source_sha256": "92cae84db9c63775967485e33843d5af4ed6d65bfb70436f93b458a281f44313",
+   "sha256": "92cae84db9c63775967485e33843d5af4ed6d65bfb70436f93b458a281f44313"
+  },
+  {
+   "path": "papercrane/sim/Makefile",
+   "source_path": "papercrane/sim/Makefile",
+   "size": 3246,
+   "source_sha256": "2c2c6d3a2f2c0a4a0c551430dffde219491e2e239e0b4952f7f0541fa756a967",
+   "sha256": "2c2c6d3a2f2c0a4a0c551430dffde219491e2e239e0b4952f7f0541fa756a967"
+  },
+  {
+   "path": "papercrane/sim/moe_router_v2.v",
+   "source_path": "papercrane/sim/moe_router_v2.v",
+   "size": 1306,
+   "source_sha256": "6faed0e9875b29458813fa243279977e7e52a91368b48f6893250bae0674163e",
+   "sha256": "6faed0e9875b29458813fa243279977e7e52a91368b48f6893250bae0674163e"
+  },
+  {
+   "path": "papercrane/sim/noc_v2_router.v",
+   "source_path": "papercrane/sim/noc_v2_router.v",
+   "size": 1967,
+   "source_sha256": "74f2b31ba45b45ebd0c0dac3f38964ff179541c0b27d28b71098f7e5388a2161",
+   "sha256": "899611589e7bc3b4c587c629e0f25e195daf6bd056554eb5ed52c09efcc07055"
+  },
+  {
+   "path": "papercrane/sim/noc_v3_router.v",
+   "source_path": "papercrane/sim/noc_v3_router.v",
+   "size": 6350,
+   "source_sha256": "8aadf6d367148b458abb463d0b9353d6e4618815511fdfee42c97718449f3e06",
+   "sha256": "8aadf6d367148b458abb463d0b9353d6e4618815511fdfee42c97718449f3e06"
+  },
+  {
+   "path": "papercrane/sim/pcu_mesh_sim.bat",
+   "source_path": "papercrane/sim/pcu_mesh_sim.bat",
+   "size": 2868,
+   "source_sha256": "420bf722b3d18ffbf4255eadbbf9297e2258ab195843157464cd772a6a42d8e6",
+   "sha256": "420bf722b3d18ffbf4255eadbbf9297e2258ab195843157464cd772a6a42d8e6"
+  },
+  {
+   "path": "papercrane/sim/phase_gate_unit.v",
+   "source_path": "papercrane/sim/phase_gate_unit.v",
+   "size": 999,
+   "source_sha256": "68ba2bfbde06f2bb628271b50b458451aefb2c914f160442f1252cc32c4c5bf5",
+   "sha256": "29b434ff873b816eb18836f0ddfecee7c47d927b6b85c6b810e9399a1ead35d1"
+  },
+  {
+   "path": "papercrane/sim/qis_sim_cycle.py",
+   "source_path": "papercrane/sim/qis_sim_cycle.py",
+   "size": 35392,
+   "source_sha256": "65408c3052cb8314cf7d9cedb0c9ca97ff6522ab623472814bcaaf54b58e8039",
+   "sha256": "65408c3052cb8314cf7d9cedb0c9ca97ff6522ab623472814bcaaf54b58e8039"
+  },
+  {
+   "path": "papercrane/sim/rtl_modules.v",
+   "source_path": "papercrane/sim/rtl_modules.v",
+   "size": 0,
+   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "papercrane/sim/run_pcu_mesh_stress_wsl.sh",
+   "source_path": "papercrane/sim/run_pcu_mesh_stress_wsl.sh",
+   "size": 5789,
+   "source_sha256": "b492d1eae9015fab10ec33d07904c0309e20122ea136a459d31714d17a3856aa",
+   "sha256": "b492d1eae9015fab10ec33d07904c0309e20122ea136a459d31714d17a3856aa"
+  },
+  {
+   "path": "papercrane/sim/run_pcu_mesh_wsl.sh",
+   "source_path": "papercrane/sim/run_pcu_mesh_wsl.sh",
+   "size": 6430,
+   "source_sha256": "1e5c6a8d3426fb45852f8d69f43cf52088c2ccc170d27316f162f1835fc43193",
+   "sha256": "1e5c6a8d3426fb45852f8d69f43cf52088c2ccc170d27316f162f1835fc43193"
+  },
+  {
+   "path": "papercrane/sim/run_regression.sh",
+   "source_path": "papercrane/sim/run_regression.sh",
+   "size": 6262,
+   "source_sha256": "c945be30f4d9eed3dd1bb741d3640eebc9f9e5187deb8f4067e6d47403e9e44f",
+   "sha256": "c945be30f4d9eed3dd1bb741d3640eebc9f9e5187deb8f4067e6d47403e9e44f"
+  },
+  {
+   "path": "papercrane/sim/run_sim.bat",
+   "source_path": "papercrane/sim/run_sim.bat",
+   "size": 1126,
+   "source_sha256": "928bbeb8e7988595b2ea4163b67419e29549b118d8d80001645e865fb1e22d0f",
+   "sha256": "928bbeb8e7988595b2ea4163b67419e29549b118d8d80001645e865fb1e22d0f"
+  },
+  {
+   "path": "papercrane/sim/run_sim.sh",
+   "source_path": "papercrane/sim/run_sim.sh",
+   "size": 3992,
+   "source_sha256": "e52939de96e75538d9c4004f3c37e0a3765839a2659badbc7604b85c696b91ff",
+   "sha256": "e52939de96e75538d9c4004f3c37e0a3765839a2659badbc7604b85c696b91ff"
+  },
+  {
+   "path": "papercrane/sim/run_simulation.py",
+   "source_path": "papercrane/sim/run_simulation.py",
+   "size": 15939,
+   "source_sha256": "80192098489a078aea240e07f61d4ad59c18d2c2ebb43e92459279f95e082587",
+   "sha256": "80192098489a078aea240e07f61d4ad59c18d2c2ebb43e92459279f95e082587"
+  },
+  {
+   "path": "papercrane/sim/run_sim_wsl.sh",
+   "source_path": "papercrane/sim/run_sim_wsl.sh",
+   "size": 5550,
+   "source_sha256": "359e318afee142418d6bac8924f1444b2232299864b4f8849275c075dfce615f",
+   "sha256": "359e318afee142418d6bac8924f1444b2232299864b4f8849275c075dfce615f"
+  },
+  {
+   "path": "papercrane/sim/run_yosys.sh",
+   "source_path": "papercrane/sim/run_yosys.sh",
+   "size": 2733,
+   "source_sha256": "66ddee36833a1f61e69347c7827dd0acfb5bb8cdf9ac9eead0f46c7c2acf1a24",
+   "sha256": "66ddee36833a1f61e69347c7827dd0acfb5bb8cdf9ac9eead0f46c7c2acf1a24"
+  },
+  {
+   "path": "papercrane/sim/run_yosys_f5.sh",
+   "source_path": "papercrane/sim/run_yosys_f5.sh",
+   "size": 4239,
+   "source_sha256": "658485037ca3a460af926a9d493e50f4a8abbb5a27dca5e630e0531b43034476",
+   "sha256": "658485037ca3a460af926a9d493e50f4a8abbb5a27dca5e630e0531b43034476"
+  },
+  {
+   "path": "papercrane/sim/run_yosys_f5_extra.sh",
+   "source_path": "papercrane/sim/run_yosys_f5_extra.sh",
+   "size": 3314,
+   "source_sha256": "a4adf008e39ac78f05d834873509f0e29b053c61bec0f64271fa8b86eb4ac388",
+   "sha256": "a4adf008e39ac78f05d834873509f0e29b053c61bec0f64271fa8b86eb4ac388"
+  },
+  {
+   "path": "papercrane/sim/run_yosys_quick.sh",
+   "source_path": "papercrane/sim/run_yosys_quick.sh",
+   "size": 2034,
+   "source_sha256": "9feb97a9affea4924e50b2c411c38de531e95bd7e8e59c6bf2c69d0ca9a432e4",
+   "sha256": "9feb97a9affea4924e50b2c411c38de531e95bd7e8e59c6bf2c69d0ca9a432e4"
+  },
+  {
+   "path": "papercrane/sim/testbench_cross_validate.v",
+   "source_path": "papercrane/sim/testbench_cross_validate.v",
+   "size": 4413,
+   "source_sha256": "d2dbe439e7dae7c5222d7bfae1c59ee79057cc0257f225a8ae66073b6ccf92a0",
+   "sha256": "d2dbe439e7dae7c5222d7bfae1c59ee79057cc0257f225a8ae66073b6ccf92a0"
+  },
+  {
+   "path": "papercrane/sim/testbench_emram_v2.v",
+   "source_path": "papercrane/sim/testbench_emram_v2.v",
+   "size": 3879,
+   "source_sha256": "7036237eb2bf427b8edf4ba36e125f117b8ed621080498e376fe741368905730",
+   "sha256": "7036237eb2bf427b8edf4ba36e125f117b8ed621080498e376fe741368905730"
+  },
+  {
+   "path": "papercrane/sim/testbench_emram_v2_stress.v",
+   "source_path": "papercrane/sim/testbench_emram_v2_stress.v",
+   "size": 4673,
+   "source_sha256": "ff59b7233f4866038d592019ea42542647a6605752f21b0d976880c878667a0b",
+   "sha256": "ff59b7233f4866038d592019ea42542647a6605752f21b0d976880c878667a0b"
+  },
+  {
+   "path": "papercrane/sim/testbench_moe_v2.v",
+   "source_path": "papercrane/sim/testbench_moe_v2.v",
+   "size": 2934,
+   "source_sha256": "1eda835cad66322173bbc5325397c2b92522ceb7cea4d5dece4a04650a21526a",
+   "sha256": "1eda835cad66322173bbc5325397c2b92522ceb7cea4d5dece4a04650a21526a"
+  },
+  {
+   "path": "papercrane/sim/testbench_moe_v2_stress.v",
+   "source_path": "papercrane/sim/testbench_moe_v2_stress.v",
+   "size": 4240,
+   "source_sha256": "af61610d09c21b7ec59d07b2f54ae61cdaab6b37aa8473220d1ddb4088946c9a",
+   "sha256": "af61610d09c21b7ec59d07b2f54ae61cdaab6b37aa8473220d1ddb4088946c9a"
+  },
+  {
+   "path": "papercrane/sim/testbench_noc_v2.v",
+   "source_path": "papercrane/sim/testbench_noc_v2.v",
+   "size": 4106,
+   "source_sha256": "fe5927b490c1bc980b5823e0b578f844a5978a002d4cb7454be976a1ad9457eb",
+   "sha256": "fe5927b490c1bc980b5823e0b578f844a5978a002d4cb7454be976a1ad9457eb"
+  },
+  {
+   "path": "papercrane/sim/testbench_noc_v2_stress.v",
+   "source_path": "papercrane/sim/testbench_noc_v2_stress.v",
+   "size": 4087,
+   "source_sha256": "80a2425ea89b958198fa302556a1d8f2e68db564949fd68f880a006f146e4494",
+   "sha256": "80a2425ea89b958198fa302556a1d8f2e68db564949fd68f880a006f146e4494"
+  },
+  {
+   "path": "papercrane/sim/testbench_noc_v3.v",
+   "source_path": "papercrane/sim/testbench_noc_v3.v",
+   "size": 7639,
+   "source_sha256": "b58d06070f8674d30f61485f04fe82681a9ad5af2334f1589c14485725e9b74d",
+   "sha256": "b58d06070f8674d30f61485f04fe82681a9ad5af2334f1589c14485725e9b74d"
+  },
+  {
+   "path": "papercrane/sim/testbench_pcu_mesh.v",
+   "source_path": "papercrane/sim/testbench_pcu_mesh.v",
+   "size": 11989,
+   "source_sha256": "93d3d0a3d23395404cf024e6d56dfe2ba2a5772346e17e21650066de0941cc19",
+   "sha256": "93d3d0a3d23395404cf024e6d56dfe2ba2a5772346e17e21650066de0941cc19"
+  },
+  {
+   "path": "papercrane/sim/testbench_pcu_mesh_stress.v",
+   "source_path": "papercrane/sim/testbench_pcu_mesh_stress.v",
+   "size": 22916,
+   "source_sha256": "46e750528d7f109efbd367508df2b2bd67ceb538ed0c1bc40a06f444655e0db0",
+   "sha256": "46e750528d7f109efbd367508df2b2bd67ceb538ed0c1bc40a06f444655e0db0"
+  },
+  {
+   "path": "papercrane/sim/testbench_phase_gate.v",
+   "source_path": "papercrane/sim/testbench_phase_gate.v",
+   "size": 3192,
+   "source_sha256": "e8e283ced94c7df01aefc91252613d50d50e2fa8c35839f444592ce0d032e9a1",
+   "sha256": "e8e283ced94c7df01aefc91252613d50d50e2fa8c35839f444592ce0d032e9a1"
+  },
+  {
+   "path": "papercrane/sim/testbench_phase_gate_stress.v",
+   "source_path": "papercrane/sim/testbench_phase_gate_stress.v",
+   "size": 3531,
+   "source_sha256": "56ac6893550c45c6e28f7354451c580885281b830944610ee77b972d275945cf",
+   "sha256": "56ac6893550c45c6e28f7354451c580885281b830944610ee77b972d275945cf"
+  },
+  {
+   "path": "papercrane/sim/testbench_three_layer.v",
+   "source_path": "papercrane/sim/testbench_three_layer.v",
+   "size": 4763,
+   "source_sha256": "5903d3085ecd625ad4f97e6ff6e22b007bb1b4e8ecdcbaf49b167543c509b3de",
+   "sha256": "5903d3085ecd625ad4f97e6ff6e22b007bb1b4e8ecdcbaf49b167543c509b3de"
+  },
+  {
+   "path": "papercrane/sim/testbench_three_layer_stress.v",
+   "source_path": "papercrane/sim/testbench_three_layer_stress.v",
+   "size": 5178,
+   "source_sha256": "669481c18b66ca1b0d2934bb2bad6364d8ef4355c628cffdbb4f693c7b81e029",
+   "sha256": "669481c18b66ca1b0d2934bb2bad6364d8ef4355c628cffdbb4f693c7b81e029"
+  },
+  {
+   "path": "papercrane/sim/testbench_weave_top.v",
+   "source_path": "papercrane/sim/testbench_weave_top.v",
+   "size": 12914,
+   "source_sha256": "04856cc2d751c3555f9fbe158fa527588153a4c8afd6b8611ca8c2f0459df26b",
+   "sha256": "04856cc2d751c3555f9fbe158fa527588153a4c8afd6b8611ca8c2f0459df26b"
+  },
+  {
+   "path": "papercrane/sim/test_pcu_mesh_cycle.py",
+   "source_path": "papercrane/sim/test_pcu_mesh_cycle.py",
+   "size": 13365,
+   "source_sha256": "726063e053915785598cb1de61890fd7b84579a025ccba462a7cc5b3190e7ddc",
+   "sha256": "726063e053915785598cb1de61890fd7b84579a025ccba462a7cc5b3190e7ddc"
+  },
+  {
+   "path": "papercrane/sim/three_layer_cog_router.v",
+   "source_path": "papercrane/sim/three_layer_cog_router.v",
+   "size": 1701,
+   "source_sha256": "93f5fd0bcd386b3d7f288752ec1ff878aa1964e5b1219c3c3f7478f8ccaa2283",
+   "sha256": "cddc42c7c2be1138c4642d8352c84f513d39cc3d134d17059ca280e54af5b112"
+  },
+  {
+   "path": "papercrane/sim/verify_pcu_mesh_vcd.py",
+   "source_path": "papercrane/sim/verify_pcu_mesh_vcd.py",
+   "size": 5725,
+   "source_sha256": "66143c0e4f4f8ce8efb7c7ff51bc5ae554ca2da21ca23b630d8a2bd517300a78",
+   "sha256": "66143c0e4f4f8ce8efb7c7ff51bc5ae554ca2da21ca23b630d8a2bd517300a78"
+  },
+  {
+   "path": "papercrane/sim/vivado_create_project.tcl",
+   "source_path": "papercrane/sim/vivado_create_project.tcl",
+   "size": 5630,
+   "source_sha256": "abc5065918aea868f8b4b01a54a0d1a2b433b95c6e0ab97ffa32f9eec062f211",
+   "sha256": "abc5065918aea868f8b4b01a54a0d1a2b433b95c6e0ab97ffa32f9eec062f211"
+  },
+  {
+   "path": "papercrane/sim/vivado_program.tcl",
+   "source_path": "papercrane/sim/vivado_program.tcl",
+   "size": 1341,
+   "source_sha256": "848e10381a5d081f00cf78060ddcb6d7a709712273b5ede1179acf34c20f6333",
+   "sha256": "848e10381a5d081f00cf78060ddcb6d7a709712273b5ede1179acf34c20f6333"
+  },
+  {
+   "path": "papercrane/sim/vivado_run_all.tcl",
+   "source_path": "papercrane/sim/vivado_run_all.tcl",
+   "size": 3222,
+   "source_sha256": "cf5261c3f9f1fc45bd583ec25bac00b69662e1da895c1ef12d96bc0ab952fdd9",
+   "sha256": "cf5261c3f9f1fc45bd583ec25bac00b69662e1da895c1ef12d96bc0ab952fdd9"
+  },
+  {
+   "path": "papercrane/sim/vivado_synth_impl.tcl",
+   "source_path": "papercrane/sim/vivado_synth_impl.tcl",
+   "size": 5547,
+   "source_sha256": "cacdab3a2c5034d0df149bb6491572f05639cd8e5ee305ba3a26ddc42f2241d7",
+   "sha256": "cacdab3a2c5034d0df149bb6491572f05639cd8e5ee305ba3a26ddc42f2241d7"
+  },
+  {
+   "path": "papercrane/sim/weave_top.v",
+   "source_path": "papercrane/sim/weave_top.v",
+   "size": 6057,
+   "source_sha256": "8f5d31c4d31b3d4009072f902b706ea971c77a848bd4aa33e8981ef27e223cbf",
+   "sha256": "8f5d31c4d31b3d4009072f902b706ea971c77a848bd4aa33e8981ef27e223cbf"
+  },
+  {
+   "path": "papercrane/sim/XILINX_REQUIREMENTS.md",
+   "source_path": "papercrane/sim/XILINX_REQUIREMENTS.md",
+   "size": 10920,
+   "source_sha256": "7432acdff451b183d40584830a12de5b36a14cb5a5c3e5e46d4ed899214d414b",
+   "sha256": "7432acdff451b183d40584830a12de5b36a14cb5a5c3e5e46d4ed899214d414b"
+  },
+  {
+   "path": "papercrane/sim/XILINX_SETUP.md",
+   "source_path": "papercrane/sim/XILINX_SETUP.md",
+   "size": 3511,
+   "source_sha256": "87ee85d569708cac8a7fe9824a7593fa7f88c23caed08c50bf050363e85f43e7",
+   "sha256": "87ee85d569708cac8a7fe9824a7593fa7f88c23caed08c50bf050363e85f43e7"
+  },
+  {
+   "path": "papercrane/sim/yosys_synth.ys",
+   "source_path": "papercrane/sim/yosys_synth.ys",
+   "size": 596,
+   "source_sha256": "cb78eecb04d45b058d153b192ad1bcda1cbc4a9937474fcde6607b7e1f00ccb0",
+   "sha256": "cb78eecb04d45b058d153b192ad1bcda1cbc4a9937474fcde6607b7e1f00ccb0"
+  },
+  {
+   "path": "papercrane/sim/__init__.py",
+   "source_path": "papercrane/sim/__init__.py",
+   "size": 0,
+   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "papercrane/sim/constraints/emram_v2.sdc",
+   "source_path": "papercrane/sim/constraints/emram_v2.sdc",
+   "size": 955,
+   "source_sha256": "e20df626ba2444330fdd6b646f41242b7c46f03c2d5639dbb8a80f7927c6e868",
+   "sha256": "e20df626ba2444330fdd6b646f41242b7c46f03c2d5639dbb8a80f7927c6e868"
+  },
+  {
+   "path": "papercrane/sim/constraints/emram_v2.xdc",
+   "source_path": "papercrane/sim/constraints/emram_v2.xdc",
+   "size": 1334,
+   "source_sha256": "667de83f8f26fd5973841d955cb356723d442465a7cb5e6b6fdc734b87be42b7",
+   "sha256": "667de83f8f26fd5973841d955cb356723d442465a7cb5e6b6fdc734b87be42b7"
+  },
+  {
+   "path": "papercrane/sim/constraints/moe_v2.sdc",
+   "source_path": "papercrane/sim/constraints/moe_v2.sdc",
+   "size": 367,
+   "source_sha256": "924f12f8fd5b5c7e4fc7ab399d00ef197eacc1ce3bbeef8bd544b005bb29510c",
+   "sha256": "924f12f8fd5b5c7e4fc7ab399d00ef197eacc1ce3bbeef8bd544b005bb29510c"
+  },
+  {
+   "path": "papercrane/sim/constraints/moe_v2.xdc",
+   "source_path": "papercrane/sim/constraints/moe_v2.xdc",
+   "size": 923,
+   "source_sha256": "042e62195ed2992e5f9c8e6f2c781b84e7ca5b503e869001dda8f7a8d8eb1a38",
+   "sha256": "042e62195ed2992e5f9c8e6f2c781b84e7ca5b503e869001dda8f7a8d8eb1a38"
+  },
+  {
+   "path": "papercrane/sim/constraints/noc_v2.sdc",
+   "source_path": "papercrane/sim/constraints/noc_v2.sdc",
+   "size": 366,
+   "source_sha256": "4d7d206e92052bb73fe7e57619774cfe226f737cabb4df08226031607b8a5dcf",
+   "sha256": "4d7d206e92052bb73fe7e57619774cfe226f737cabb4df08226031607b8a5dcf"
+  },
+  {
+   "path": "papercrane/sim/constraints/noc_v2.xdc",
+   "source_path": "papercrane/sim/constraints/noc_v2.xdc",
+   "size": 1091,
+   "source_sha256": "2f44bd747412bbad8c21ec970fe41c4a28394d01779a834a56b3999ed5a05fb2",
+   "sha256": "2f44bd747412bbad8c21ec970fe41c4a28394d01779a834a56b3999ed5a05fb2"
+  },
+  {
+   "path": "papercrane/sim/constraints/phase_gate.sdc",
+   "source_path": "papercrane/sim/constraints/phase_gate.sdc",
+   "size": 371,
+   "source_sha256": "e20f22670617e7c56fbfaebce11a956763451d631a288ff0dba8f7b20cbe6d33",
+   "sha256": "e20f22670617e7c56fbfaebce11a956763451d631a288ff0dba8f7b20cbe6d33"
+  },
+  {
+   "path": "papercrane/sim/constraints/phase_gate.xdc",
+   "source_path": "papercrane/sim/constraints/phase_gate.xdc",
+   "size": 801,
+   "source_sha256": "3b2340b5ec3fad0b96b8d31178046413f66adf4206cd0e6b89cf3f017b5a8cce",
+   "sha256": "3b2340b5ec3fad0b96b8d31178046413f66adf4206cd0e6b89cf3f017b5a8cce"
+  },
+  {
+   "path": "papercrane/sim/constraints/pins_arty_a7.xdc",
+   "source_path": "papercrane/sim/constraints/pins_arty_a7.xdc",
+   "size": 5516,
+   "source_sha256": "bc16dce4a1d9a2a578e1443714c68c78374d52aac3b2998a5e3f128aaedff6e8",
+   "sha256": "bc16dce4a1d9a2a578e1443714c68c78374d52aac3b2998a5e3f128aaedff6e8"
+  },
+  {
+   "path": "papercrane/sim/constraints/pins_basys3.xdc",
+   "source_path": "papercrane/sim/constraints/pins_basys3.xdc",
+   "size": 3857,
+   "source_sha256": "62693dfc03637305db8af2ed2bda2819cf073e0e6ef957cee2031b5e996107f7",
+   "sha256": "62693dfc03637305db8af2ed2bda2819cf073e0e6ef957cee2031b5e996107f7"
+  },
+  {
+   "path": "papercrane/sim/constraints/pins_nexys_a7.xdc",
+   "source_path": "papercrane/sim/constraints/pins_nexys_a7.xdc",
+   "size": 3440,
+   "source_sha256": "2be8cacd43c1a102dd8daea0bc03e7c32a5f553d2938dc8eff88125c4f1cbefc",
+   "sha256": "2be8cacd43c1a102dd8daea0bc03e7c32a5f553d2938dc8eff88125c4f1cbefc"
+  },
+  {
+   "path": "papercrane/sim/constraints/three_layer.sdc",
+   "source_path": "papercrane/sim/constraints/three_layer.sdc",
+   "size": 372,
+   "source_sha256": "726ffbe6dc51500d28c96f108a72ae412c460c7c8fdfc5fdde8b01d24d37d929",
+   "sha256": "726ffbe6dc51500d28c96f108a72ae412c460c7c8fdfc5fdde8b01d24d37d929"
+  },
+  {
+   "path": "papercrane/sim/constraints/three_layer.xdc",
+   "source_path": "papercrane/sim/constraints/three_layer.xdc",
+   "size": 816,
+   "source_sha256": "107eff84ef5127c8addce2af49b05bc6e8e25f4c945cc6f0a6bc866ad236555c",
+   "sha256": "107eff84ef5127c8addce2af49b05bc6e8e25f4c945cc6f0a6bc866ad236555c"
+  },
+  {
+   "path": "papercrane/sim/constraints/weave_top.sdc",
+   "source_path": "papercrane/sim/constraints/weave_top.sdc",
+   "size": 2180,
+   "source_sha256": "ad70e404d6989a3732052605b27ab4ec58605ff9cc66a6b2092a21ffa1cfdac2",
+   "sha256": "ad70e404d6989a3732052605b27ab4ec58605ff9cc66a6b2092a21ffa1cfdac2"
+  },
+  {
+   "path": "papercrane/sim/constraints/weave_top.xdc",
+   "source_path": "papercrane/sim/constraints/weave_top.xdc",
+   "size": 2802,
+   "source_sha256": "82fe878ef02382f72343777707e9d1131421e8ab54867f33cd24ebd7fae8ca91",
+   "sha256": "82fe878ef02382f72343777707e9d1131421e8ab54867f33cd24ebd7fae8ca91"
+  },
+  {
+   "path": "papercrane/sim/rtl/pcu_mesh/MANIFEST.txt",
+   "source_path": "papercrane/sim/rtl/pcu_mesh/MANIFEST.txt",
+   "size": 288,
+   "source_sha256": "12697eeddee1d3a9532e5c967dc8f5378f8aca1635e59bd92adbaeb6e59ecbc1",
+   "sha256": "0ce36b4cf82c1259b8e5c05660bf4861c281ff0d9ce7de9550a52b57aaf48b38"
+  },
+  {
+   "path": "papercrane/sim/rtl/pcu_mesh/pcu_collector.v",
+   "source_path": "papercrane/sim/rtl/pcu_mesh/pcu_collector.v",
+   "size": 43214,
+   "source_sha256": "9a01ae2fd295b41b945a7019f81a224c97d53f2f26b783366ca755ef6e13ccc5",
+   "sha256": "bef8e2fe6d790e17a78ca54dc76d1a9a3a052a205f8e65f19e77a8d188874c56"
+  },
+  {
+   "path": "papercrane/sim/rtl/pcu_mesh/pcu_dispatcher.v",
+   "source_path": "papercrane/sim/rtl/pcu_mesh/pcu_dispatcher.v",
+   "size": 118137,
+   "source_sha256": "70e9de84b680cfb22c0385ee4aa23c78e86ea5fd2bcd9526591b53a916842ac8",
+   "sha256": "eb87ded6fbeb761bee45d0b381ae0cfc1b375c00e7dc2fecd79cf30744d9fe1d"
+  },
+  {
+   "path": "papercrane/sim/rtl/pcu_mesh/pcu_mesh_top.v",
+   "source_path": "papercrane/sim/rtl/pcu_mesh/pcu_mesh_top.v",
+   "size": 194065,
+   "source_sha256": "cdf7b8ec8bbe682615fa1108939bba8251e77c7885134346be2654f2fc0b74aa",
+   "sha256": "10b2cababa5510860cdbe6d067b916b46be8048db6065811645ef876bea5ad45"
+  },
+  {
+   "path": "papercrane/sim/rtl/pcu_mesh/pcu_tile.v",
+   "source_path": "papercrane/sim/rtl/pcu_mesh/pcu_tile.v",
+   "size": 2569,
+   "source_sha256": "b3dd3fe6b324e35f29737e61852c0f6acb5c029887b39bd9b89dd6aadcb8f576",
+   "sha256": "d09f5e514576aca05375c7652f905d2e7bd3349a2369dbdf6829c7738c9f1d26"
+  },
+  {
+   "path": "papercrane/tests/test_meta_crane.py",
+   "source_path": "papercrane/tests/test_meta_crane.py",
+   "size": 18400,
+   "source_sha256": "71bd6c95c2d06654f402773d1218c96897abe7c3e1181e14f14129fd43940217",
+   "sha256": "71bd6c95c2d06654f402773d1218c96897abe7c3e1181e14f14129fd43940217"
+  },
+  {
+   "path": "papercrane/unified/acvpkat.py",
+   "source_path": "papercrane/unified/acvpkat.py",
+   "size": 11058,
+   "source_sha256": "557ef771528fb1c236536f6624e478ee8266d812bf58626a4d2490917d280890",
+   "sha256": "557ef771528fb1c236536f6624e478ee8266d812bf58626a4d2490917d280890"
+  },
+  {
+   "path": "papercrane/unified/adaproc.py",
+   "source_path": "papercrane/unified/adaproc.py",
+   "size": 11946,
+   "source_sha256": "7cb0dd0efa1b60275d4d8822034750e6e229d8b76f350a0ec55c38020564ea61",
+   "sha256": "7cb0dd0efa1b60275d4d8822034750e6e229d8b76f350a0ec55c38020564ea61"
+  },
+  {
+   "path": "papercrane/unified/agentmem.py",
+   "source_path": "papercrane/unified/agentmem.py",
+   "size": 20191,
+   "source_sha256": "93b1d5bbd8e7b2478e7a3a68ec3b644e7bf411ee8b4dcabff7556c4c324359a7",
+   "sha256": "93b1d5bbd8e7b2478e7a3a68ec3b644e7bf411ee8b4dcabff7556c4c324359a7"
+  },
+  {
+   "path": "papercrane/unified/agentsched.py",
+   "source_path": "papercrane/unified/agentsched.py",
+   "size": 33119,
+   "source_sha256": "efd143fe38b04eed7d1549624de9634f36f522e8f9772e4f7d31d967f0ab7f82",
+   "sha256": "efd143fe38b04eed7d1549624de9634f36f522e8f9772e4f7d31d967f0ab7f82"
+  },
+  {
+   "path": "papercrane/unified/ci.py",
+   "source_path": "papercrane/unified/ci.py",
+   "size": 24296,
+   "source_sha256": "3dac427ddd5aa35a3d9cec406986d589fffc6700e691923a57c9d9f27144780a",
+   "sha256": "3dac427ddd5aa35a3d9cec406986d589fffc6700e691923a57c9d9f27144780a"
+  },
+  {
+   "path": "papercrane/unified/cli.py",
+   "source_path": "papercrane/unified/cli.py",
+   "size": 45457,
+   "source_sha256": "f1c178b83e04902598b818d99be1d08613992648d39fcc89be1355e05349d396",
+   "sha256": "f1c178b83e04902598b818d99be1d08613992648d39fcc89be1355e05349d396"
+  },
+  {
+   "path": "papercrane/unified/cluster_seed.py",
+   "source_path": "papercrane/unified/cluster_seed.py",
+   "size": 12056,
+   "source_sha256": "63af9b01608290d9f657840f8351f9dbe10aa13029f5b45e73fc59b3058d6235",
+   "sha256": "63af9b01608290d9f657840f8351f9dbe10aa13029f5b45e73fc59b3058d6235"
+  },
+  {
+   "path": "papercrane/unified/conflicts.py",
+   "source_path": "papercrane/unified/conflicts.py",
+   "size": 8614,
+   "source_sha256": "fbd7148759c338370078892ffcae1713dd1fc15e876660d99dcb864d4e990ca2",
+   "sha256": "fbd7148759c338370078892ffcae1713dd1fc15e876660d99dcb864d4e990ca2"
+  },
+  {
+   "path": "papercrane/unified/deploy.py",
+   "source_path": "papercrane/unified/deploy.py",
+   "size": 7524,
+   "source_sha256": "d5981902a30515f2df2ef967fd325a99b7f4e788876e49ad6e61b55f8a894b4d",
+   "sha256": "d5981902a30515f2df2ef967fd325a99b7f4e788876e49ad6e61b55f8a894b4d"
+  },
+  {
+   "path": "papercrane/unified/drill.py",
+   "source_path": "papercrane/unified/drill.py",
+   "size": 10800,
+   "source_sha256": "671ba7cb0af2d8813092bc527583aa7f53ceb2c8782661a1fbb9a8d0356c46a7",
+   "sha256": "671ba7cb0af2d8813092bc527583aa7f53ceb2c8782661a1fbb9a8d0356c46a7"
+  },
+  {
+   "path": "papercrane/unified/flakewatch.py",
+   "source_path": "papercrane/unified/flakewatch.py",
+   "size": 2472,
+   "source_sha256": "6169d1e8f6819d6c7e43b63641d4b809ef92008e7710fc89adb2593a277ce95e",
+   "sha256": "6169d1e8f6819d6c7e43b63641d4b809ef92008e7710fc89adb2593a277ce95e"
+  },
+  {
+   "path": "papercrane/unified/fs.py",
+   "source_path": "papercrane/unified/fs.py",
+   "size": 4447,
+   "source_sha256": "e7460fc7fd0ea7ab8f077a245ea93f60475cd54c9746be09951dd0f44dc30d59",
+   "sha256": "e7460fc7fd0ea7ab8f077a245ea93f60475cd54c9746be09951dd0f44dc30d59"
+  },
+  {
+   "path": "papercrane/unified/govern.py",
+   "source_path": "papercrane/unified/govern.py",
+   "size": 8760,
+   "source_sha256": "c3016a9d311546f08b633b0bf0b0456cb1954c38cdfc6fa750a6dde472074e54",
+   "sha256": "c3016a9d311546f08b633b0bf0b0456cb1954c38cdfc6fa750a6dde472074e54"
+  },
+  {
+   "path": "papercrane/unified/guard.py",
+   "source_path": "papercrane/unified/guard.py",
+   "size": 52920,
+   "source_sha256": "5cbba9d3a83e0369e5f0c0f87c86d4af001d56fa8d9feb2bbb7c7b9fd6a5d5cc",
+   "sha256": "5cbba9d3a83e0369e5f0c0f87c86d4af001d56fa8d9feb2bbb7c7b9fd6a5d5cc"
+  },
+  {
+   "path": "papercrane/unified/guardpipeline.py",
+   "source_path": "papercrane/unified/guardpipeline.py",
+   "size": 11878,
+   "source_sha256": "3366aaa8851e758be52c4a03ee91cdfbbd205fca2bdcba323aa80f74af4e8b7d",
+   "sha256": "3366aaa8851e758be52c4a03ee91cdfbbd205fca2bdcba323aa80f74af4e8b7d"
+  },
+  {
+   "path": "papercrane/unified/ha.py",
+   "source_path": "papercrane/unified/ha.py",
+   "size": 6027,
+   "source_sha256": "1876cad89c83ed6ee7c965db224da90d9a1adb4b6cd21957e0c2316d41685383",
+   "sha256": "1876cad89c83ed6ee7c965db224da90d9a1adb4b6cd21957e0c2316d41685383"
+  },
+  {
+   "path": "papercrane/unified/habits.py",
+   "source_path": "papercrane/unified/habits.py",
+   "size": 17257,
+   "source_sha256": "0433ba62415b4998cf7bd113d5329fda36ed26f0c47a37a3273f8344c41cd675",
+   "sha256": "0433ba62415b4998cf7bd113d5329fda36ed26f0c47a37a3273f8344c41cd675"
+  },
+  {
+   "path": "papercrane/unified/images.py",
+   "source_path": "papercrane/unified/images.py",
+   "size": 7761,
+   "source_sha256": "70eea6cb3f68b96a0900991b27b6b9a126823bbd66a5d831faf953492aa74990",
+   "sha256": "70eea6cb3f68b96a0900991b27b6b9a126823bbd66a5d831faf953492aa74990"
+  },
+  {
+   "path": "papercrane/unified/keys.py",
+   "source_path": "papercrane/unified/keys.py",
+   "size": 41734,
+   "source_sha256": "26a4fa5316be78acd2843239a771e463f5cd04f4cbf45dc0fc308b6c8eea4369",
+   "sha256": "26a4fa5316be78acd2843239a771e463f5cd04f4cbf45dc0fc308b6c8eea4369"
+  },
+  {
+   "path": "papercrane/unified/kms.py",
+   "source_path": "papercrane/unified/kms.py",
+   "size": 29633,
+   "source_sha256": "cd3edeb406cde07a78ce1c5fd190970be1272913c003c3c1c99d05b393e635dd",
+   "sha256": "cd3edeb406cde07a78ce1c5fd190970be1272913c003c3c1c99d05b393e635dd"
+  },
+  {
+   "path": "papercrane/unified/kuramoto_cont.py",
+   "source_path": "papercrane/unified/kuramoto_cont.py",
+   "size": 14439,
+   "source_sha256": "55019062098f4572af03706b4132a762f9429b7cc39ec271112a2f83fb654e3d",
+   "sha256": "55019062098f4572af03706b4132a762f9429b7cc39ec271112a2f83fb654e3d"
+  },
+  {
+   "path": "papercrane/unified/merge3.py",
+   "source_path": "papercrane/unified/merge3.py",
+   "size": 15938,
+   "source_sha256": "7b8e30e89931d249e20ae14f0a99cf9ddee9db40b07ec969c5c8c44f33a28a9a",
+   "sha256": "7b8e30e89931d249e20ae14f0a99cf9ddee9db40b07ec969c5c8c44f33a28a9a"
+  },
+  {
+   "path": "papercrane/unified/mirror.py",
+   "source_path": "papercrane/unified/mirror.py",
+   "size": 7185,
+   "source_sha256": "262c7b1d9a64b9c8cc23e624228d70853c6c13acd11b0923d96b4a99833cb68b",
+   "sha256": "262c7b1d9a64b9c8cc23e624228d70853c6c13acd11b0923d96b4a99833cb68b"
+  },
+  {
+   "path": "papercrane/unified/mldsa.py",
+   "source_path": "papercrane/unified/mldsa.py",
+   "size": 27387,
+   "source_sha256": "63fae1d875a606a6d15787f2240e09ebedfdca31f8cbdfa5b30db309a91e5f1d",
+   "sha256": "63fae1d875a606a6d15787f2240e09ebedfdca31f8cbdfa5b30db309a91e5f1d"
+  },
+  {
+   "path": "papercrane/unified/mldsakat.py",
+   "source_path": "papercrane/unified/mldsakat.py",
+   "size": 12641,
+   "source_sha256": "c3682ee8fe96bea6ce45c529058333b1adcbd77488df81e0865c0a29a77d62a6",
+   "sha256": "c3682ee8fe96bea6ce45c529058333b1adcbd77488df81e0865c0a29a77d62a6"
+  },
+  {
+   "path": "papercrane/unified/mlkem.py",
+   "source_path": "papercrane/unified/mlkem.py",
+   "size": 20687,
+   "source_sha256": "68b5a02a5904863a771a9bca2ffcc870752115f62ea5e10ba248099e5d320eef",
+   "sha256": "68b5a02a5904863a771a9bca2ffcc870752115f62ea5e10ba248099e5d320eef"
+  },
+  {
+   "path": "papercrane/unified/multicast.py",
+   "source_path": "papercrane/unified/multicast.py",
+   "size": 15424,
+   "source_sha256": "cd21b6d6d7cd092a42569321a071641eb89060f5834cb90046114e81f3587740",
+   "sha256": "cd21b6d6d7cd092a42569321a071641eb89060f5834cb90046114e81f3587740"
+  },
+  {
+   "path": "papercrane/unified/native_service.py",
+   "source_path": "papercrane/unified/native_service.py",
+   "size": 4618,
+   "source_sha256": "d8566224fce8c1cda87322100ee7ba863cdacdcbbb77dc0efb99fa21b0eefa9f",
+   "sha256": "d8566224fce8c1cda87322100ee7ba863cdacdcbbb77dc0efb99fa21b0eefa9f"
+  },
+  {
+   "path": "papercrane/unified/netdrill.py",
+   "source_path": "papercrane/unified/netdrill.py",
+   "size": 20875,
+   "source_sha256": "8f873250803dc4d8c8ccb9dfe9fd464d4b658a111760c3cae22cc4b599228699",
+   "sha256": "8f873250803dc4d8c8ccb9dfe9fd464d4b658a111760c3cae22cc4b599228699"
+  },
+  {
+   "path": "papercrane/unified/neurallink.py",
+   "source_path": "papercrane/unified/neurallink.py",
+   "size": 9428,
+   "source_sha256": "61062241fd34330ea175467f338c9c22cc2f078d92b9d8221de78d5d4f8b7eaa",
+   "sha256": "61062241fd34330ea175467f338c9c22cc2f078d92b9d8221de78d5d4f8b7eaa"
+  },
+  {
+   "path": "papercrane/unified/neuro.py",
+   "source_path": "papercrane/unified/neuro.py",
+   "size": 30386,
+   "source_sha256": "38bf0a16193560dc6e913eeb2b5d2eba3ccef13fa9cda0d66c918330ce99e9d3",
+   "sha256": "38bf0a16193560dc6e913eeb2b5d2eba3ccef13fa9cda0d66c918330ce99e9d3"
+  },
+  {
+   "path": "papercrane/unified/neuro_ops.py",
+   "source_path": "papercrane/unified/neuro_ops.py",
+   "size": 12857,
+   "source_sha256": "e6cf188997dc76bb286f6bd44f0547f66cf0d6b7d3e2436ebd19e1774af099eb",
+   "sha256": "e6cf188997dc76bb286f6bd44f0547f66cf0d6b7d3e2436ebd19e1774af099eb"
+  },
+  {
+   "path": "papercrane/unified/node.py",
+   "source_path": "papercrane/unified/node.py",
+   "size": 7002,
+   "source_sha256": "6e83e4e21026b703d1db71629152d8e7bdc6f85e9840659bc0589ef9450c157e",
+   "sha256": "6e83e4e21026b703d1db71629152d8e7bdc6f85e9840659bc0589ef9450c157e"
+  },
+  {
+   "path": "papercrane/unified/ns.py",
+   "source_path": "papercrane/unified/ns.py",
+   "size": 17892,
+   "source_sha256": "539760c166e05ba3e57fb377e813eb559c7a2f967a7c82d1e8ab7352da10d13a",
+   "sha256": "539760c166e05ba3e57fb377e813eb559c7a2f967a7c82d1e8ab7352da10d13a"
+  },
+  {
+   "path": "papercrane/unified/opsagent.py",
+   "source_path": "papercrane/unified/opsagent.py",
+   "size": 10368,
+   "source_sha256": "e9e6441ef1855c8e33ce029a80084c27efd988cdcc26cc44f91e8a43fa91f50c",
+   "sha256": "e9e6441ef1855c8e33ce029a80084c27efd988cdcc26cc44f91e8a43fa91f50c"
+  },
+  {
+   "path": "papercrane/unified/pipeline.py",
+   "source_path": "papercrane/unified/pipeline.py",
+   "size": 17099,
+   "source_sha256": "a607bc4dbc364f7dbcc3a98eb9b86998d1fb85e24523001ec8a107fc543f7d0d",
+   "sha256": "a607bc4dbc364f7dbcc3a98eb9b86998d1fb85e24523001ec8a107fc543f7d0d"
+  },
+  {
+   "path": "papercrane/unified/polar.py",
+   "source_path": "papercrane/unified/polar.py",
+   "size": 12026,
+   "source_sha256": "a4bebab4f865cb07e8ce593538cae881de0d3d0b70fabeef0f71edcffa3f76fd",
+   "sha256": "a4bebab4f865cb07e8ce593538cae881de0d3d0b70fabeef0f71edcffa3f76fd"
+  },
+  {
+   "path": "papercrane/unified/policy_sandbox.py",
+   "source_path": "papercrane/unified/policy_sandbox.py",
+   "size": 4006,
+   "source_sha256": "7c4639cf9d369fd56f462dc636cad1d1519ab7168a044f9c01f95e5ee7a60a15",
+   "sha256": "7c4639cf9d369fd56f462dc636cad1d1519ab7168a044f9c01f95e5ee7a60a15"
+  },
+  {
+   "path": "papercrane/unified/pool.py",
+   "source_path": "papercrane/unified/pool.py",
+   "size": 37324,
+   "source_sha256": "42cc456ab3dcc2a9729f6438a36046b42cd889d8debd534bf1a66171d3a19108",
+   "sha256": "42cc456ab3dcc2a9729f6438a36046b42cd889d8debd534bf1a66171d3a19108"
+  },
+  {
+   "path": "papercrane/unified/pqlink.py",
+   "source_path": "papercrane/unified/pqlink.py",
+   "size": 31015,
+   "source_sha256": "d6ab279dbda23e864c065896e1015616dfd0ad194c3cdc60fc81ba1c90071a26",
+   "sha256": "d6ab279dbda23e864c065896e1015616dfd0ad194c3cdc60fc81ba1c90071a26"
+  },
+  {
+   "path": "papercrane/unified/pqverify.py",
+   "source_path": "papercrane/unified/pqverify.py",
+   "size": 33654,
+   "source_sha256": "15546ca1243f393ecb165b74ecce4454722e9bb2fe54e24e0d752a63d66114f7",
+   "sha256": "15546ca1243f393ecb165b74ecce4454722e9bb2fe54e24e0d752a63d66114f7"
+  },
+  {
+   "path": "papercrane/unified/qc.py",
+   "source_path": "papercrane/unified/qc.py",
+   "size": 38640,
+   "source_sha256": "d036f42790f2abae41fb06ceb02a409479fad0e6a7eea43c9294eb4ae8bf7f2b",
+   "sha256": "d036f42790f2abae41fb06ceb02a409479fad0e6a7eea43c9294eb4ae8bf7f2b"
+  },
+  {
+   "path": "papercrane/unified/qkd_core.py",
+   "source_path": "papercrane/unified/qkd_core.py",
+   "size": 12438,
+   "source_sha256": "25be66e8592147c75578d1c56292b141bdcad7ecd76732e8eb65f02665c24dd8",
+   "sha256": "25be66e8592147c75578d1c56292b141bdcad7ecd76732e8eb65f02665c24dd8"
+  },
+  {
+   "path": "papercrane/unified/qlog_native.py",
+   "source_path": "papercrane/unified/qlog_native.py",
+   "size": 5051,
+   "source_sha256": "cb99c6a1b1df19164700bb0e3b9aa7c6105903720acf3a1bf25b9257d78c6b2f",
+   "sha256": "cb99c6a1b1df19164700bb0e3b9aa7c6105903720acf3a1bf25b9257d78c6b2f"
+  },
+  {
+   "path": "papercrane/unified/quantum.py",
+   "source_path": "papercrane/unified/quantum.py",
+   "size": 7455,
+   "source_sha256": "c56b6daaac0194561c1f45a107e4944a987fa418f7b084c178c0af35489e3455",
+   "sha256": "c56b6daaac0194561c1f45a107e4944a987fa418f7b084c178c0af35489e3455"
+  },
+  {
+   "path": "papercrane/unified/redis_full.py",
+   "source_path": "papercrane/unified/redis_full.py",
+   "size": 49115,
+   "source_sha256": "b258c240bb76c72bcecd9a8b11a34fd7988db66f69ab125c81dc59d5f0db3fd8",
+   "sha256": "b258c240bb76c72bcecd9a8b11a34fd7988db66f69ab125c81dc59d5f0db3fd8"
+  },
+  {
+   "path": "papercrane/unified/redis_global.py",
+   "source_path": "papercrane/unified/redis_global.py",
+   "size": 6536,
+   "source_sha256": "e2025cc7fd65e148f078ebf5904981d2a5166089ac44bcce43f606f9f491651c",
+   "sha256": "e2025cc7fd65e148f078ebf5904981d2a5166089ac44bcce43f606f9f491651c"
+  },
+  {
+   "path": "papercrane/unified/redis_server.py",
+   "source_path": "papercrane/unified/redis_server.py",
+   "size": 14004,
+   "source_sha256": "274bd82f8735e9a38837750dba325571af1c60100ec971f8675b45358c9ddf09",
+   "sha256": "274bd82f8735e9a38837750dba325571af1c60100ec971f8675b45358c9ddf09"
+  },
+  {
+   "path": "papercrane/unified/relations.py",
+   "source_path": "papercrane/unified/relations.py",
+   "size": 11934,
+   "source_sha256": "0bfbb92452e4f7fcac1fda84c35ea96a69923b76ca57ba81602495c2d1b1039d",
+   "sha256": "0bfbb92452e4f7fcac1fda84c35ea96a69923b76ca57ba81602495c2d1b1039d"
+  },
+  {
+   "path": "papercrane/unified/remote.py",
+   "source_path": "papercrane/unified/remote.py",
+   "size": 8886,
+   "source_sha256": "ce9bbeec6be98a2e027dcdd87c8fec3dad9af3967a85fb3aa50df10e06ddb04c",
+   "sha256": "ce9bbeec6be98a2e027dcdd87c8fec3dad9af3967a85fb3aa50df10e06ddb04c"
+  },
+  {
+   "path": "papercrane/unified/repo.py",
+   "source_path": "papercrane/unified/repo.py",
+   "size": 10168,
+   "source_sha256": "bb5cc66e3cd67a0d14594f1c927a5309d582fa0923b24e863feadb0142ca5b2e",
+   "sha256": "bb5cc66e3cd67a0d14594f1c927a5309d582fa0923b24e863feadb0142ca5b2e"
+  },
+  {
+   "path": "papercrane/unified/resp2_client.py",
+   "source_path": "papercrane/unified/resp2_client.py",
+   "size": 5533,
+   "source_sha256": "388ece66cfc0e8c5b2a64f1056d5cffca1c6b17246b1e58b38e7e8b836eee93c",
+   "sha256": "388ece66cfc0e8c5b2a64f1056d5cffca1c6b17246b1e58b38e7e8b836eee93c"
+  },
+  {
+   "path": "papercrane/unified/run_evidence.py",
+   "source_path": "papercrane/unified/run_evidence.py",
+   "size": 14724,
+   "source_sha256": "391792a800e4af62ef8ab6250e3a528413692fdabcc798af26e111e60ec6c7f4",
+   "sha256": "391792a800e4af62ef8ab6250e3a528413692fdabcc798af26e111e60ec6c7f4"
+  },
+  {
+   "path": "papercrane/unified/rustkat.py",
+   "source_path": "papercrane/unified/rustkat.py",
+   "size": 4320,
+   "source_sha256": "0c221f860d43324d489380e1e87357e9e2e3340b92599c6b5f149665eca60b9a",
+   "sha256": "0c221f860d43324d489380e1e87357e9e2e3340b92599c6b5f149665eca60b9a"
+  },
+  {
+   "path": "papercrane/unified/sec.py",
+   "source_path": "papercrane/unified/sec.py",
+   "size": 48948,
+   "source_sha256": "afaf05c3107617269e233f9d46aae7405d549962f57e32bd21665b197d97dbbe",
+   "sha256": "afaf05c3107617269e233f9d46aae7405d549962f57e32bd21665b197d97dbbe"
+  },
+  {
+   "path": "papercrane/unified/selftest.py",
+   "source_path": "papercrane/unified/selftest.py",
+   "size": 7462,
+   "source_sha256": "1b5843d2cf784714b2293b6c5e8f939a1c443b85d2c324481f6ce2f671d50331",
+   "sha256": "1b5843d2cf784714b2293b6c5e8f939a1c443b85d2c324481f6ce2f671d50331"
+  },
+  {
+   "path": "papercrane/unified/selftest_extra.py",
+   "source_path": "papercrane/unified/selftest_extra.py",
+   "size": 56377,
+   "source_sha256": "daee49108a745c6c6888517475ffbe24bea4657e93266640700cda094aceaa65",
+   "sha256": "daee49108a745c6c6888517475ffbe24bea4657e93266640700cda094aceaa65"
+  },
+  {
+   "path": "papercrane/unified/submodule.py",
+   "source_path": "papercrane/unified/submodule.py",
+   "size": 19513,
+   "source_sha256": "01df63516631e10ccbc5abefd4101df850e269cb184588401b32eecabf66d795",
+   "sha256": "01df63516631e10ccbc5abefd4101df850e269cb184588401b32eecabf66d795"
+  },
+  {
+   "path": "papercrane/unified/tierstore.py",
+   "source_path": "papercrane/unified/tierstore.py",
+   "size": 10865,
+   "source_sha256": "943055133688643dfe397063870e7298db5283ee6ae47a65a2b9115f32b0959b",
+   "sha256": "943055133688643dfe397063870e7298db5283ee6ae47a65a2b9115f32b0959b"
+  },
+  {
+   "path": "papercrane/unified/tui.py",
+   "source_path": "papercrane/unified/tui.py",
+   "size": 3813,
+   "source_sha256": "d5604452d6402892029d723bcbd9de36873aaefdfe05e90e1d9772cb7103410e",
+   "sha256": "d5604452d6402892029d723bcbd9de36873aaefdfe05e90e1d9772cb7103410e"
+  },
+  {
+   "path": "papercrane/unified/tx.py",
+   "source_path": "papercrane/unified/tx.py",
+   "size": 42205,
+   "source_sha256": "e2abb4cd6c5dff2b99ab17aa640915b7ca77faa987c431f3f05511cd09ebcdfc",
+   "sha256": "e2abb4cd6c5dff2b99ab17aa640915b7ca77faa987c431f3f05511cd09ebcdfc"
+  },
+  {
+   "path": "papercrane/unified/UNIFIED_EVIDENCE.json",
+   "source_path": "papercrane/unified/UNIFIED_EVIDENCE.json",
+   "size": 81876,
+   "source_sha256": "9d37d8e68a65d32e9541480dee1e7cc0d9d8d325751e2fb1c383913f7aec6df0",
+   "sha256": "9d37d8e68a65d32e9541480dee1e7cc0d9d8d325751e2fb1c383913f7aec6df0"
+  },
+  {
+   "path": "papercrane/unified/vecbuild.py",
+   "source_path": "papercrane/unified/vecbuild.py",
+   "size": 7095,
+   "source_sha256": "305a478b2c49383f759753a29a8314d3dca918fd2437d58eb18636e22ecca7c1",
+   "sha256": "305a478b2c49383f759753a29a8314d3dca918fd2437d58eb18636e22ecca7c1"
+  },
+  {
+   "path": "papercrane/unified/veckernels.py",
+   "source_path": "papercrane/unified/veckernels.py",
+   "size": 4517,
+   "source_sha256": "61c22017685633bcc518000833b969cfe633895cd7683aa7828f416998c42e84",
+   "sha256": "61c22017685633bcc518000833b969cfe633895cd7683aa7828f416998c42e84"
+  },
+  {
+   "path": "papercrane/unified/vecnative.py",
+   "source_path": "papercrane/unified/vecnative.py",
+   "size": 7365,
+   "source_sha256": "360d3bef246a1e059109f6e85952a230be94998a8eee5eaa69d8e8b726069e22",
+   "sha256": "360d3bef246a1e059109f6e85952a230be94998a8eee5eaa69d8e8b726069e22"
+  },
+  {
+   "path": "papercrane/unified/vecperf.py",
+   "source_path": "papercrane/unified/vecperf.py",
+   "size": 30346,
+   "source_sha256": "4fc5370f6fa98ccc58851fe78e4284a1fce0c98f336ca6cf11a36bf474fea01d",
+   "sha256": "4fc5370f6fa98ccc58851fe78e4284a1fce0c98f336ca6cf11a36bf474fea01d"
+  },
+  {
+   "path": "papercrane/unified/vector.py",
+   "source_path": "papercrane/unified/vector.py",
+   "size": 40762,
+   "source_sha256": "3993ab080b900dae7c28fae9fe2e456e7adaf71f57d39cf229824596f8e98170",
+   "sha256": "3993ab080b900dae7c28fae9fe2e456e7adaf71f57d39cf229824596f8e98170"
+  },
+  {
+   "path": "papercrane/unified/_sfe_extra_sections.py",
+   "source_path": "papercrane/unified/_sfe_extra_sections.py",
+   "size": 28503,
+   "source_sha256": "5c02dda0d116db07579273da34dfd2fd45aed2d7467900b1cc356bf68ac25a49",
+   "sha256": "5c02dda0d116db07579273da34dfd2fd45aed2d7467900b1cc356bf68ac25a49"
+  },
+  {
+   "path": "papercrane/unified/_sfe_recent_runner.py",
+   "source_path": "papercrane/unified/_sfe_recent_runner.py",
+   "size": 3810,
+   "source_sha256": "ec835dd6e70d063f1baacd00e9c3bb755fc684cbe6d7694f2fb295186d800521",
+   "sha256": "ec835dd6e70d063f1baacd00e9c3bb755fc684cbe6d7694f2fb295186d800521"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v11_sections.py",
+   "source_path": "papercrane/unified/_sfe_v11_sections.py",
+   "size": 5665,
+   "source_sha256": "47d965422d47df5ad1d7a975d76512a7c0c6f17310a3ad3bbf6aea5c349e90f7",
+   "sha256": "47d965422d47df5ad1d7a975d76512a7c0c6f17310a3ad3bbf6aea5c349e90f7"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v12_sections.py",
+   "source_path": "papercrane/unified/_sfe_v12_sections.py",
+   "size": 5408,
+   "source_sha256": "eeac974e74891f7a8a9e6328e0478f9e6db84bc14cc290270b3405f0e3032834",
+   "sha256": "eeac974e74891f7a8a9e6328e0478f9e6db84bc14cc290270b3405f0e3032834"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v13_sections.py",
+   "source_path": "papercrane/unified/_sfe_v13_sections.py",
+   "size": 16629,
+   "source_sha256": "dd7f5245fa2e15fd3eb9556574c6549835f51ec1c71c50f6a8f3e28ffdd6c8f5",
+   "sha256": "dd7f5245fa2e15fd3eb9556574c6549835f51ec1c71c50f6a8f3e28ffdd6c8f5"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v14_sections.py",
+   "source_path": "papercrane/unified/_sfe_v14_sections.py",
+   "size": 5008,
+   "source_sha256": "c86182f188bd6dcaaf1ca07810b36885e708e5ba39041b446c703214e9ad58e7",
+   "sha256": "c86182f188bd6dcaaf1ca07810b36885e708e5ba39041b446c703214e9ad58e7"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v15_sections.py",
+   "source_path": "papercrane/unified/_sfe_v15_sections.py",
+   "size": 7264,
+   "source_sha256": "3dfd14e280aad9ade79118e6433f4f269cefa07fcbc9fdfe3a4468296a28edd8",
+   "sha256": "3dfd14e280aad9ade79118e6433f4f269cefa07fcbc9fdfe3a4468296a28edd8"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v16_sections.py",
+   "source_path": "papercrane/unified/_sfe_v16_sections.py",
+   "size": 11525,
+   "source_sha256": "e6ae842cec13b3c7dcec7747f8aed236e13f4e0d69010efe605853779d494fd6",
+   "sha256": "e6ae842cec13b3c7dcec7747f8aed236e13f4e0d69010efe605853779d494fd6"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17b_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17b_sections.py",
+   "size": 3882,
+   "source_sha256": "ee4dd90b8b4e7c3d3fedcf1f076f76f6eb11ed1c149645e1a146d6913c003e04",
+   "sha256": "ee4dd90b8b4e7c3d3fedcf1f076f76f6eb11ed1c149645e1a146d6913c003e04"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17c_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17c_sections.py",
+   "size": 3729,
+   "source_sha256": "a059f2de25e7355c4d21c47fbf5704844d0c21213641669169add523c1dd8354",
+   "sha256": "a059f2de25e7355c4d21c47fbf5704844d0c21213641669169add523c1dd8354"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17d_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17d_sections.py",
+   "size": 3152,
+   "source_sha256": "87e835a2e62ccd5be34f12058ab1fb484b8c3d468893a1db1186511ddd1244ff",
+   "sha256": "87e835a2e62ccd5be34f12058ab1fb484b8c3d468893a1db1186511ddd1244ff"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17e_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17e_sections.py",
+   "size": 1139,
+   "source_sha256": "132da4d9625e481788fb76b6e0d68edef643b1e19d3a7a67072d707ee8967057",
+   "sha256": "132da4d9625e481788fb76b6e0d68edef643b1e19d3a7a67072d707ee8967057"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17f_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17f_sections.py",
+   "size": 2044,
+   "source_sha256": "6012e879ff5f5bd9621b47474d56c6a31557411fd29b06106b3f6822f1b4bab3",
+   "sha256": "6012e879ff5f5bd9621b47474d56c6a31557411fd29b06106b3f6822f1b4bab3"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17g_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17g_sections.py",
+   "size": 2662,
+   "source_sha256": "313430de9ef66f016db44864a0cdf921af5b0364a60373f5103ba164fa654cf1",
+   "sha256": "313430de9ef66f016db44864a0cdf921af5b0364a60373f5103ba164fa654cf1"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17h_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17h_sections.py",
+   "size": 2839,
+   "source_sha256": "fb4f31ceb1bd36bfda6dc0bcc6c27a12851ca52dfe9f4378474c8dc36dcff185",
+   "sha256": "fb4f31ceb1bd36bfda6dc0bcc6c27a12851ca52dfe9f4378474c8dc36dcff185"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17i_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17i_sections.py",
+   "size": 981,
+   "source_sha256": "569ebf6a4381358bb66bee68ba3844d9245c3edb9b4eeb1040c73f7b0bf6dd47",
+   "sha256": "569ebf6a4381358bb66bee68ba3844d9245c3edb9b4eeb1040c73f7b0bf6dd47"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17j_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17j_sections.py",
+   "size": 2090,
+   "source_sha256": "e0adf2d41f50c678faa4e00fa87f215b96b554332531ea75d0b441f458c8a010",
+   "sha256": "e0adf2d41f50c678faa4e00fa87f215b96b554332531ea75d0b441f458c8a010"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17k_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17k_sections.py",
+   "size": 2764,
+   "source_sha256": "5934ebf89e81b4b41984958163d5c4573c48e20cfb67ba69b6df81cd901a7d60",
+   "sha256": "5934ebf89e81b4b41984958163d5c4573c48e20cfb67ba69b6df81cd901a7d60"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17l_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17l_sections.py",
+   "size": 1664,
+   "source_sha256": "86ef11cd2a3f265e8925a3fd9af563821e4c66f103381cc4b9076e1567887524",
+   "sha256": "86ef11cd2a3f265e8925a3fd9af563821e4c66f103381cc4b9076e1567887524"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17m_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17m_sections.py",
+   "size": 3643,
+   "source_sha256": "ea6e13112774a213d29247d0d6e4dee90490036942f65c8eaab40af1956b7788",
+   "sha256": "ea6e13112774a213d29247d0d6e4dee90490036942f65c8eaab40af1956b7788"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17n_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17n_sections.py",
+   "size": 4685,
+   "source_sha256": "eaee3d3b7fd3d7bfcb8b99efe4f2e1d1817c80ffb1a109847db8f32a80e2b06e",
+   "sha256": "eaee3d3b7fd3d7bfcb8b99efe4f2e1d1817c80ffb1a109847db8f32a80e2b06e"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17o_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17o_sections.py",
+   "size": 7206,
+   "source_sha256": "40af3c7879de036f288aa86388a9789a4c4416e0f5912808d4037b831fc1711f",
+   "sha256": "40af3c7879de036f288aa86388a9789a4c4416e0f5912808d4037b831fc1711f"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17p_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17p_sections.py",
+   "size": 6108,
+   "source_sha256": "3215516ffc097b165df9eeb55d15003c4f597b52b53cf29e2ae4c77dc36308f8",
+   "sha256": "3215516ffc097b165df9eeb55d15003c4f597b52b53cf29e2ae4c77dc36308f8"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17q_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17q_sections.py",
+   "size": 4969,
+   "source_sha256": "5edc13292d52333d916fae63ba22abc5a1b06b894f7c460d5ac3f4d3a2179d11",
+   "sha256": "5edc13292d52333d916fae63ba22abc5a1b06b894f7c460d5ac3f4d3a2179d11"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17r_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17r_sections.py",
+   "size": 3757,
+   "source_sha256": "aa012fa7ebd15d9d9a58b1055d27592d90d385b66b6b3ad38a849cfaf3702cae",
+   "sha256": "aa012fa7ebd15d9d9a58b1055d27592d90d385b66b6b3ad38a849cfaf3702cae"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17s_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17s_sections.py",
+   "size": 3849,
+   "source_sha256": "29eed4c2bd5958d29127922ddd599400d2eaf0385691196e7d21ac4c83e20830",
+   "sha256": "29eed4c2bd5958d29127922ddd599400d2eaf0385691196e7d21ac4c83e20830"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17t_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17t_sections.py",
+   "size": 4115,
+   "source_sha256": "6879f721b1d0ae81ded13d2495c51dee6cf09c50e8f4a685151e39d85a5bbabd",
+   "sha256": "6879f721b1d0ae81ded13d2495c51dee6cf09c50e8f4a685151e39d85a5bbabd"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17u_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17u_sections.py",
+   "size": 5314,
+   "source_sha256": "db1077dca9e9cfeecfa6af43fcb5bddb43766dc5969ab6fa2d42e44a9e147028",
+   "sha256": "db1077dca9e9cfeecfa6af43fcb5bddb43766dc5969ab6fa2d42e44a9e147028"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17v_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17v_sections.py",
+   "size": 5452,
+   "source_sha256": "f074c3dd3881c974b7c95bf678d0657bb307300ffe0663d1cb66c81616cb792d",
+   "sha256": "f074c3dd3881c974b7c95bf678d0657bb307300ffe0663d1cb66c81616cb792d"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17w_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17w_sections.py",
+   "size": 6206,
+   "source_sha256": "ef4b7e69670f48b682ac3e9403c6e40ba4581601284b15c6a04ac0ff07196161",
+   "sha256": "ef4b7e69670f48b682ac3e9403c6e40ba4581601284b15c6a04ac0ff07196161"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17x_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17x_sections.py",
+   "size": 7152,
+   "source_sha256": "ec1a69d83db6b61c023c03d6679c6722e42c972c51d9a3c48108f2b788afdb12",
+   "sha256": "ec1a69d83db6b61c023c03d6679c6722e42c972c51d9a3c48108f2b788afdb12"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17y_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17y_sections.py",
+   "size": 10767,
+   "source_sha256": "8c9909e4a7cb4c9d568f49f5f8ddaf2f591eca5a8207258a989d0e9ecf3e14c6",
+   "sha256": "8c9909e4a7cb4c9d568f49f5f8ddaf2f591eca5a8207258a989d0e9ecf3e14c6"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17z_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17z_sections.py",
+   "size": 4189,
+   "source_sha256": "8ae8993a70a94c172a360e7fefde12099b2a17a62fc5d38ad5314e7802e4c889",
+   "sha256": "8ae8993a70a94c172a360e7fefde12099b2a17a62fc5d38ad5314e7802e4c889"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v17_sections.py",
+   "source_path": "papercrane/unified/_sfe_v17_sections.py",
+   "size": 6663,
+   "source_sha256": "724c4939ef0c512f17ac1ad19e245fea95ddc5f1450558f4a94f993fdf7bcb2c",
+   "sha256": "724c4939ef0c512f17ac1ad19e245fea95ddc5f1450558f4a94f993fdf7bcb2c"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v180_sections.py",
+   "source_path": "papercrane/unified/_sfe_v180_sections.py",
+   "size": 4236,
+   "source_sha256": "621ab16032098bb1c7a941f91416eff74a2d8cd4d86ecb9fa9c70296822f9684",
+   "sha256": "621ab16032098bb1c7a941f91416eff74a2d8cd4d86ecb9fa9c70296822f9684"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v181_sections.py",
+   "source_path": "papercrane/unified/_sfe_v181_sections.py",
+   "size": 4407,
+   "source_sha256": "06202be876482e501c76490d3f317f840070ba2be31bf54daa1e162ade355694",
+   "sha256": "06202be876482e501c76490d3f317f840070ba2be31bf54daa1e162ade355694"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v182_sections.py",
+   "source_path": "papercrane/unified/_sfe_v182_sections.py",
+   "size": 10702,
+   "source_sha256": "54c0c04d5d1c373492b81efe108c2f78585a7a841dfffa6e9cb03750902ae49c",
+   "sha256": "54c0c04d5d1c373492b81efe108c2f78585a7a841dfffa6e9cb03750902ae49c"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v183_sections.py",
+   "source_path": "papercrane/unified/_sfe_v183_sections.py",
+   "size": 5081,
+   "source_sha256": "3f33401ef7ab6eff96eed4f665475bdf3409849b087e169c1093ee4903ab8295",
+   "sha256": "3f33401ef7ab6eff96eed4f665475bdf3409849b087e169c1093ee4903ab8295"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v184_sections.py",
+   "source_path": "papercrane/unified/_sfe_v184_sections.py",
+   "size": 4693,
+   "source_sha256": "b13c68c1b75b57f137bb96d570bcc1ef746a0d50a55ef918c50c34130ec64969",
+   "sha256": "b13c68c1b75b57f137bb96d570bcc1ef746a0d50a55ef918c50c34130ec64969"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v185_sections.py",
+   "source_path": "papercrane/unified/_sfe_v185_sections.py",
+   "size": 7013,
+   "source_sha256": "b82aafd175ca3ac3ddaaead35d5db3682f44d32f067975602cac7e1cb9aa4340",
+   "sha256": "b82aafd175ca3ac3ddaaead35d5db3682f44d32f067975602cac7e1cb9aa4340"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v186_sections.py",
+   "source_path": "papercrane/unified/_sfe_v186_sections.py",
+   "size": 8157,
+   "source_sha256": "154f2ec71a22b4ef6d3cdb0fb31abae93f35577685239b1b12ab71c045d954db",
+   "sha256": "154f2ec71a22b4ef6d3cdb0fb31abae93f35577685239b1b12ab71c045d954db"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v187_sections.py",
+   "source_path": "papercrane/unified/_sfe_v187_sections.py",
+   "size": 6583,
+   "source_sha256": "3f6d45bc07124b68fcb4c468aa2647450e485a89a4ee23a43eaf0b7d03bcc59c",
+   "sha256": "3f6d45bc07124b68fcb4c468aa2647450e485a89a4ee23a43eaf0b7d03bcc59c"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v188_sections.py",
+   "source_path": "papercrane/unified/_sfe_v188_sections.py",
+   "size": 10130,
+   "source_sha256": "6f32b0f34cc2019b70afd9ca72e33c39a706da3fa3042d6f2877904900268ff4",
+   "sha256": "6f32b0f34cc2019b70afd9ca72e33c39a706da3fa3042d6f2877904900268ff4"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v189_sections.py",
+   "source_path": "papercrane/unified/_sfe_v189_sections.py",
+   "size": 32359,
+   "source_sha256": "fe7b685cefcbe10f0592050c501a7a1f3083226e3090abde925588a143405bb6",
+   "sha256": "fe7b685cefcbe10f0592050c501a7a1f3083226e3090abde925588a143405bb6"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v190_sections.py",
+   "source_path": "papercrane/unified/_sfe_v190_sections.py",
+   "size": 12801,
+   "source_sha256": "4dcf836341e1f793f0016cc066d55117dfebf053581b65eea3de3e7947da82ab",
+   "sha256": "4dcf836341e1f793f0016cc066d55117dfebf053581b65eea3de3e7947da82ab"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v191_sections.py",
+   "source_path": "papercrane/unified/_sfe_v191_sections.py",
+   "size": 6760,
+   "source_sha256": "60e15fe78c2beaee0bd8d8821430e418bd15f54296ebef84ef004a166df90aa2",
+   "sha256": "60e15fe78c2beaee0bd8d8821430e418bd15f54296ebef84ef004a166df90aa2"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v192_sections.py",
+   "source_path": "papercrane/unified/_sfe_v192_sections.py",
+   "size": 6635,
+   "source_sha256": "7e412e32fba119094a12fb4a366fbb9fc9291bbf5b6e0caccd3a292d750cb0e8",
+   "sha256": "7e412e32fba119094a12fb4a366fbb9fc9291bbf5b6e0caccd3a292d750cb0e8"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v193_sections.py",
+   "source_path": "papercrane/unified/_sfe_v193_sections.py",
+   "size": 5119,
+   "source_sha256": "c45d6d17db8d29b4bce8d130b67b152fbd582e575dbb857800caf536df694081",
+   "sha256": "c45d6d17db8d29b4bce8d130b67b152fbd582e575dbb857800caf536df694081"
+  },
+  {
+   "path": "papercrane/unified/_sfe_v1_sections.py",
+   "source_path": "papercrane/unified/_sfe_v1_sections.py",
+   "size": 11907,
+   "source_sha256": "0e0d9c59563755394ee28f1baa90288466a4820c9f640eb0e067aab6b93bf23f",
+   "sha256": "0e0d9c59563755394ee28f1baa90288466a4820c9f640eb0e067aab6b93bf23f"
+  },
+  {
+   "path": "papercrane/unified/_util.py",
+   "source_path": "papercrane/unified/_util.py",
+   "size": 4435,
+   "source_sha256": "678cd46ef4b4bc8a04d526551c287d76fd49c4bbaa89c3bd3e9a2ae8114db0f4",
+   "sha256": "678cd46ef4b4bc8a04d526551c287d76fd49c4bbaa89c3bd3e9a2ae8114db0f4"
+  },
+  {
+   "path": "papercrane/unified/__init__.py",
+   "source_path": "papercrane/unified/__init__.py",
+   "size": 7550,
+   "source_sha256": "bd6475a52ed62505c675d680485c50963908d36c8c989f848f1b96ba6a6e7980",
+   "sha256": "bd6475a52ed62505c675d680485c50963908d36c8c989f848f1b96ba6a6e7980"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/brain-phase3@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/brain-phase3@os.json",
+   "size": 478,
+   "source_sha256": "cbabb1d0883613785176956c7ac5bf9609420b3347da4ba53cf4f8307998ae16",
+   "sha256": "7fb1729e7fe177786dcc9ec7dba75ed94264384edb5ccfd868bd1c6d5061fcbb"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/os-ai-engine@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/os-ai-engine@os.json",
+   "size": 457,
+   "source_sha256": "f1bb6e263064a90257426dd6bcba58c59eb4fb993f0d06aff5346bf093c4c973",
+   "sha256": "6e420315b3e63eca6c276fbcd3b565d29e3bc0ab9b6f16fd584341de88eda9e1"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/os-core-rust-tests@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/os-core-rust-tests@os.json",
+   "size": 489,
+   "source_sha256": "99834b5caa788c00f419517710747f8d3472991f9a52e803ef438426d6a878c2",
+   "sha256": "245bf18cdcff10603390cd511bd01b05a2ae4d2424ce7a87e0f2919a284a6a13"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/os-core-rust@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/os-core-rust@os.json",
+   "size": 464,
+   "source_sha256": "8165ed68b6c5d0c966b8c41eb9f7790eca7ef24a32c2b8d8c4122bd51de37ae0",
+   "sha256": "ac15c94bbf8f506fc80a345ce09f014a065915ce9e2920c89dcab63a54995233"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/os-desktop-server@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/os-desktop-server@os.json",
+   "size": 534,
+   "source_sha256": "74644fcca027627ee36ca1b773768557e05bcb6832fe9c227e62de9dad956161",
+   "sha256": "db4f656efeda213035e27029084db1ac1c44c2dc5987924065657a431f0006e0"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/os-kernel-rust@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/os-kernel-rust@os.json",
+   "size": 709,
+   "source_sha256": "03782b1bff6172767720990b1c61f2c178abeb1218cd17d3fa0bb6ba57612ab6",
+   "sha256": "75f8484b64580ec0998681a5695ac7a99d40a65613bcf926de36032186a1bf5b"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/os-repl-import@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/os-repl-import@os.json",
+   "size": 487,
+   "source_sha256": "9d11458a2a2dd23688490ba04ff79a97db66d1569e19d3b184ca0ce8a0350a30",
+   "sha256": "ae7271b1914c6588af7e4694fa0724f7bea55bcc17229891553686aea15fac9a"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/papercrane-core@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/papercrane-core@os.json",
+   "size": 465,
+   "source_sha256": "7723a63f0e968503362d339b670cb5aacaa3f924b99d5f71e55c869f522467fc",
+   "sha256": "653b3f29f8cd359b550c9f02477b370af4b24cd4fb74cba7474c80f158491151"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/papercrane-sim@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/papercrane-sim@os.json",
+   "size": 481,
+   "source_sha256": "10fecba8facf5b696a8d02521461a28573b3b93f7fca1797a1285668548b7d95",
+   "sha256": "abc61b863e228086845d555a9d1bdfa6689a7cc8a203f2b5075dcea37357ea31"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/qcomm-rtl@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/qcomm-rtl@os.json",
+   "size": 479,
+   "source_sha256": "aad46a40ebd9bb9508e925bb25b03bb3dad45d5355339bfc33af1d2a8143d66a",
+   "sha256": "e2ed4e14611a1777f86c3a593a02ed211716e1dfd7318b6e0ef632cae8124790"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/qcomm-sim@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/qcomm-sim@os.json",
+   "size": 505,
+   "source_sha256": "fcabf3e28ecb0e2eb3b8fb88889b529117a6605da82e7f2547bf86b06e197add",
+   "sha256": "2cd64772ebea64ee147b861c931f7b6209f7e0dda9010c5ebb53780ce02a4c12"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/qcviz-os@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/qcviz-os@os.json",
+   "size": 424,
+   "source_sha256": "99cb6883b7dbb7d31f614d3ef679ea905e155fdc3179438dce98aeaf0f832bcf",
+   "sha256": "0b43281a2705276a7dab7c7a3273537ea04239f028ba37830585ab4b60e2c49b"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/qis-loader-decode@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/qis-loader-decode@os.json",
+   "size": 492,
+   "source_sha256": "75517e903810e2a38d1997fccc3fc5ef991b4e5a5260b902b6aad4160a9159ad",
+   "sha256": "5d136305d1af8d0c81f876cb7d0831b92de139af47e3d0f4713241c2abc9a41e"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/qis-virt-lab@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/qis-virt-lab@os.json",
+   "size": 453,
+   "source_sha256": "1aa0f50137a0fd4d0cf8986e25a22ae3be505be00875fa810a9cb11bc4b914f9",
+   "sha256": "329fa461e6cb1c035525a2e2861fd3b9683f4877c6cadd6cf460ae3c80477fb4"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/qslc-rust-compiler@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/qslc-rust-compiler@os.json",
+   "size": 531,
+   "source_sha256": "c73c74a6085cb5b7b6d627eb99b67a14bd3bf745e2c210fbf8f9e6d048240205",
+   "sha256": "9e6e1b4d463df56311236526eec3fae04ec13052f4a447346950a5819a70d2f3"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/qsllab-os@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/qsllab-os@os.json",
+   "size": 443,
+   "source_sha256": "627a9e74645c5b2d9fa2d84282fb0cce8cdabe40f1dd1c4c14300cd96ac842b3",
+   "sha256": "6953a22584384c680720643f45ae6a170724603a731a1ca1315eb990c3a53a80"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/qslviz-engine@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/qslviz-engine@os.json",
+   "size": 478,
+   "source_sha256": "cd2cd0e7c60013a9e9b435211d4c50898ff04a309357ae1531768ac51fc0068f",
+   "sha256": "ff806bc794d6eb02fc6ac41ef01aaa2864b44b3b0ffeea631107d70e134a41ed"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/rtl-core-driver@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/rtl-core-driver@os.json",
+   "size": 458,
+   "source_sha256": "31eebedff3751d21cff5a54e9fcd3eb4bbbe6b6958b82010455732933747992e",
+   "sha256": "87c5add82b329cf5b4e8bfacc60bc25654b7700b50be2e7434c3e5776f06716a"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/unca-sim@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/unca-sim@os.json",
+   "size": 444,
+   "source_sha256": "671b07d737221cb7c01e7327b4dbc09b7c6ec21d2da51d92cf89fd84aaa59061",
+   "sha256": "129e69f27886a6c3dc8acadde35901dd2ab6dfbad1924364b0e8d7ba84d69814"
+  },
+  {
+   "path": "papercrane/unified/demo_store/images/images/wavefield-bridge@os.json",
+   "source_path": "papercrane/unified/demo_store/images/images/wavefield-bridge@os.json",
+   "size": 506,
+   "source_sha256": "bb57a59f9e51a026b6a5c9be00ed403b47036bcd32958c9d391799e92a408ae8",
+   "sha256": "27308d6d4c393458f096dbd7e97f75e4f9ecbe451a7286d51aa571cf503af748"
+  },
+  {
+   "path": "papercrane/unified/demo_store/queues/q1.jsonl",
+   "source_path": "papercrane/unified/demo_store/queues/q1.jsonl",
+   "size": 85,
+   "source_sha256": "28cda7f33e9be3a7b2adfe73d0cd9f6618be269dd1f6cb1cdaa7e774a1740cbe",
+   "sha256": "095e8e4ca576125b48dac4ec121e425436a599ad393ac1bebd4df97353de8c55"
+  },
+  {
+   "path": "papercrane/unified/demo_store/queues/qlink.jsonl",
+   "source_path": "papercrane/unified/demo_store/queues/qlink.jsonl",
+   "size": 155,
+   "source_sha256": "f0df859da30c709abaaf22ec4b437481b1f105703c67d2d8d52428f867631167",
+   "sha256": "347dcea501f1592626dda3544413ca3a869fbb4e52610bf898b36f450116ac45"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/index.json",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/index.json",
+   "size": 34,
+   "source_sha256": "84723ed7238c9bacd05d7942fc351ba733a66a3fff7caebccb453b7c673a0091",
+   "sha256": "e98f1663638579f8f9674b56164da4a2b671c1be5a03cacd201e15d681c2b849"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/log.json",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/log.json",
+   "size": 374,
+   "source_sha256": "4ac9b65f63c394737d952adc49a7964d22311889e437934dcc6fa1ab2ade31e2",
+   "sha256": "2f18605e84d9dc923040ca4b23b8293b11172616dc700a3d5bbd13f707c2ee71"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/objects/387311cf7df0d1cc70863cfc6cc38e6a8d1d0be3e457c454d44892a16befcc01/commit.json",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/objects/387311cf7df0d1cc70863cfc6cc38e6a8d1d0be3e457c454d44892a16befcc01/commit.json",
+   "size": 221,
+   "source_sha256": "be63c997c3f28b2bba17dfe0c2ebca7da943e1646904f891d5a8d6e36aca9d4f",
+   "sha256": "114813287993e4b5a2f1713e2f24efaa199f1cdb5738bfb8da2a990888e3fb30"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/objects/387311cf7df0d1cc70863cfc6cc38e6a8d1d0be3e457c454d44892a16befcc01/manifest.json",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/objects/387311cf7df0d1cc70863cfc6cc38e6a8d1d0be3e457c454d44892a16befcc01/manifest.json",
+   "size": 168,
+   "source_sha256": "ffcb6908819363264c5cd74ecc4425aee0f27ff73f27b028ead1e740d0860bc9",
+   "sha256": "db0632973ca93190a265180e1ac9de0c7859cbc5ae2e829a05a87c2c8ec75180"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/objects/387311cf7df0d1cc70863cfc6cc38e6a8d1d0be3e457c454d44892a16befcc01/README.md",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/objects/387311cf7df0d1cc70863cfc6cc38e6a8d1d0be3e457c454d44892a16befcc01/README.md",
+   "size": 23,
+   "source_sha256": "52a267043c70a6ef62b9c682da7c2e47e46a30ebd7924712eab8c2849c89016c",
+   "sha256": "52a267043c70a6ef62b9c682da7c2e47e46a30ebd7924712eab8c2849c89016c"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/objects/387311cf7df0d1cc70863cfc6cc38e6a8d1d0be3e457c454d44892a16befcc01/src/main.qs",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/objects/387311cf7df0d1cc70863cfc6cc38e6a8d1d0be3e457c454d44892a16befcc01/src/main.qs",
+   "size": 9,
+   "source_sha256": "c77e13fae5ab959ed155c74fd2a7d451d8539dd90b1ce829804987d33f8afe8a",
+   "sha256": "c77e13fae5ab959ed155c74fd2a7d451d8539dd90b1ce829804987d33f8afe8a"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/objects/a478d1771e6062b9b760890d828692f5b4e406bc44c9b982ed3145df40aa32e6/commit.json",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/objects/a478d1771e6062b9b760890d828692f5b4e406bc44c9b982ed3145df40aa32e6/commit.json",
+   "size": 281,
+   "source_sha256": "128d53dbcb36be7418abd2f6877b17a1a315d40e8c0c6969bf3dd3fb22ee6db7",
+   "sha256": "0d8570a11c0c2d1b3e0fee465802e57eb098d59cd5ea68ede26dc07390ce08cd"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/objects/a478d1771e6062b9b760890d828692f5b4e406bc44c9b982ed3145df40aa32e6/manifest.json",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/objects/a478d1771e6062b9b760890d828692f5b4e406bc44c9b982ed3145df40aa32e6/manifest.json",
+   "size": 168,
+   "source_sha256": "05b38e69787eeb82fc12d85a9ef58992a78fd6975a3f4d4c1b11d414722e8898",
+   "sha256": "f924413b458b0525d97f1c466cefd677e11d431536683427231b7feba87757b9"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/objects/a478d1771e6062b9b760890d828692f5b4e406bc44c9b982ed3145df40aa32e6/README.md",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/objects/a478d1771e6062b9b760890d828692f5b4e406bc44c9b982ed3145df40aa32e6/README.md",
+   "size": 26,
+   "source_sha256": "ef4d7a9f8c63b3055e90e144a3e713c498554d1e272a3ffb47a5434c06e26771",
+   "sha256": "ef4d7a9f8c63b3055e90e144a3e713c498554d1e272a3ffb47a5434c06e26771"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/.pc/objects/a478d1771e6062b9b760890d828692f5b4e406bc44c9b982ed3145df40aa32e6/src/main.qs",
+   "source_path": "papercrane/unified/demo_store/repos/app/.pc/objects/a478d1771e6062b9b760890d828692f5b4e406bc44c9b982ed3145df40aa32e6/src/main.qs",
+   "size": 9,
+   "source_sha256": "c77e13fae5ab959ed155c74fd2a7d451d8539dd90b1ce829804987d33f8afe8a",
+   "sha256": "c77e13fae5ab959ed155c74fd2a7d451d8539dd90b1ce829804987d33f8afe8a"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/work/README.md",
+   "source_path": "papercrane/unified/demo_store/repos/app/work/README.md",
+   "size": 26,
+   "source_sha256": "ef4d7a9f8c63b3055e90e144a3e713c498554d1e272a3ffb47a5434c06e26771",
+   "sha256": "ef4d7a9f8c63b3055e90e144a3e713c498554d1e272a3ffb47a5434c06e26771"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/work/secret.txt",
+   "source_path": "papercrane/unified/demo_store/repos/app/work/secret.txt",
+   "size": 10,
+   "source_sha256": "190aec7389a3b0b5b6c67ac2756cb7b7bc6e5d936ae83d34f55a150a67a13003",
+   "sha256": "190aec7389a3b0b5b6c67ac2756cb7b7bc6e5d936ae83d34f55a150a67a13003"
+  },
+  {
+   "path": "papercrane/unified/demo_store/repos/app/work/src/main.qs",
+   "source_path": "papercrane/unified/demo_store/repos/app/work/src/main.qs",
+   "size": 9,
+   "source_sha256": "c77e13fae5ab959ed155c74fd2a7d451d8539dd90b1ce829804987d33f8afe8a",
+   "sha256": "c77e13fae5ab959ed155c74fd2a7d451d8539dd90b1ce829804987d33f8afe8a"
+  },
+  {
+   "path": "papercrane/unified/demo_store/sched/jobs.jsonl",
+   "source_path": "papercrane/unified/demo_store/sched/jobs.jsonl",
+   "size": 14857,
+   "source_sha256": "b78e4b87d6c20447a51650fdaac441afec0c48d8612c1fc5b0e0e12fe26a7b17",
+   "sha256": "30480a27a9973887a438f6e483e6a1a8fcfe7d320b35534481abdfad51db47e0"
+  },
+  {
+   "path": "papercrane/unified/demo_store/sec/accounts.json",
+   "source_path": "papercrane/unified/demo_store/sec/accounts.json",
+   "size": 1710,
+   "source_sha256": "7195d9d32516d4914387e621a1c4a8c19635390fb12a590066356a80175a0e15",
+   "sha256": "7a6cfb0cee4876b81d94a650eb5babe13e82f2a715434e4504cf00f2ff91e42e"
+  },
+  {
+   "path": "papercrane/unified/demo_store/sec/audit.jsonl",
+   "source_path": "papercrane/unified/demo_store/sec/audit.jsonl",
+   "size": 1337,
+   "source_sha256": "cd24879b6400f87781e87b01893fb8e8daac8a2508e155431484f01ce4b20d71",
+   "sha256": "72651e82cbf0726cfa02024ba1374a9ad4ba6ba4583cfba9667140f8e0fc55d7"
+  },
+  {
+   "path": "papercrane/unified/demo_store/sec/policy.json",
+   "source_path": "papercrane/unified/demo_store/sec/policy.json",
+   "size": 171,
+   "source_sha256": "43e52c9d66a6a2663dea4262d7811d6cd6049627c935bb9ed4fcc1c213218a64",
+   "sha256": "a02287b4ba6a2b39f831606ee04300680cd6c9fddcd6e0e6f72bc31fd1a60e0e"
+  },
+  {
+   "path": "papercrane/unified/demo_store/sec/objects/file-9bb2dfdf80415bcf8d77.json",
+   "source_path": "papercrane/unified/demo_store/sec/objects/file-9bb2dfdf80415bcf8d77.json",
+   "size": 249,
+   "source_sha256": "95248017d334719e0a06ef39ba613b351e5868d33734b4d2d00212c3e7dda3b3",
+   "sha256": "11740a134c9e52c916f378ae87c52341b8e83996cca15b6014b10038938d39c3"
+  },
+  {
+   "path": "papercrane/unified/tests/mp_worker.py",
+   "source_path": "papercrane/unified/tests/mp_worker.py",
+   "size": 1552,
+   "source_sha256": "32f3b7f4cf4c90bb015c1d5e3396a8dbe63a0def0b5d3442fda09ce56c64d102",
+   "sha256": "32f3b7f4cf4c90bb015c1d5e3396a8dbe63a0def0b5d3442fda09ce56c64d102"
+  },
+  {
+   "path": "papercrane/unified/tests/test_agentmem.py",
+   "source_path": "papercrane/unified/tests/test_agentmem.py",
+   "size": 8313,
+   "source_sha256": "5542324858a8d2888b29c56a51c95aa177d5166f31523855dee18cab16a2efb1",
+   "sha256": "5542324858a8d2888b29c56a51c95aa177d5166f31523855dee18cab16a2efb1"
+  },
+  {
+   "path": "papercrane/unified/tests/test_agentmem_mp.py",
+   "source_path": "papercrane/unified/tests/test_agentmem_mp.py",
+   "size": 4883,
+   "source_sha256": "e53c0eedc4731e037be4b0155695c5e958a5e4b00e4c6bd26f9a0df1941a7900",
+   "sha256": "e53c0eedc4731e037be4b0155695c5e958a5e4b00e4c6bd26f9a0df1941a7900"
+  },
+  {
+   "path": "papercrane/unified/tests/test_unified.py",
+   "source_path": "papercrane/unified/tests/test_unified.py",
+   "size": 11167,
+   "source_sha256": "9c8b0f6a09299fecd4daf45f9f62e5926e4cc525b2e6db363959e6a28d7785c3",
+   "sha256": "9c8b0f6a09299fecd4daf45f9f62e5926e4cc525b2e6db363959e6a28d7785c3"
+  },
+  {
+   "path": "papercrane/unified/tests/__init__.py",
+   "source_path": "papercrane/unified/tests/__init__.py",
+   "size": 0,
+   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "papercrane/unified/vectors/acvp/ML-DSA-keyGen-FIPS204.json",
+   "source_path": "papercrane/unified/vectors/acvp/ML-DSA-keyGen-FIPS204.json",
+   "size": 877193,
+   "source_sha256": "1378aabc998c9e7523d9799b6cd24c3054d267e4304e1cea03246bf0e0cbff0b",
+   "sha256": "1378aabc998c9e7523d9799b6cd24c3054d267e4304e1cea03246bf0e0cbff0b"
+  },
+  {
+   "path": "papercrane/unified/vectors/acvp/ML-DSA-sigGen-FIPS204.json",
+   "source_path": "papercrane/unified/vectors/acvp/ML-DSA-sigGen-FIPS204.json",
+   "size": 1173118,
+   "source_sha256": "30a74d5cca560f53b8a368f02023f4a3188aebb6f6791423a7f1952a791e4085",
+   "sha256": "30a74d5cca560f53b8a368f02023f4a3188aebb6f6791423a7f1952a791e4085"
+  },
+  {
+   "path": "papercrane/unified/vectors/acvp/ML-DSA-sigVer-FIPS204.json",
+   "source_path": "papercrane/unified/vectors/acvp/ML-DSA-sigVer-FIPS204.json",
+   "size": 612242,
+   "source_sha256": "c3a56ac6b792fac4cba8ae03857953cdb121908d13655ab6cc38def9116f7f27",
+   "sha256": "c3a56ac6b792fac4cba8ae03857953cdb121908d13655ab6cc38def9116f7f27"
+  },
+  {
+   "path": "papercrane/unified/vectors/acvp/ML-KEM-encapDecap-FIPS203-tr1.internalProjection.json",
+   "source_path": "papercrane/unified/vectors/acvp/ML-KEM-encapDecap-FIPS203-tr1.internalProjection.json",
+   "size": 1767711,
+   "source_sha256": "5e88fbd351dc2915b2ab399f5dffd269e1cdbdd0186103ab0e90b374cf592187",
+   "sha256": "5e88fbd351dc2915b2ab399f5dffd269e1cdbdd0186103ab0e90b374cf592187"
+  },
+  {
+   "path": "papercrane/unified/vectors/acvp/ML-KEM-keyGen-FIPS203.internalProjection.json",
+   "source_path": "papercrane/unified/vectors/acvp/ML-KEM-keyGen-FIPS203.internalProjection.json",
+   "size": 558841,
+   "source_sha256": "d7a62a2c3476957f56dd8d24f9004ea6776ccfe995ffe71a65bb9506dc9c7b1b",
+   "sha256": "d7a62a2c3476957f56dd8d24f9004ea6776ccfe995ffe71a65bb9506dc9c7b1b"
+  }
+ ]
+}

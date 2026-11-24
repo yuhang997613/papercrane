@@ -1,0 +1,23 @@
+{
+ "image_id": "715d09d1be01a1a638b234c0bdfb70dca1791f1f38ed4737920f90214dc16013",
+ "name": "qcomm-rtl",
+ "tag": "os",
+ "spec": {
+  "name": "qcomm-rtl",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "quantum_rtl/verify_rtl.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 300,
+  "expect": [
+   "QC-RTL-VERIFY-DONE"
+  ],
+  "note": "15/15: 9 gate + 3 TB + cru_chip_v2/v3 整芯片联编 + v3 冒烟 5 指令",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

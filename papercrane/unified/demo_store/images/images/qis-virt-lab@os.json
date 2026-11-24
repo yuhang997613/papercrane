@@ -1,0 +1,23 @@
+{
+ "image_id": "a755f46bd0d7813f2953a4d5aebbe6d8c34f06402000b11c739d580d35e728f6",
+ "name": "qis-virt-lab",
+ "tag": "os",
+ "spec": {
+  "name": "qis-virt-lab",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "os_app_deploy/checks/virtlab_check.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 120,
+  "expect": [
+   "VIRTLAB-OK"
+  ],
+  "note": "真核虚拟化 + barrier 会合一轮",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

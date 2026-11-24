@@ -1,0 +1,23 @@
+{
+ "image_id": "7f2c88c2b477ed5e16063930eca564d45570912a289a41b31ec54ca55235dde4",
+ "name": "unca-sim",
+ "tag": "os",
+ "spec": {
+  "name": "unca-sim",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "weave_summer_os/apps/unca_app.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 240,
+  "expect": [
+   "UNCA-OS-OK"
+  ],
+  "note": "neurocognitive 确定性证据核心 (CPU)",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

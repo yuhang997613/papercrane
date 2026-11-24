@@ -1,0 +1,25 @@
+{
+ "image_id": "a8bdb4892b29ddb86d60799b85717aaf194ab7a745c8374fafaad8a2b84445a7",
+ "name": "qslviz-engine",
+ "tag": "os",
+ "spec": {
+  "name": "qslviz-engine",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "-m",
+   "qsl_viz_engine.engine",
+   "--demo"
+  ],
+  "cwd": ".",
+  "timeout_s": 240,
+  "expect": [
+   "QCVIZ-ENGINE-OK"
+  ],
+  "note": "qsl lab x viz x multi-shader compile x Rust render",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

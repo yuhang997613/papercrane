@@ -1,0 +1,28 @@
+{
+ "image_id": "e4b554785eea196df104d3c7b5756403f791abff394402288022cbcdf480d7d5",
+ "name": "os-desktop-server",
+ "tag": "os",
+ "spec": {
+  "name": "os-desktop-server",
+  "tag": "os",
+  "kind": "server",
+  "cmd": [
+   "python",
+   "-m",
+   "weave_summer_os.dashboard.os_desktop",
+   "--host",
+   "127.0.0.1",
+   "--port",
+   "8811",
+   "--no-tick",
+   "--no-open"
+  ],
+  "cwd": ".",
+  "timeout_s": 60,
+  "expect": [],
+  "note": "桌面 FastAPI 服务健康检查",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}

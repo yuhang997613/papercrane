@@ -1,0 +1,9 @@
+{
+ "password_min_len": 4,
+ "max_fail_attempts": 5,
+ "lockout_seconds": 60,
+ "audit": true,
+ "owner_full_control": true,
+ "default_integrity": 2,
+ "name": "papercrane-nt"
+}

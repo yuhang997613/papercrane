@@ -1,0 +1,23 @@
+{
+ "image_id": "0aae1086ce8e2f62298b33dab4da2f55959c5ece06daa3e9f38997b68f716bfd",
+ "name": "qcviz-os",
+ "tag": "os",
+ "spec": {
+  "name": "qcviz-os",
+  "tag": "os",
+  "kind": "cli",
+  "cmd": [
+   "python",
+   "run_qcviz.py"
+  ],
+  "cwd": ".",
+  "timeout_s": 180,
+  "expect": [
+   "QCVIZ-OS-OK"
+  ],
+  "note": "电路→base/RTL→Rust SVG 渲染全链",
+  "base": null,
+  "env": null
+ },
+ "created": "2026-09-09T20:07:51"
+}
