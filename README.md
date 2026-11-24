@@ -1,5 +1,9 @@
 # Papercrane Artifact Lifecycle
 
+[![CI](https://github.com/yuhang997613/papercrane/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/papercrane/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> One repository, one subproject — part of a [29-repository research portfolio](https://github.com/yuhang997613?tab=repositories).
+
 Lifecycle, evolution and resource management for **papercranes** — self-contained
 wave-domain model artifacts that can be hatched, flown, folded, pooled, evolved,
 quantised, registered and recycled.
