@@ -1,12 +1,61 @@
 name: ci
-on: [push, pull_request]
+
+on:
+  push:
+  pull_request:
+
 jobs:
   verify:
+    name: verify (py${{ matrix.python-version }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.13"
-      - name: Repository self-check
+          python-version: ${{ matrix.python-version }}
+
+      - name: Repository self-check (provenance + compile + README links)
         run: python verify.py
+
+      - name: Docs link check (README and docs/*.md)
+        run: |
+          python - <<'PY'
+          import pathlib, re, sys
+          root = pathlib.Path('.')
+          bad = []
+          pages = [root / 'README.md', *sorted((root / 'docs').glob('*.md'))]
+          for page in pages:
+              text = page.read_text(encoding='utf-8', errors='ignore')
+              for target in re.findall(r'\]\(([^)#]+)\)', text):
+                  target = target.strip()
+                  if target.startswith(('http://', 'https://', 'mailto:')):
+                      continue
+                  # Markdown links are relative to the containing file.
+                  if not (page.parent / target.split('#')[0]).exists():
+                      bad.append(f'{page}: {target}')
+          if bad:
+              print('\n'.join(bad))
+              sys.exit(1)
+          print(f'ok: {len(pages)} documents, all relative links resolve')
+          PY
+
+      - name: Install test dependencies
+        run: python -m pip install --disable-pip-version-check "numpy>=1.24" "pytest>=7"
+
+      - name: Import smoke test
+        run: |
+          python -c "import papercrane as pc; print('exports:', len(pc.__all__)); assert len(pc.__all__) >= 100"
+
+      - name: Unit tests (papercrane/tests)
+        run: python -m pytest -q
+
+      - name: Verify the coverage target is still the whole unit suite
+        run: |
+          count=$(python -m pytest -q --collect-only | grep -c '::')
+          echo "collected: $count"
+          test "$count" -ge 29

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "papercrane"
+version = "0.1.0"
+description = "Papercrane artifact lifecycle: state machine, evolver/morph, pool scheduler, quantisation, registry and conformance vectors."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "WeaveSummer Authors" }]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/yuhang997613/papercrane"
+
+[tool.setuptools]
+packages = [
+    "papercrane",
+    "papercrane.intelligence",
+    "papercrane.quantum_bridge",
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+# Anchor pytest's rootdir here. Without this file, pytest walks up to the
+# WeaveSummer monorepo pyproject.toml and inherits testpaths that do not
+# exist in a standalone checkout, which aborts collection.
+testpaths = ["papercrane/tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "slow: marks tests as slow",
+]
